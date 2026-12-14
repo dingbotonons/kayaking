@@ -23,6 +23,8 @@ const COLUMNS: { heading: string; links: [string, string][] }[] = [
       ["/puerto-rico/laguna-grande-fajardo", "Laguna Grande"],
       ["/puerto-rico/mosquito-bay-vieques", "Mosquito Bay (blackout warning)"],
       ["/puerto-rico/la-parguera", "La Parguera"],
+      ["/puerto-rico/best-bioluminescent-bay", "Best bio bay compared"],
+      ["/puerto-rico/bio-bay-tours-from-san-juan", "Bio bay tours from San Juan"],
       ["/california", "California"],
       ["/california/san-diego", "San Diego"],
       ["/washington", "Washington"],

@@ -8,6 +8,8 @@ import { PuertoRicoThreeBaysSection } from "@/components/puerto-rico/PuertoRicoT
 import { PuertoRicoToursSection } from "@/components/puerto-rico/PuertoRicoToursSection";
 import { PuertoRicoPlanTripSection } from "@/components/puerto-rico/PuertoRicoPlanTripSection";
 import { PuertoRicoFaqSection } from "@/components/puerto-rico/PuertoRicoFaqSection";
+import Link from "next/link";
+import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Puerto Rico Bioluminescent Bay Tours & Prices — Laguna Grande, La Parguera, Mosquito Bay",
@@ -112,6 +114,17 @@ export default function PuertoRicoRegionPage() {
               { id: "mosquito-bay", name: "Mosquito Bay" },
             ]}
           />
+          <section className="bg-white py-6">
+            <Container>
+              <div className="rounded-lg border border-teal/20 bg-seafoam/70 p-5 flex flex-col md:flex-row md:items-center gap-4 justify-between">
+                <div>
+                  <h2 className="font-serif text-2xl font-semibold uppercase tracking-wide text-ink">Which bay should you book?</h2>
+                  <p className="text-sm leading-6 text-ink/80 mt-1">Laguna Grande now, La Parguera to swim, Mosquito Bay only cancellable while the blackout warning stands.</p>
+                </div>
+                <Link href="/puerto-rico/best-bioluminescent-bay" className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm whitespace-nowrap shrink-0 transition-colors">Compare the three bays →</Link>
+              </div>
+            </Container>
+          </section>
           <PuertoRicoComparisonSection />
           <PuertoRicoThreeBaysSection />
           <PuertoRicoPlanTripSection />

@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/puerto-rico/laguna-grande-fajardo",
     "/puerto-rico/la-parguera",
     "/puerto-rico/bio-bay-tours-from-san-juan",
+    "/puerto-rico/best-bioluminescent-bay",
     "/california",
     "/california/tomales-bay",
     "/california/san-diego",
