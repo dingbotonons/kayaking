@@ -36,13 +36,13 @@ export function CompareHero() {
             Best Bioluminescent Kayaking Tours
           </h1>
           <p className="text-white/90 text-sm lg:text-base leading-6 mb-3">
-            Every bookable tour we track, GetYourGuide and Viator prices side by
+            Every bookable tour we track, prices side by
             side. Pick the good one near where you&apos;re staying, on a dark night.
           </p>
           <div className="flex flex-wrap gap-2 text-[11px] font-extrabold uppercase tracking-wider">
             <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">37 tours</span>
             <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">2 providers</span>
-            <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">Checked prices</span>
+            <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">Checked Prices</span>
           </div>
         </div>
       </Container>

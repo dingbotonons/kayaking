@@ -70,7 +70,7 @@ export function CompareTableSection() {
       <Container>
         <SectionHeader
           title="Comparison table"
-          description={`All ${totalRows} kayak tours in the catalogue, grouped by launch area — lengths, ratings and starting rates side by side. GetYourGuide prices checked ${PRICE_CHECKED_DATE}; Viator prices checked 15 Dec 2026.`}
+          description={`All ${totalRows} kayak tours in the catalogue, grouped by launch area — lengths, ratings and checked prices side by side.`}
         />
 
         <div className="bg-white rounded-lg border border-teal/15 shadow-sm overflow-hidden">
@@ -93,9 +93,6 @@ export function CompareTableSection() {
                   <th scope="col" className="py-4 px-4">
                     From
                   </th>
-                  <th scope="col" className="py-4 px-4">
-                    Provider
-                  </th>
                   <th scope="col" className="py-4 px-6 text-right">
                     Action
                   </th>
@@ -106,7 +103,7 @@ export function CompareTableSection() {
                   <Fragment key={group.slug}>
                     <tr className="bg-seafoam/30 border-y border-teal/10">
                       <td
-                        colSpan={7}
+                        colSpan={6}
                         className="py-3 px-6 text-xs font-bold uppercase tracking-wider text-teal"
                       >
                         {group.label} · {group.rows.length} kayak{" "}
@@ -132,12 +129,6 @@ export function CompareTableSection() {
                           className={`py-5 px-4 font-semibold tabular-nums ${row.price.startsWith("$") ? "font-serif text-base sm:text-lg font-bold text-teal" : "text-ink/60 italic text-xs"}`}
                         >
                           {row.price}
-                        </td>
-                        <td className="py-5 px-4 text-ink/80">
-                          {row.tour.provider}
-                          {VIATOR_LIVE && row.tour.provider !== "Viator" && row.tour.viatorProductCode
-                            ? ` · Viator${row.tour.viatorPrice ? ` from $${row.tour.viatorPrice}` : ""}`
-                            : ""}
                         </td>
                         <td className="py-5 px-6 text-right">
                           <a
@@ -165,7 +156,7 @@ export function CompareTableSection() {
                                 rel={AFFILIATE_REL}
                                 className="block mt-2 text-xs font-bold text-teal underline whitespace-nowrap"
                               >
-                                Check Availability
+                                Checked Price{row.tour.viatorPrice ? ` from $${row.tour.viatorPrice}` : ""} · Check Availability
                               </a>
                             )}
                         </td>
@@ -181,7 +172,7 @@ export function CompareTableSection() {
         <p className="text-sm text-ink/70 mt-6 max-w-3xl">
           Only kayak tours are in this table. The boat, swim and water-bike
           trips — including every tour at La Parguera, which has no kayak
-          tours on GetYourGuide — are compared on each bay&apos;s own page.
+          tours — are compared on each bay&apos;s own page.
         </p>
       </Container>
     </Section>

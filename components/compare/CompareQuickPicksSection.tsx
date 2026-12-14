@@ -42,7 +42,6 @@ export function CompareQuickPicksSection() {
     const tour = getTourById(def.id)!;
     return {
       ...def,
-      provider: "GetYourGuide",
       title: tour.name,
       price: tour.priceFormatted.replace(/^from /, ""),
       url: tour.affiliateUrl,
@@ -82,9 +81,6 @@ unoptimized                   src={card.image}
                   <span className={`px-2.5 h-7 inline-flex items-center rounded-full text-xs font-bold ${card.badgeClass}`}>
                     {card.badge}
                   </span>
-                  <span className="text-xs font-semibold text-teal bg-seafoam px-2.5 h-7 inline-flex items-center rounded-md">
-                    {card.viatorUrl ? "GetYourGuide · Viator" : card.provider}
-                  </span>
                 </div>
 
                 <h3 className="font-serif text-xl font-bold text-ink mb-2 leading-snug">
@@ -99,12 +95,12 @@ unoptimized                   src={card.image}
 
               <div className="pt-4 border-t border-teal/10 flex flex-wrap items-center justify-between mt-auto">
                 <div>
-                  <span className="block text-xs text-ink/50">from</span>
+                  <span className="block text-xs text-ink/50 uppercase tracking-wider">Checked Price</span>
                   <span className="font-serif text-xl font-bold text-teal">{card.price}</span>
                 </div>
                 {card.viatorUrl && (
                     <a href={card.viatorUrl} target="_blank" rel={AFFILIATE_REL} className="block w-full text-right text-xs font-bold text-teal underline mt-2 order-3">
-                      Viator{card.viatorPrice ? ` from $${card.viatorPrice}` : ""} →
+                      Checked Price{card.viatorPrice ? ` from $${card.viatorPrice}` : ""} · Check Availability →
                     </a>
                   )}
                   {card.anchorId ? (

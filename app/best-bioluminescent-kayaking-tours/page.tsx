@@ -20,14 +20,14 @@ const QUICK_PICK_IDS = ["t140169", "t1470618", "t437542", "t400689"];
 export const metadata: Metadata = {
   title: "10 Best Bioluminescent Kayaking Tours in the USA (Ranked)",
   description:
-    "All bioluminescent kayaking tours compared across Florida, Puerto Rico & Washington — GetYourGuide and Viator prices side by side, filterable by region, clear kayak, swim and transport.",
+    "All bioluminescent kayaking tours compared across Florida, Puerto Rico & Washington — prices side by side, filterable by region, clear kayak, swim and transport.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours",
   },
   openGraph: {
     title: "10 Best Bioluminescent Kayaking Tours in the USA (Ranked)",
     description:
-      "All bioluminescent kayaking tours compared across Florida, Puerto Rico & Washington — GetYourGuide and Viator prices side by side, filterable by region, clear kayak, swim and transport.",
+      "All bioluminescent kayaking tours compared across Florida, Puerto Rico & Washington — prices side by side, filterable by region, clear kayak, swim and transport.",
     url: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours",
     siteName: "BioluminescentKayaking.us",
     type: "website",

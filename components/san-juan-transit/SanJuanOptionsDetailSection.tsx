@@ -37,7 +37,7 @@ export function SanJuanOptionsDetailSection() {
       <Container>
 
         <SectionHeader
-          eyebrow={`Prices checked ${PRICE_CHECKED_DATE}`}
+          eyebrow="Checked Prices"
           title="The options in detail"
           intro="Detailed breakdown of each departure format from San Juan, including what is provided and who it fits best."
           align="center"
@@ -55,9 +55,6 @@ export function SanJuanOptionsDetailSection() {
                   <span className="text-xs font-bold uppercase tracking-wider text-teal bg-seafoam px-3 py-1 rounded-full h-7 inline-flex items-center">
                     {chip}
                   </span>
-                  <span className="text-xs font-semibold text-ink/70 bg-gray-100 px-2 py-0.5 rounded-md">
-                    GetYourGuide
-                  </span>
                 </div>
 
                 <h3 className="font-serif text-xl font-bold text-ink mb-3 leading-snug">
@@ -70,7 +67,7 @@ export function SanJuanOptionsDetailSection() {
 
                 {tour.rating !== null && tour.reviewCount !== null && (
                   <p className="text-xs text-ink/60 font-sans mt-auto">
-                    Rated {tour.rating.toFixed(1)}/5 · {tour.reviewCount} reviews on GetYourGuide
+                    Rated {tour.rating.toFixed(1)}/5 · {tour.reviewCount} reviews
                   </p>
                 )}
               </div>

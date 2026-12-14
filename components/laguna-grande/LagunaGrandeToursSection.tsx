@@ -30,7 +30,7 @@ export function LagunaGrandeToursSection() {
       <Container>
 
         <SectionHeader
-          eyebrow={`Prices checked ${PRICE_CHECKED_DATE}`}
+          eyebrow="Checked Prices"
           title="The best Laguna Grande tours"
           intro="Kayak tours that launch at Laguna Grande itself, in Fajardo. Staying in San Juan without a car? The San Juan departures page lists the transport-included options."
           align="center"
@@ -47,9 +47,6 @@ export function LagunaGrandeToursSection() {
               >
                 <div className="p-6 flex-1 flex flex-col">
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="text-xs font-bold uppercase tracking-wider text-teal bg-seafoam px-3 py-1 rounded-full h-7 inline-flex items-center">
-                      GetYourGuide
-                    </span>
                     {chip && <span className={chip.className}>{chip.label}</span>}
                   </div>
 
@@ -87,7 +84,7 @@ export function LagunaGrandeToursSection() {
                       <div className="flex items-center gap-2">
                         <CheckCircle2 className="w-3.5 h-3.5 text-teal shrink-0" />
                         <span>
-                          Rated {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on GetYourGuide
+                          Rated {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews
                         </span>
                       </div>
                     )}

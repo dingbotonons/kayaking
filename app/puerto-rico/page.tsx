@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Footer";
 import { PuertoRicoHero } from "@/components/puerto-rico/PuertoRicoHero";
-import { PuertoRicoTonightSection } from "@/components/puerto-rico/PuertoRicoTonightSection";
+import { ThinGlowStrip } from "@/components/regions/ThinGlowStrip";
 import { PuertoRicoComparisonSection } from "@/components/puerto-rico/PuertoRicoComparisonSection";
 import { PuertoRicoThreeBaysSection } from "@/components/puerto-rico/PuertoRicoThreeBaysSection";
 import { PuertoRicoToursSection } from "@/components/puerto-rico/PuertoRicoToursSection";
@@ -104,8 +104,14 @@ export default function PuertoRicoRegionPage() {
         <Header />
         <main className="flex-grow">
           <PuertoRicoHero />
-          <PuertoRicoTonightSection />
           <PuertoRicoToursSection />
+          <ThinGlowStrip
+            items={[
+              { id: "laguna-grande", name: "Laguna Grande" },
+              { id: "la-parguera", name: "La Parguera" },
+              { id: "mosquito-bay", name: "Mosquito Bay" },
+            ]}
+          />
           <PuertoRicoComparisonSection />
           <PuertoRicoThreeBaysSection />
           <PuertoRicoPlanTripSection />

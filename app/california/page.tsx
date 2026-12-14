@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Footer";
 import { RegionHero } from "@/components/regions/RegionHero";
-import { RegionTonightSection } from "@/components/regions/RegionTonightSection";
+import { ThinGlowStrip } from "@/components/regions/ThinGlowStrip";
+import { CaliforniaToursSection } from "@/components/california/CaliforniaToursSection";
 import { RegionLocationsSection } from "@/components/regions/RegionLocationsSection";
 import { RegionSeasonSection } from "@/components/regions/RegionSeasonSection";
 import { RegionInfoSection } from "@/components/regions/RegionInfoSection";
@@ -83,14 +84,20 @@ export default function CaliforniaRegionPage() {
         <Header />
         <main className="flex-grow">
           <RegionHero region={region} />
-          <RegionTonightSection region={region} />
+          <CaliforniaToursSection />
+          <ThinGlowStrip
+            items={[
+              { id: "tomales-bay", name: "Tomales Bay" },
+              { id: "san-diego", name: "San Diego" },
+            ]}
+          />
           <RegionLocationsSection region={region} />
           <DirectBookingSection
             bg="seafoam"
             title="How booking works in California"
             intro="This region has no booking cards, and that's deliberate."
             paragraphs={[
-              "There are no standalone bioluminescent kayak tours for California on GetYourGuide — we checked the full catalogue, and the Tomales Bay glow only appears inside multi-day package tours. So this region works differently: Tomales Bay outfitters sell their night paddles directly, and San Diego has no bookable natural-glow product at all.",
+              "There are no standalone bioluminescent kayak tours for California to book online — we checked, and the Tomales Bay glow only appears inside multi-day package tours. So this region works differently: Tomales Bay outfitters sell their night paddles directly, and San Diego has no bookable natural-glow product at all.",
               "We earn nothing on California bookings. These pages exist to complete the map, to score the nights that can be scored, and to warn you off products that fake the glow with LED lights.",
             ]}
             noteTitle="The short version"

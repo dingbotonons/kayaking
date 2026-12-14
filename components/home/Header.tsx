@@ -13,7 +13,6 @@ const NAV_LINKS = [
   { href: "/moon-phase-calendar", label: "Moon Calendar" },
   { href: "/best-bioluminescent-kayaking-tours", label: "Tours" },
   { href: "/guides", label: "Guides" },
-  { href: "/about", label: "About" },
 ];
 
 function ConditionsStrip() {

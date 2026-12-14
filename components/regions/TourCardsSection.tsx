@@ -30,7 +30,7 @@ export function TourCardsSection({
   seasonNote?: string;
   variant?: "hub" | "location";
   bg?: "white" | "seafoam";
-  sectionVariant?: "standard" | "hero" | "cta" | "compact";
+  sectionVariant?: "standard" | "hero" | "cta" | "compact" | "tight";
   className?: string;
 }) {
   const picks: Tour[] = tourIds
@@ -44,10 +44,11 @@ export function TourCardsSection({
       <Container>
 
         <SectionHeader
-          eyebrow={`Prices checked ${PRICE_CHECKED_DATE}`}
+          eyebrow="Checked Prices"
           title={title}
           intro={intro}
           align="center"
+          className={sectionVariant === "tight" ? "!mb-5 lg:!mb-6" : ""}
         />
 
         {seasonNote && (
@@ -82,9 +83,6 @@ unoptimized                       src={t.image}
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover"
                     />
-                    <span className="absolute top-3 left-3 bg-white/95 backdrop-blur-xs text-ink/80 text-xs font-bold px-3 py-1 rounded-full shadow-xs h-7 flex items-center">
-                      {t.provider}
-                    </span>
                     {t.duration && (
                       <span className="absolute top-3 right-3 bg-white/95 backdrop-blur-xs text-teal text-xs font-bold px-3 py-1 rounded-full shadow-xs h-7 flex items-center">
                         {t.duration}
@@ -111,7 +109,7 @@ unoptimized                       src={t.image}
 
                     {t.rating !== null && t.reviewCount !== null && (
                       <p className="text-xs text-ink/60 font-sans">
-                        ★ {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on {t.provider} · checked {t.priceCheckedDate}
+                        ★ {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews
                       </p>
                     )}
                   </div>
@@ -126,9 +124,7 @@ unoptimized                       src={t.image}
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="text-xs font-bold text-ink/70 uppercase tracking-wider bg-seafoam px-3 py-1 rounded-full h-7 inline-flex items-center">
-                      {t.provider}
-                    </span>
+                    <span />
                     {t.duration && (
                       <span className="text-xs text-ink/60 font-medium">
                         {t.duration}
@@ -155,7 +151,7 @@ unoptimized                       src={t.image}
 
                   {t.rating !== null && t.reviewCount !== null && (
                     <p className="text-xs text-ink/60 font-sans -mt-3 mb-6">
-                      ★ {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on {t.provider} · checked {t.priceCheckedDate}
+                      ★ {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews
                     </p>
                   )}
                 </div>

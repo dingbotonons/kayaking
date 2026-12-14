@@ -24,7 +24,7 @@ export function LaPargueraToursSection() {
       <Container>
 
         <SectionHeader
-          eyebrow={`Prices checked ${PRICE_CHECKED_DATE}`}
+          eyebrow="Checked Prices"
           title="La Parguera bio bay tours"
           intro="Boat tours and a water-bike trip leaving from the La Parguera waterfront in Lajas — the one bio bay where swimming is the point."
           align="center"
@@ -41,9 +41,6 @@ export function LaPargueraToursSection() {
               >
                 <div className="p-6 flex-1 flex flex-col">
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="text-xs font-bold uppercase tracking-wider text-teal bg-seafoam px-3 py-1 rounded-full border border-teal/20 h-7 inline-flex items-center">
-                      GetYourGuide
-                    </span>
                     <Icon className="w-5 h-5 text-teal/60" />
                   </div>
 
@@ -67,7 +64,7 @@ export function LaPargueraToursSection() {
 
                   {t.rating !== null && t.reviewCount !== null && (
                     <p className="text-xs text-ink/60 font-sans -mt-3 mb-6">
-                      Rated {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on GetYourGuide
+                      Rated {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews
                     </p>
                   )}
                 </div>

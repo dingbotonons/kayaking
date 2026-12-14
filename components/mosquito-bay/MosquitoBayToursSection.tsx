@@ -14,7 +14,7 @@ export function MosquitoBayToursSection() {
       <Container>
 
         <SectionHeader
-          eyebrow={`Prices checked ${PRICE_CHECKED_DATE}`}
+          eyebrow="Checked Prices"
           title="Tours compared"
           intro="Compare guided paddles across Mosquito Bay, all listed on GetYourGuide."
           align="center"
@@ -60,7 +60,7 @@ export function MosquitoBayToursSection() {
 
                   {t.rating !== null && t.reviewCount !== null && (
                     <p className="text-xs text-ink/60 font-sans -mt-3 mb-6">
-                      Rated {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on GetYourGuide
+                      Rated {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews
                     </p>
                   )}
                 </div>
@@ -68,7 +68,7 @@ export function MosquitoBayToursSection() {
                 <div className="pt-4 border-t border-border-soft flex items-center justify-between">
                   <div>
                     <span className="text-[11px] text-ink/60 uppercase tracking-wider block font-sans">
-                      Price checked
+                      Checked Price
                     </span>
                     <span className="font-serif text-xl font-extrabold text-teal">
                       {t.priceFormatted}

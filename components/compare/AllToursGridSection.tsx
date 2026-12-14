@@ -13,11 +13,7 @@ import { ProviderPrices } from "@/components/regions/ProviderPrices";
  * both prices). Filters are client-side; count updates live.
  */
 const REGIONS = ["All regions", "Florida", "Puerto Rico", "Washington", "California"];
-const PROVIDERS = ["All providers", "GetYourGuide", "Viator"];
 
-function hasViator(t: Tour) {
-  return t.provider === "Viator" || Boolean(t.viatorProductCode);
-}
 function lowestPrice(t: Tour) {
   const prices = [t.startingPrice, t.viatorPrice].filter(
     (p): p is number => p != null
@@ -27,7 +23,6 @@ function lowestPrice(t: Tour) {
 
 export function AllToursGridSection() {
   const [region, setRegion] = useState("All regions");
-  const [provider, setProvider] = useState("All providers");
   const [clearOnly, setClearOnly] = useState(false);
   const [swimOnly, setSwimOnly] = useState(false);
   const [transportOnly, setTransportOnly] = useState(false);
@@ -36,8 +31,6 @@ export function AllToursGridSection() {
   const filtered = useMemo(() => {
     const list = TOURS.filter((t) => {
       if (region !== "All regions" && t.region !== region) return false;
-      if (provider === "GetYourGuide" && t.provider !== "GetYourGuide") return false;
-      if (provider === "Viator" && !hasViator(t)) return false;
       if (clearOnly && !t.tourType.toLowerCase().includes("clear")) return false;
       if (swimOnly && !t.tourType.toLowerCase().includes("swim")) return false;
       if (
@@ -53,7 +46,7 @@ export function AllToursGridSection() {
     if (sort === "rating")
       list.sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0));
     return list;
-  }, [region, provider, clearOnly, swimOnly, transportOnly, sort]);
+  }, [region, clearOnly, swimOnly, transportOnly, sort]);
 
   const chip = (active: boolean) =>
     `h-9 px-3.5 rounded-md border text-sm font-bold whitespace-nowrap shrink-0 transition-colors ${
@@ -77,12 +70,7 @@ export function AllToursGridSection() {
             </button>
           ))}
         </div>
-        <div className="flex flex-nowrap overflow-x-auto lg:flex-wrap items-center justify-start lg:justify-center gap-2 mb-2 pb-1" role="group" aria-label="Filter by provider and features">
-          {PROVIDERS.map((p) => (
-            <button key={p} onClick={() => setProvider(p)} className={chip(provider === p)} aria-pressed={provider === p}>
-              {p}
-            </button>
-          ))}
+        <div className="flex flex-nowrap overflow-x-auto lg:flex-wrap items-center justify-start lg:justify-center gap-2 mb-2 pb-1" role="group" aria-label="Filter by features">
           <button onClick={() => setClearOnly(!clearOnly)} className={chip(clearOnly)} aria-pressed={clearOnly}>Clear kayak</button>
           <button onClick={() => setSwimOnly(!swimOnly)} className={chip(swimOnly)} aria-pressed={swimOnly}>Swim allowed</button>
           <button onClick={() => setTransportOnly(!transportOnly)} className={chip(transportOnly)} aria-pressed={transportOnly}>Transport included</button>
@@ -123,13 +111,6 @@ export function AllToursGridSection() {
               </div>
               <div className="p-5 flex flex-col flex-1">
                 <div className="flex flex-wrap gap-2 mb-3">
-                  <span className="bg-seafoam text-teal text-[11px] font-bold px-2.5 py-1 rounded-md">
-                    {tour.provider === "Viator"
-                      ? "Viator"
-                      : hasViator(tour)
-                        ? "GetYourGuide · Viator"
-                        : "GetYourGuide"}
-                  </span>
                   <span className="bg-seafoam text-teal text-[11px] font-bold px-2.5 py-1 rounded-md capitalize">{tour.tourType}</span>
                   {tour.duration && (
                     <span className="bg-seafoam text-teal text-[11px] font-bold px-2.5 py-1 rounded-md">{tour.duration}</span>
@@ -140,7 +121,7 @@ export function AllToursGridSection() {
                 {tour.rating != null && (
                   <p className="text-sm text-ink/70 mb-2">
                     ★ {tour.rating.toFixed(1)}
-                    {tour.reviewCount ? ` · ${tour.reviewCount.toLocaleString()} reviews` : ""} on {tour.provider}
+                    {tour.reviewCount ? ` · ${tour.reviewCount.toLocaleString()} reviews` : ""}
                   </p>
                 )}
                 <p className="text-sm text-ink/80 mb-5 flex-1">{tour.verdict}</p>

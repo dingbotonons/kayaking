@@ -14,7 +14,7 @@ export function CompareFaqAndCtaSections() {
     },
     {
       q: "Where do I actually book?",
-      a: "Every tour on this page books on GetYourGuide — that's the only booking site we link to. The price on each card is the from-price we checked there on 12 Nov 2026; your final price, plus the booking and cancellation terms, show on GetYourGuide before you pay.",
+      a: "Tours on this page book through our booking partners. The price on each card is the from-price we checked; your final price, plus the booking and cancellation terms, show before you pay.",
     },
     {
       q: "Are clear kayaks worth it?",
@@ -22,7 +22,7 @@ export function CompareFaqAndCtaSections() {
     },
     {
       q: "How much does a bioluminescent kayak tour cost?",
-      a: "Kayak tours in Florida and Puerto Rico run from $55 to $119 per person on GetYourGuide. Day trips with transport from San Juan cost more — up to $295 for the full Vieques trip — and Washington's summer night paddles run $119–$226. Prices move with the season and the day of the week.",
+      a: "Kayak tours in Florida and Puerto Rico run from $55 to $119 per person. Day trips with transport from San Juan cost more — up to $295 for the full Vieques trip — and Washington's summer night paddles run $119–$226. Prices move with the season and the day of the week.",
     },
   ];
 

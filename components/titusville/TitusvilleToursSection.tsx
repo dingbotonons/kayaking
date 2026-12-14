@@ -15,7 +15,7 @@ export function TitusvilleToursSection() {
       <Container>
 
         <SectionHeader
-          eyebrow={`Prices checked ${PRICE_CHECKED_DATE}`}
+          eyebrow="Checked Prices"
           title="The best Titusville bioluminescent tours"
           intro="The one Titusville listing we could verify on GetYourGuide: a clear-kayak tour launching from Haulover Canal, inside the Merritt Island refuge."
           align="center"
@@ -58,7 +58,7 @@ export function TitusvilleToursSection() {
                 <div className="pt-4 border-t border-border-soft flex items-center justify-between">
                   <div>
                     <span className="text-[11px] text-ink/60 uppercase tracking-wider block font-sans">
-                      Price checked
+                      Checked Price
                     </span>
                     <span className="font-serif text-xl font-extrabold text-teal">
                       {t.priceFormatted}

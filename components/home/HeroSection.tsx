@@ -69,7 +69,7 @@ export function HeroSection() {
           <div className="pt-6 border-t border-border-soft space-y-2.5">
             <div className="flex items-center gap-2 text-ink text-sm">
               <CheckCircleIcon className="w-5 h-5 text-teal shrink-0" />
-              <span>Tour prices checked on GetYourGuide</span>
+              <span>Tour prices checked and dated</span>
             </div>
             <div className="flex items-center gap-2 text-ink text-sm">
               <CheckCircleIcon className="w-5 h-5 text-teal shrink-0" />

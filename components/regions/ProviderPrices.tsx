@@ -15,7 +15,7 @@ export function ProviderPrices({ tour }: { tour: Tour }) {
       <div className="flex items-center justify-between gap-3">
         <div>
           <span className="text-[11px] text-ink/60 uppercase tracking-wider block font-sans">
-            Viator · checked {tour.priceCheckedDate}
+            Checked Price
           </span>
           <span className="font-serif text-xl font-extrabold text-teal">
             {tour.priceFormatted}
@@ -34,7 +34,7 @@ export function ProviderPrices({ tour }: { tour: Tour }) {
       <div className="flex items-center justify-between gap-3">
         <div>
           <span className="text-[11px] text-ink/60 uppercase tracking-wider block font-sans">
-            Checked price
+            Checked Price
           </span>
           <span className="font-serif text-xl font-extrabold text-teal">
             {tour.priceFormatted}
@@ -61,7 +61,7 @@ export function ProviderPrices({ tour }: { tour: Tour }) {
         className="rounded-md border border-teal/20 p-3 hover:border-teal transition-colors"
       >
         <span className="block text-[11px] uppercase tracking-wider text-ink/60 font-sans">
-          GetYourGuide
+          Checked Price
         </span>
         <span className="font-serif text-lg font-extrabold text-teal">
           {tour.priceFormatted}
@@ -75,10 +75,7 @@ export function ProviderPrices({ tour }: { tour: Tour }) {
         className="rounded-md border border-teal/20 p-3 hover:border-teal transition-colors"
       >
         <span className="block text-[11px] uppercase tracking-wider text-ink/60 font-sans">
-          Viator
-          {tour.viatorRating
-            ? ` · ★ ${tour.viatorRating.toFixed(1)}${tour.viatorReviews ? ` (${tour.viatorReviews})` : ""}`
-            : ""}
+          Checked Price
         </span>
         <span className="font-serif text-lg font-extrabold text-teal">
           {tour.viatorPrice ? `from $${tour.viatorPrice}` : "See price"}

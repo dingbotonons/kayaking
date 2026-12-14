@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Footer";
 import { FloridaHero } from "@/components/florida/FloridaHero";
-import { FloridaTonightSection } from "@/components/florida/FloridaTonightSection";
+import { ThinGlowStrip } from "@/components/regions/ThinGlowStrip";
 import { FloridaWhereToPaddle } from "@/components/florida/FloridaWhereToPaddle";
 import { FloridaToursSection } from "@/components/florida/FloridaToursSection";
 import { FloridaTwoGlowsSection } from "@/components/florida/FloridaTwoGlowsSection";
@@ -97,8 +97,13 @@ export default function FloridaRegionPage() {
         <Header />
         <main className="flex-grow">
           <FloridaHero />
-          <FloridaTonightSection />
           <FloridaToursSection />
+          <ThinGlowStrip
+            items={[
+              { id: "cocoa-beach", name: "Cocoa Beach" },
+              { id: "titusville", name: "Titusville & Merritt Island" },
+            ]}
+          />
           <FloridaWhereToPaddle />
           <FloridaTwoGlowsSection />
           <FloridaPlanTripSection />

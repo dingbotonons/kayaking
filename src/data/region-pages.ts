@@ -183,7 +183,7 @@ export const CALIFORNIA_REGION: RegionPageContent = {
     {
       question: "Why aren't there California tours to book on this page?",
       answer:
-        "We checked GetYourGuide's full catalogue: no standalone California bioluminescent kayak tour is listed. Tomales Bay outfitters book directly, and San Diego's natural glow can't be scheduled — the 'glow kayak' products sold there use LED lights, not bioluminescence.",
+        "We checked the booking catalogues: no standalone California bioluminescent kayak tour is listed. Tomales Bay outfitters book directly, and San Diego's natural glow can't be scheduled — the 'glow kayak' products sold there use LED lights, not bioluminescence.",
     },
   ],
 };

@@ -70,7 +70,7 @@ export function LocationPage({ page }: { page: LocationPageContent }) {
             {
               "@type": "ItemList",
               name: `${page.name} Bioluminescent Kayak Tours`,
-              description: `Guided bioluminescent kayak tours at ${page.name}, compared from GetYourGuide.`,
+              description: `Guided bioluminescent kayak tours at ${page.name}, compared with checked prices.`,
               itemListElement: tours.map((tour, idx) => ({
                 "@type": "ListItem",
                 position: idx + 1,
@@ -99,7 +99,7 @@ export function LocationPage({ page }: { page: LocationPageContent }) {
             <TourCardsSection
               tourIds={tours.map((t) => t.id)}
               title="Tours compared"
-              intro={`Guided night paddles at ${page.name}, from the GetYourGuide catalogue.`}
+              intro={`Guided night paddles at ${page.name}, with launch sites and checked prices.`}
               seasonNote={page.tourSeasonNote}
               variant="location"
               bg="white"

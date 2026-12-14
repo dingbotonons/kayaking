@@ -24,7 +24,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
         <SectionHeader
           titleId="best-tours-heading"
           title="Best bioluminescent kayaking tours"
-          intro="Our current bookable picks on GetYourGuide and Viator — launch points, ratings and checked prices."
+          intro="Our current bookable picks — launch points, ratings and checked prices."
           align="center"
         />
 
@@ -46,9 +46,6 @@ unoptimized                     src={tour.image}
                     className="object-cover group-hover:scale-[1.025] transition-transform duration-500 ease-out"
                     loading="lazy"
                   />
-                  <span className="absolute top-4 left-4 bg-white/95 backdrop-blur-sm text-ink-muted px-3 py-1 rounded-full text-xs font-bold border border-border-soft shadow-sm h-7 flex items-center">
-                    {tour.provider}
-                  </span>
                   <span className="absolute top-4 right-4 bg-white/95 backdrop-blur-sm text-teal px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1 shadow-sm h-7">
                     <ClockIcon className="w-4 h-4" />
                     {tour.duration}
@@ -66,7 +63,7 @@ unoptimized                     src={tour.image}
                     </div>
 
                     {tour.rating !== null && tour.reviewCount !== null && (
-                      <p className="text-xs text-ink-muted mb-4">★ {tour.rating.toFixed(1)}/5 · {tour.reviewCount} reviews on GetYourGuide · {tour.tourType}</p>
+                      <p className="text-xs text-ink-muted mb-4">★ {tour.rating.toFixed(1)}/5 · {tour.reviewCount} reviews · {tour.tourType}</p>
                     )}
                     {/* Honest Verdict Banner */}
                     <div className="bg-seafoam/60 border border-seafoam-border rounded-[16px] p-4 mb-6">

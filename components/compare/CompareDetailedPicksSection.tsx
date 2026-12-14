@@ -50,7 +50,7 @@ unoptimized                 src={viequesTour.image}
                     Mosquito Bay, Vieques — blackout warning
                   </h3>
                   <div className="text-xs font-bold text-teal bg-seafoam px-3 h-7 inline-flex items-center rounded-full">
-                    from $112 on GetYourGuide
+                    from $112
                   </div>
                 </div>
 
@@ -122,7 +122,7 @@ unoptimized                 src={cocoaTour.image}
                     Cocoa Beach, Florida — the easy yes
                   </h3>
                   <div className="text-xs font-bold text-teal bg-seafoam px-3 h-7 inline-flex items-center rounded-full">
-                    from $100.03 on GetYourGuide
+                    from $100.03
                   </div>
                 </div>
 
@@ -194,7 +194,7 @@ unoptimized                 src={fajardoTour.image}
                     Laguna Grande, Fajardo — the convenient one
                   </h3>
                   <div className="text-xs font-bold text-teal bg-seafoam px-3 h-7 inline-flex items-center rounded-full">
-                    from $72.48 on GetYourGuide
+                    from $72.48
                   </div>
                 </div>
 
