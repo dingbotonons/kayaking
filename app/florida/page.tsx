@@ -10,16 +10,16 @@ import { FloridaPlanTripSection } from "@/components/florida/FloridaPlanTripSect
 import { FloridaFaqSection } from "@/components/florida/FloridaFaqSection";
 
 export const metadata: Metadata = {
-  title: "Bioluminescent Kayaking in Florida: Space Coast Tour Guide",
+  title: "Florida Bioluminescent Kayaking Tours — Cocoa Beach & Merritt Island Prices",
   description:
-    "Experience Florida's glowing waters in Cocoa Beach & Titusville. Compare clear kayak tours from $64.20, tonight's glow score, and summer sparkle vs winter jellies.",
+    "Florida bioluminescent kayaking tours compared: Cocoa Beach, Merritt Island & Titusville clear-kayak departures, checked prices from $50, tonight's glow score.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/florida",
   },
   openGraph: {
-    title: "Bioluminescent Kayaking in Florida: Space Coast Tour Guide",
+    title: "Florida Bioluminescent Kayaking Tours — Cocoa Beach & Merritt Island Prices",
     description:
-      "Experience Florida's glowing waters in Cocoa Beach & Titusville. Compare clear kayak tours from $64.20, tonight's glow score, and summer sparkle vs winter jellies.",
+      "Florida bioluminescent kayaking tours compared: Cocoa Beach, Merritt Island & Titusville clear-kayak departures, checked prices from $50, tonight's glow score.",
     url: "https://bioluminescentkayaking.us/florida",
     siteName: "BioluminescentKayaking.us",
     images: [

@@ -179,7 +179,7 @@ export function HowWeRankSections() {
                 See the rankings in action
               </h2>
               <p className="text-white/85 text-base mb-8 leading-relaxed">
-                Explore curated night paddles across Florida, Puerto Rico, California, and beyond with complete transparency and real-time conditions.
+                Explore curated night paddles across Florida, Puerto Rico, California, and beyond with complete transparency and latest nightly conditions.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Link

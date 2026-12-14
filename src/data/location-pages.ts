@@ -26,14 +26,14 @@ export const TOMALES_BAY_PAGE: LocationPageContent = {
   regionHref: "/california",
   href: "/california/tomales-bay",
   badge: "Point Reyes · Marin County, California",
-  h1: "Bioluminescent Kayaking in Tomales Bay, Point Reyes",
+  h1: "Point Reyes Bioluminescence: Tomales Bay Night Kayaking",
   intro:
     "A sheltered bay inside Point Reyes National Seashore where dinoflagellates light up on dark, calm nights — California's one established bioluminescent paddle, sold by local outfitters on dark-moon windows in late summer and autumn.",
   heroImage: locImage("tomales-bay").image,
   heroImageAlt: locImage("tomales-bay").imageAlt,
   heroCaptionTitle: "Tomales Bay",
   heroCaptionSub: "Point Reyes National Seashore",
-  metaTitle: "Tomales Bay Bioluminescent Kayaking: Point Reyes Night Paddles",
+  metaTitle: "Point Reyes Bioluminescence Tour: Tomales Bay Night Kayaking",
   metaDescription:
     "Kayak through glowing waters near SF! Complete guide to Tomales Bay dark-moon paddles: peak August–November season, direct outfitters, and tonight's glow score.",
   directBooking: {
@@ -117,9 +117,9 @@ export const SAN_DIEGO_PAGE: LocationPageContent = {
   heroImageAlt: "Waves rolling onto a Southern California beach at sunset",
   heroCaptionTitle: "San Diego Coast",
   heroCaptionSub: "Red-tide blooms, when they come",
-  metaTitle: "San Diego Bioluminescence Tracker: Live Red Tide & Kayak Guide",
+  metaTitle: "San Diego Bioluminescence Today: Right Now Status & Red Tide Tracker",
   metaDescription:
-    "Is San Diego glowing tonight? Real-time red tide tracker for La Jolla & Torrey Pines, why blooms cannot be scheduled, and critical warning on LED fake-glow kayaks.",
+    "Is there bioluminescence in San Diego right now? Red-tide status tracker for La Jolla & Torrey Pines, why blooms cannot be scheduled, and critical warning on LED fake-glow kayaks.",
   directBooking: {
     title: "Why there are no tour cards here",
     intro:

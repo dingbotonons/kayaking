@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Footer";
+import { SeoInternalLinks } from "@/components/ui/SeoInternalLinks";
 import { DestinationsHero } from "@/components/destinations/DestinationsHero";
 import { DestinationsTonightStrip } from "@/components/destinations/DestinationsTonightStrip";
 import { DestinationsRegionSections } from "@/components/destinations/DestinationsRegionSections";
@@ -103,6 +104,7 @@ export default function DestinationsHubPage() {
           <DestinationsRegionSections />
           <DestinationsHowToChoose />
         </main>
+        <SeoInternalLinks />
         <Footer />
       </div>
     </>

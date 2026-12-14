@@ -18,14 +18,14 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://bioluminescentkayaking.us"),
   title: "Bioluminescent Kayaking USA: Tonight's Glow Forecast & Tours",
   description:
-    "Compare 20+ glowing kayak tours in FL, PR, CA & WA. Check tonight's real-time 0–100 glow score, dark-sky moon calendar, and verified prices from $55.",
+    "49 bioluminescent kayak tours in Florida, Puerto Rico & beyond. Tonight's glow score, dark-moon calendar and checked prices from $50.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/",
   },
   openGraph: {
     title: "Bioluminescent Kayaking USA: Tonight's Glow Forecast & Tours",
     description:
-      "Compare 20+ glowing kayak tours in FL, PR, CA & WA. Check tonight's real-time 0–100 glow score, dark-sky moon calendar, and verified prices from $55.",
+      "49 bioluminescent kayak tours in Florida, Puerto Rico & beyond. Tonight's glow score, dark-moon calendar and checked prices from $50.",
     url: "https://bioluminescentkayaking.us/",
     siteName: "BioluminescentKayaking.us",
     images: [

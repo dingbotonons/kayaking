@@ -10,14 +10,14 @@ import { PuertoRicoPlanTripSection } from "@/components/puerto-rico/PuertoRicoPl
 import { PuertoRicoFaqSection } from "@/components/puerto-rico/PuertoRicoFaqSection";
 
 export const metadata: Metadata = {
-  title: "Puerto Rico Bioluminescent Bay Tours: 3 Bio Bays Compared",
+  title: "Puerto Rico Bioluminescent Bay Tours & Prices — Laguna Grande, La Parguera, Mosquito Bay",
   description:
     "Which Puerto Rico bio bay should you book now? Laguna Grande is the reliable pick, La Parguera for swimming, Mosquito Bay under a Sep 2026 blackout warning. Checked tour prices.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/puerto-rico",
   },
   openGraph: {
-    title: "Puerto Rico Bioluminescent Bay Tours: 3 Bio Bays Compared",
+    title: "Puerto Rico Bioluminescent Bay Tours & Prices — Laguna Grande, La Parguera, Mosquito Bay",
     description:
       "Which Puerto Rico bio bay should you book now? Laguna Grande is the reliable pick, La Parguera for swimming, Mosquito Bay under a Sep 2026 blackout warning. Checked tour prices.",
     url: "https://bioluminescentkayaking.us/puerto-rico",

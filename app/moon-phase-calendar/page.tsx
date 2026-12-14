@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { cacheLife } from "next/cache";
 import { connection } from "next/server";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Footer";
+import { SeoInternalLinks } from "@/components/ui/SeoInternalLinks";
 import { MoonHero } from "@/components/moon/MoonHero";
 import { BestNightsComingUp } from "@/components/moon/BestNightsComingUp";
 import { MonthGrid } from "@/components/moon/MonthGrid";
@@ -11,26 +13,22 @@ import { MoonFaqSection } from "@/components/moon/MoonFaqSection";
 import { MoonCtaBand } from "@/components/moon/MoonCtaBand";
 
 import { getMonthCalendarData } from "@/lib/moon";
+import { rollingMonthRange, nextDarkestWindow } from "@/lib/seo-dates";
 import { TourCardsSection } from "@/components/regions/TourCardsSection";
 
 
-export const metadata: Metadata = {
-  title: "Bioluminescence Moon Calendar 2026–2027: Best Dark Sky Nights",
-  description:
-    "Don't waste money paddling under a bright full moon! See month-by-month dark windows for bioluminescent kayaking, plus the moonset timing trick that saves your trip.",
-  alternates: {
-    canonical: "https://bioluminescentkayaking.us/moon-phase-calendar",
-  },
-  openGraph: {
-    title: "Bioluminescence Moon Calendar 2026–2027: Best Dark Sky Nights",
-    description:
-      "Don't waste money paddling under a bright full moon! See month-by-month dark windows for bioluminescent kayaking, plus the moonset timing trick that saves your trip.",
-    url: "https://bioluminescentkayaking.us/moon-phase-calendar",
-    siteName: "BioluminescentKayaking.us",
-    locale: "en_US",
-    type: "website",
-  },
-};
+
+export async function generateMetadata(): Promise<Metadata> {
+  "use cache";
+  cacheLife({ stale: 3600, revalidate: 86400, expire: 172800 }); // daily revalidation
+  const title = `Bioluminescence Moon Calendar: Best Dark Nights ${rollingMonthRange()}`;
+  const description = `Next darkest window: ${nextDarkestWindow()}. Month-by-month dark-moon nights for bioluminescent kayaking, plus the moonset timing trick that saves your trip.`;
+  return {
+    title, description,
+    alternates: { canonical: "https://bioluminescentkayaking.us/moon-phase-calendar" },
+    openGraph: { title, description, url: "https://bioluminescentkayaking.us/moon-phase-calendar", siteName: "BioluminescentKayaking.us", locale: "en_US", type: "website" },
+  };
+}
 
 export const instant = false; // rolling months are request-time
 
@@ -99,6 +97,7 @@ export default async function MoonPhaseCalendarPage() {
         <MoonCtaBand />
       </main>
 
+      <SeoInternalLinks />
       <Footer />
     </div>
   );

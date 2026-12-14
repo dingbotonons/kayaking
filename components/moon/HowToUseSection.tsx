@@ -56,7 +56,7 @@ export function HowToUseSection() {
                 Check the glow forecast
               </h3>
               <p className="text-base leading-7 text-ink-muted">
-                Closer to your trip, check our nightly glow forecast to factor in real-time clouds, wind and moonset times before you book.
+                Closer to your trip, check our nightly glow forecast to factor in latest clouds, wind and moonset times before you book.
               </p>
             </div>
           </div>

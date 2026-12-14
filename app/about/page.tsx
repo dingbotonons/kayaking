@@ -7,14 +7,14 @@ import { AboutSections } from "@/components/about/AboutSections";
 export const metadata: Metadata = {
   title: "About BioluminescentKayaking.us: Independent Tour & Glow Guide",
   description:
-    "Meet founder & editor Harsha Zoysa. Learn how we research 20+ USA bioluminescent kayak tours, calculate nightly 0–100 glow scores, and maintain independence.",
+    "Meet founder & editor Harsha Zoysa. Learn how we research 49 USA bioluminescent kayak tours, calculate nightly 0–100 glow scores, and maintain independence.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/about",
   },
   openGraph: {
     title: "About BioluminescentKayaking.us: Independent Tour & Glow Guide",
     description:
-      "Meet founder & editor Harsha Zoysa. Learn how we research 20+ USA bioluminescent kayak tours, calculate nightly 0–100 glow scores, and maintain independence.",
+      "Meet founder & editor Harsha Zoysa. Learn how we research 49 USA bioluminescent kayak tours, calculate nightly 0–100 glow scores, and maintain independence.",
     url: "https://bioluminescentkayaking.us/about",
     siteName: "BioluminescentKayaking.us",
     type: "website",

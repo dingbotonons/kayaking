@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
+import { cacheLife } from "next/cache";
+import { connection } from "next/server";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Footer";
+import { SeoInternalLinks } from "@/components/ui/SeoInternalLinks";
 import { ForecastHero } from "@/components/forecast/ForecastHero";
 import { TonightGlanceSection } from "@/components/forecast/TonightGlanceSection";
 import { AllLocationsSection } from "@/components/forecast/AllLocationsSection";
@@ -18,25 +21,23 @@ import type { TonightCardData } from "@/components/home/TonightGlowSection";
 import { getTonightConditions } from "@/lib/conditions";
 import { getNextDarkNights } from "@/lib/glow";
 import { TourCardsSection } from "@/components/regions/TourCardsSection";
+import { todayLong } from "@/lib/seo-dates";
 
 
-export const metadata: Metadata = {
-  title: "Tonight's Bioluminescence Forecast (0–100 Glow Score) | 12 Bays",
-  description:
-    "Will it glow tonight? Real-time 0–100 bioluminescent kayak forecast for FL, PR, CA & WA. Live moon darkness, cloud cover, wind, and season ratings.",
-  alternates: {
-    canonical: "https://bioluminescentkayaking.us/glow-forecast",
-  },
-  openGraph: {
-    title: "Tonight's Bioluminescence Forecast (0–100 Glow Score) | 12 Bays",
-    description:
-      "Will it glow tonight? Real-time 0–100 bioluminescent kayak forecast for FL, PR, CA & WA. Live moon darkness, cloud cover, wind, and season ratings.",
-    url: "https://bioluminescentkayaking.us/glow-forecast",
-    siteName: "BioluminescentKayaking.us",
-    locale: "en_US",
-    type: "website",
-  },
-};
+
+export const instant = false; // dynamic date metadata renders per-request
+
+export async function generateMetadata(): Promise<Metadata> {
+  "use cache";
+  cacheLife({ stale: 3600, revalidate: 86400, expire: 172800 }); // daily revalidation
+  const title = "Bioluminescence Tonight? Glow Forecast — Florida, Puerto Rico, California";
+  const description = `Will it glow tonight, ${todayLong()}? Nightly 0–100 glow score for Florida, Puerto Rico, California & Washington — moon darkness, cloud, wind and season, updated daily.`;
+  return {
+    title, description,
+    alternates: { canonical: "https://bioluminescentkayaking.us/glow-forecast" },
+    openGraph: { title, description, url: "https://bioluminescentkayaking.us/glow-forecast", siteName: "BioluminescentKayaking.us", locale: "en_US", type: "website" },
+  };
+}
 
 export default async function GlowForecastPage() {
   const tonightCards: TonightCardData[] = await Promise.all(
@@ -104,6 +105,7 @@ export default async function GlowForecastPage() {
         <ForecastCtaBand />
       </main>
 
+      <SeoInternalLinks />
       <Footer />
     </div>
   );

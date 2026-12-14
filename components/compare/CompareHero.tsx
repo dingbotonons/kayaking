@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { TOURS } from "@/src/data/tours";
 import Link from "next/link";
 import { ChevronRight } from "@/components/ui/Icons";
 import { Container } from "@/components/ui/Container";
@@ -40,7 +41,7 @@ export function CompareHero() {
             side. Pick the good one near where you&apos;re staying, on a dark night.
           </p>
           <div className="flex flex-wrap gap-2 text-[11px] font-extrabold uppercase tracking-wider">
-            <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">37 tours</span>
+            <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">{TOURS.length} tours</span>
             <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">2 providers</span>
             <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">Checked Prices</span>
           </div>

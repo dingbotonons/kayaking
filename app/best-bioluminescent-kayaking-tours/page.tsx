@@ -10,37 +10,30 @@ import { CompareTableSection } from "@/components/compare/CompareTableSection";
 import { CompareDetailedPicksSection } from "@/components/compare/CompareDetailedPicksSection";
 import { CompareHowWePickAndTripTypeSections } from "@/components/compare/CompareHowWePickAndTripTypeSections";
 import { CompareFaqAndCtaSections } from "@/components/compare/CompareFaqAndCtaSections";
-import { getTourById } from "@/src/data/tours";
+import { getTourById, TOURS } from "@/src/data/tours";
 
 // The four Quick Picks, in the same order the page shows them.
 // Schema is generated from tours.ts so prices can never drift from
 // the visible page (blueprint §8: Product + Offer, identical data).
 const QUICK_PICK_IDS = ["t140169", "t1470618", "t437542", "t400689"];
 
-export const metadata: Metadata = {
-  title: "10 Best Bioluminescent Kayaking Tours in the USA (Ranked)",
-  description:
-    "All bioluminescent kayaking tours compared across Florida, Puerto Rico & Washington — prices side by side, filterable by region, clear kayak, swim and transport.",
-  alternates: {
-    canonical: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours",
-  },
-  openGraph: {
-    title: "10 Best Bioluminescent Kayaking Tours in the USA (Ranked)",
-    description:
-      "All bioluminescent kayaking tours compared across Florida, Puerto Rico & Washington — prices side by side, filterable by region, clear kayak, swim and transport.",
-    url: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours",
-    siteName: "BioluminescentKayaking.us",
-    type: "website",
-    images: [
-      {
-        url: "https://lh3.googleusercontent.com/aida-public/AB6AXuBCunOJXLpVIkmUU_nGz3ZvMAOodZ8aEdcw20qi5lRv17Bja8uxR40opSlJjJY9Tf_QfO-YQQyjzhMBi06j40xwO5svRAQakBcBzACdBFXiG3ghB7raUfDjcERX57W4xfIlG6eOBDw3FX-6BAugC5dob03oFzYi8XrAgXFqppER6YwynljGMTPaDezFUYypJaDeBFmLOSZf5YXeAoORqIM_eCzq_k81x2S5tHZsbjmah3PmLu6C_R2oML8QiZ2u_5CImK4N-ji_ImNa",
-        width: 1200,
-        height: 800,
-        alt: "Kayakers in clear transparent kayaks paddling on glowing bioluminescent water at dusk",
-      },
-    ],
-  },
-};
+export function generateMetadata(): Metadata {
+  const count = TOURS.length;
+  const minPrice = Math.min(...TOURS.map((t) => t.startingPrice ?? Infinity));
+  const title = `${count} Bioluminescent Kayak Tours Compared — Prices From $${Math.floor(minPrice)}`;
+  const description = `All ${count} bioluminescent kayak tours compared across Florida, Puerto Rico & Washington — checked prices from $${Math.floor(minPrice)}, filter by region, clear kayak, swim and transport.`;
+  return {
+    title,
+    description,
+    alternates: { canonical: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours" },
+    openGraph: {
+      title, description,
+      url: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours",
+      siteName: "BioluminescentKayaking.us", type: "website",
+      images: [{ url: "https://bioluminescentkayaking.us/images/hero.webp", width: 1200, height: 630, alt: "Kayakers paddling through glowing water at dusk" }],
+    },
+  };
+}
 
 export default function BestBioluminescentKayakingToursPage() {
   const jsonLd = {

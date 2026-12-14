@@ -5,14 +5,14 @@ import { GlowMethodHero } from "@/components/glow-method/GlowMethodHero";
 import { GlowMethodSections } from "@/components/glow-method/GlowMethodSections";
 
 export const metadata: Metadata = {
-  title: "How Our Glow Forecast Works: Moon, Weather & Season Formula",
+  title: "How Our Glow Score Works: Moon, Weather & Season Formula",
   description:
     "The math behind our 0–100 nightly glow score: SunCalc lunar darkness, Open-Meteo cloud cover & wind, NOAA water readings, and biological season baselines.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/glow-forecast-method",
   },
   openGraph: {
-    title: "How Our Glow Forecast Works: Moon, Weather & Season Formula",
+    title: "How Our Glow Score Works: Moon, Weather & Season Formula",
     description:
       "The math behind our 0–100 nightly glow score: SunCalc lunar darkness, Open-Meteo cloud cover & wind, NOAA water readings, and biological season baselines.",
     url: "https://bioluminescentkayaking.us/glow-forecast-method",
