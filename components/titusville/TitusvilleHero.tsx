@@ -83,7 +83,7 @@ export function TitusvilleHero() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden shadow-sm border border-teal/10">
               <Image
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeT1WnpbtSvCfn1qP0D1R295Rk-fK2P3wbEyIElBIfOqsMDkLiB1Wmzxls2UH7fA7VpeKjk2T4edjivnMKw8WupKYEAMoi7ZE2v59YcljYc9Y_0rFR93QrTr-CLmZc6VbxJEX8lcJUqjUPHFhbTrsrQvvR50d6GBCgVtJQEqJrI6lXjfEzgVBsqcRwc_frt3dHmv6B7ta9_-gzWEjYHZsrrzhP81zFzef54PzvPnZ5jdoHlYmySAmagkxzFUKf6ptMHJWvApd_B562"
+unoptimized                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeT1WnpbtSvCfn1qP0D1R295Rk-fK2P3wbEyIElBIfOqsMDkLiB1Wmzxls2UH7fA7VpeKjk2T4edjivnMKw8WupKYEAMoi7ZE2v59YcljYc9Y_0rFR93QrTr-CLmZc6VbxJEX8lcJUqjUPHFhbTrsrQvvR50d6GBCgVtJQEqJrI6lXjfEzgVBsqcRwc_frt3dHmv6B7ta9_-gzWEjYHZsrrzhP81zFzef54PzvPnZ5jdoHlYmySAmagkxzFUKf6ptMHJWvApd_B562"
                 alt="Kayakers paddling through tranquil bioluminescent waters at night near Titusville in Merritt Island National Wildlife Refuge"
                 fill
                 priority

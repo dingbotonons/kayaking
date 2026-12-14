@@ -23,10 +23,17 @@ const nextConfig: NextConfig = {
       {
         protocol: "https",
         hostname: "lh3.googleusercontent.com",
+        pathname: "/**",
       },
       {
         protocol: "https",
         hostname: "cdn.getyourguide.com",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "media.tacdn.com",
+        pathname: "/**",
       },
     ],
   },

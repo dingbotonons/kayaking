@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { MapPin, ExternalLink } from "@/components/ui/Icons";
-import { AFFILIATE_REL } from "@/lib/affiliates";
+import { AFFILIATE_REL, buildViatorUrl } from "@/lib/affiliates";
 import { getTourById } from "@/src/data/tours";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
@@ -48,6 +48,8 @@ export function CompareQuickPicksSection() {
       url: tour.affiliateUrl,
       image: tour.image,
       imageAlt: tour.imageAlt,
+      viatorUrl: buildViatorUrl(tour.viatorProductCode, tour.viatorSlugPath),
+      viatorPrice: tour.viatorPrice,
     };
   });
 
@@ -67,7 +69,7 @@ export function CompareQuickPicksSection() {
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden">
                 <Image
-                  src={card.image}
+unoptimized                   src={card.image}
                   alt={card.imageAlt}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -81,7 +83,7 @@ export function CompareQuickPicksSection() {
                     {card.badge}
                   </span>
                   <span className="text-xs font-semibold text-teal bg-seafoam px-2.5 h-7 inline-flex items-center rounded-md">
-                    {card.provider}
+                    {card.viatorUrl ? "GetYourGuide · Viator" : card.provider}
                   </span>
                 </div>
 
@@ -95,12 +97,17 @@ export function CompareQuickPicksSection() {
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-teal/10 flex items-center justify-between mt-auto">
+              <div className="pt-4 border-t border-teal/10 flex flex-wrap items-center justify-between mt-auto">
                 <div>
                   <span className="block text-xs text-ink/50">from</span>
                   <span className="font-serif text-xl font-bold text-teal">{card.price}</span>
                 </div>
-                {card.anchorId ? (
+                {card.viatorUrl && (
+                    <a href={card.viatorUrl} target="_blank" rel={AFFILIATE_REL} className="block w-full text-right text-xs font-bold text-teal underline mt-2 order-3">
+                      Viator{card.viatorPrice ? ` from $${card.viatorPrice}` : ""} →
+                    </a>
+                  )}
+                  {card.anchorId ? (
                   <a
                     href={card.anchorId}
                     className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 rounded-md text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"

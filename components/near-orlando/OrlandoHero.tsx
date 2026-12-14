@@ -76,7 +76,7 @@ export function OrlandoHero() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden shadow-sm border border-teal/10">
               <Image
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgWnf2EFYBKMiFWxNJT52sHHuY9erD53CwNfF0wAIjXfPb2xJCajEZwjhD-aD60Q4j1lybJcmjnGed__G0wxnP06mujn0YMPTametpcBPZV8I5yn91YGraCfn1I_axctulfpSy2dK4pp3L48e_I8o2WqIFGhNhohr7WSNY-I5IGM98a02xIJgh5I8xYuSKaOQT1xUvUMhBmt2cac2EW3UbPQO_NrTnXeH0BuPF5AgWSdHOP8QvrtBUxc_6KpZi6Uz4swOgDD5MaHU-"
+unoptimized                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgWnf2EFYBKMiFWxNJT52sHHuY9erD53CwNfF0wAIjXfPb2xJCajEZwjhD-aD60Q4j1lybJcmjnGed__G0wxnP06mujn0YMPTametpcBPZV8I5yn91YGraCfn1I_axctulfpSy2dK4pp3L48e_I8o2WqIFGhNhohr7WSNY-I5IGM98a02xIJgh5I8xYuSKaOQT1xUvUMhBmt2cac2EW3UbPQO_NrTnXeH0BuPF5AgWSdHOP8QvrtBUxc_6KpZi6Uz4swOgDD5MaHU-"
                 alt="Family driving east from Orlando toward bioluminescent waters at twilight"
                 fill
                 priority

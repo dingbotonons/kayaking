@@ -30,7 +30,7 @@ export function CompareDetailedPicksSection() {
           >
             <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full aspect-[4/3] lg:aspect-auto">
               <Image
-                src={viequesTour.image}
+unoptimized                 src={viequesTour.image}
                 alt={viequesTour.imageAlt}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
@@ -102,7 +102,7 @@ export function CompareDetailedPicksSection() {
           >
             <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full aspect-[4/3] lg:aspect-auto">
               <Image
-                src={cocoaTour.image}
+unoptimized                 src={cocoaTour.image}
                 alt={cocoaTour.imageAlt}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
@@ -174,7 +174,7 @@ export function CompareDetailedPicksSection() {
           >
             <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full aspect-[4/3] lg:aspect-auto">
               <Image
-                src={fajardoTour.image}
+unoptimized                 src={fajardoTour.image}
                 alt={fajardoTour.imageAlt}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"

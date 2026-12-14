@@ -40,6 +40,13 @@ export interface Tour {
   image: string;
   imageAlt: string;
   slug: string;
+  /** Viator mapping (approval 2026-12-15). UI stays hidden until pid set. */
+  viatorProductCode?: string;
+  viatorSlugPath?: string;
+  viatorPrice?: number | null;
+  viatorRating?: number | null;
+  viatorReviews?: number | null;
+  viatorCheckedDate?: string;
 }
 
 export const PRICE_CHECKED_DATE = "12 Nov 2026";
@@ -119,7 +126,7 @@ export const TOURS: Tour[] = [
     rating: 4.5,
     reviewCount: 169,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/53e7561d192f8e71e97d154c6fe2a2bac2d655cc9e7b86893a62f53e9b6a789f.jpg",
+    image: "/images/tours/t697907.jpg",
     imageAlt: "Bioluminescent Kayak Tour, Cocoa Beach & Merritt Island — GetYourGuide tour photo",
   }),
   currentTour({
@@ -136,7 +143,7 @@ export const TOURS: Tour[] = [
     rating: 4.7,
     reviewCount: 108,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/e58a30cbeca619e2c35d26c0d36634a38ca641fe0f74e150dd97d51c2ab069fe.jpeg",
+    image: "/images/tours/t922494.jpeg",
     imageAlt: "Vieques: Bioluminescent Bay Full Clear Kayaking — GetYourGuide tour photo",
   }),
   currentTour({
@@ -153,7 +160,13 @@ export const TOURS: Tour[] = [
     rating: 4.4,
     reviewCount: 311,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/5f2181ef0dc0d.jpeg",
+    image: "/images/tours/t140169.jpeg",
+    viatorProductCode: "d23854-115023P2",
+    viatorSlugPath: "/tours/Fajardo/Bioluminescent-Bay-Night-Kayaking-Tour-8-00pm-Laguna-Grande-Fajardo/d23854-115023P2",
+    viatorPrice: 104.25,
+    viatorRating: 4.4,
+    viatorReviews: 311,
+    viatorCheckedDate: "15 Dec 2026",
     imageAlt: "Fajardo: Bio Bay Kayak Tour — GetYourGuide tour photo",
   }),
 
@@ -172,7 +185,11 @@ export const TOURS: Tour[] = [
     rating: 5.0,
     reviewCount: 1,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/1a52f495ac2eeb8004c0b57951a6a81ac2a59a3caa139714a4927b00c718beea.png",
+    image: "/images/tours/t1470618.png",
+    viatorProductCode: "d25319-86301P8",
+    viatorSlugPath: "/tours/Cocoa-Beach/Florida-Bioluminescence-Clear-Kayak-Tour-Cocoa-Beach-Kiwanis-Island/d25319-86301P8",
+    viatorPrice: 80,
+    viatorCheckedDate: "15 Dec 2026",
     imageAlt: "Florida: Clear Bottom Bioluminescent Kayak Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -190,7 +207,7 @@ export const TOURS: Tour[] = [
     rating: null,
     reviewCount: null,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/461b82ec8a91a18a7fbaddc69c32adb8582d2a62c21055ca52b6d54bd0237235.png",
+    image: "/images/tours/t1470567.png",
     imageAlt: "Florida: LED Night Kayak Tour with Comb Jellies — GetYourGuide tour photo",
   }),
 
@@ -209,7 +226,11 @@ export const TOURS: Tour[] = [
     rating: null,
     reviewCount: null,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/403d1b3c113629c88d38e04515b4f3e100b4f1e39c9d36d2898262493c953e70.jpg",
+    image: "/images/tours/t1171174.jpg",
+    viatorProductCode: "d25319-86301P1",
+    viatorSlugPath: "/tours/Cocoa-Beach/Bioluminescence-Kayaking-tour/d25319-86301P1",
+    viatorPrice: 60,
+    viatorCheckedDate: "15 Dec 2026",
     imageAlt: "Titusville: Bioluminescent Clear Kayak Tour — GetYourGuide tour photo",
   }),
 
@@ -228,7 +249,13 @@ export const TOURS: Tour[] = [
     rating: 4.9,
     reviewCount: 46,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/56fbf884f6d1aa5c821ff30e512fd50bd0b5857c549ce8cd1aa3607df30abf0a.png",
+    image: "/images/cocoa_beach.webp",
+    viatorProductCode: "d663-329335P6",
+    viatorSlugPath: "/tours/Orlando/Bioluminescence-Kayak-Adventure-Near-Orlando/d663-329335P6",
+    viatorPrice: 85,
+    viatorRating: 4.9,
+    viatorReviews: 46,
+    viatorCheckedDate: "15 Dec 2026",
     imageAlt: "Orlando: Magic After Dark Bioluminescence Kayak Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -245,7 +272,7 @@ export const TOURS: Tour[] = [
     rating: 4.3,
     reviewCount: 79,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/a0430e6dda1f50e842aca122453234d02c5b2bad1822fb962850af0b8ddfd873.jpeg",
+    image: "/images/tours/t478208.jpeg",
     imageAlt: "Orlando: Bioluminescence Clear Kayaking or Paddleboarding — GetYourGuide tour photo",
   }),
 
@@ -264,7 +291,7 @@ export const TOURS: Tour[] = [
     rating: 4.4,
     reviewCount: 53,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/6f9b6dc7b342c9a721ca6ef7aaf7a90f2a7829370584012d4c9584b19e34db89.jpg",
+    image: "/images/tours/t999419.jpg",
     imageAlt: "Vieques: Bioluminescent Bay Kayak Night Tour with Guide — GetYourGuide tour photo",
   }),
   currentTour({
@@ -281,7 +308,7 @@ export const TOURS: Tour[] = [
     rating: 4.7,
     reviewCount: 12,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/8c20e09cfb5f4d6e1ca8aa8be7baf87e039c06ce15fffd2b86d3be51476747d7.png",
+    image: "/images/tours/t1202092.png",
     imageAlt: "Vieques Island: Clear Kayaking Biobay Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -298,7 +325,7 @@ export const TOURS: Tour[] = [
     rating: 4.3,
     reviewCount: 32,
     tourType: "clear canoe",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/5bbc128ec96d4f04443c950b9ca567772aa1d5ed36bbb2d314b73714851456f8.jpeg",
+    image: "/images/tours/t1083143.jpeg",
     imageAlt: "Transparent Canoe in the Bioluminescent Bay in Vieques — GetYourGuide tour photo",
   }),
   currentTour({
@@ -315,7 +342,7 @@ export const TOURS: Tour[] = [
     rating: 4.1,
     reviewCount: 69,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/9884ce6853c856b624b4aee097c67ce64736a293db78dd269df73fdbea56e8a4.jpg",
+    image: "/images/tours/t1314316.jpg",
     imageAlt: "Vieques: Bioluminescent Bay Night Clear Kayak Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -332,7 +359,7 @@ export const TOURS: Tour[] = [
     rating: 4.5,
     reviewCount: 54,
     tourType: "boat",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/641666503dd5a.jpeg",
+    image: "/images/tours/t417387.jpeg",
     imageAlt: "Vieques: Bioluminescent Bay Boat Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -349,7 +376,7 @@ export const TOURS: Tour[] = [
     rating: 5.0,
     reviewCount: 1,
     tourType: "clear kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/97dc482cfd092023bb87280716fc1b68870a0d8b42c9aafe5379272602b3dacb.png",
+    image: "/images/tours/t1363631.png",
     imageAlt: "Vieques: Bioluminescent Bay Clear Kayak Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -366,7 +393,7 @@ export const TOURS: Tour[] = [
     rating: 5.0,
     reviewCount: 1,
     tourType: "clear kayak + boat transfer",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/33eaa6326e37118dcff5bbb3f6b4597d99b13b829264e1e4410289dd7a3f6cbf.png",
+    image: "/images/tours/t1282407.png",
     imageAlt: "Vieques Bio Bay Kayak Experience — From Mainland Puerto Rico — GetYourGuide tour photo",
   }),
 
@@ -385,7 +412,7 @@ export const TOURS: Tour[] = [
     rating: 4.6,
     reviewCount: 275,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/603ff10dc4c6f.jpeg",
+    image: "/images/tours/t22181.jpeg",
     imageAlt: "Fajardo: Bioluminescent Lagoon Kayak or Full Moon Kayak Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -402,7 +429,7 @@ export const TOURS: Tour[] = [
     rating: 4.0,
     reviewCount: 57,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/0cbc7beefb3bb6b234d6238be3081dc2ac92883e9a09f7db17c54d96d26423c.jpg",
+    image: "/images/puerto_rico.webp",
     imageAlt: "Fajardo: Bioluminescent Bay Kayak Tour in Puerto Rico — GetYourGuide tour photo",
   }),
 
@@ -421,7 +448,7 @@ export const TOURS: Tour[] = [
     rating: 4.8,
     reviewCount: 581,
     tourType: "boat + swim",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/63996a2fae035.jpeg",
+    image: "/images/tours/t437542.jpeg",
     imageAlt: "La Parguera: Sunset and Biobay or Late Night Biobay Cruise — GetYourGuide tour photo",
   }),
   currentTour({
@@ -438,7 +465,7 @@ export const TOURS: Tour[] = [
     rating: 4.6,
     reviewCount: 296,
     tourType: "boat + swim",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/f3e49ef964723d3b89505149f81b7e342cc75e7d4a9979f48abad23e5fe12a44.jpeg",
+    image: "/images/tours/t885721.jpeg",
     imageAlt: "La Parguera: Bioluminescent Bay Boat Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -455,7 +482,13 @@ export const TOURS: Tour[] = [
     rating: 4.8,
     reviewCount: 106,
     tourType: "water bike",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/2a9e513979753b6b7cad799a385f1e60d02d84ffd80aba43e2d0a2d91267c651.jpeg",
+    image: "/images/tours/t714293.jpeg",
+    viatorProductCode: "d36-161836P4",
+    viatorSlugPath: "/tours/Puerto-Rico/La-Parguera-Bioluminescent-Chiliboats-Guided-Experiences/d36-161836P4",
+    viatorPrice: 79,
+    viatorRating: 4.8,
+    viatorReviews: 106,
+    viatorCheckedDate: "15 Dec 2026",
     imageAlt: "La Parguera: Bioluminescent Bay Water Bike Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -472,7 +505,11 @@ export const TOURS: Tour[] = [
     rating: null,
     reviewCount: null,
     tourType: "boat",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/4e725c765f8e7937ecd618329548a5c67495a3372b00a19998fd67f2a3bac3c3.jpeg",
+    image: "/images/la_parguera.webp",
+    viatorProductCode: "d36-161836P15",
+    viatorSlugPath: "/tours/Puerto-Rico/La-Parguera-Bioluminescent-Bay-Boat-Tour/d36-161836P15",
+    viatorPrice: 79,
+    viatorCheckedDate: "15 Dec 2026",
     imageAlt: "La Parguera: Bioluminescent Bay Boat Tour — Small Group — GetYourGuide tour photo",
   }),
   currentTour({
@@ -489,7 +526,7 @@ export const TOURS: Tour[] = [
     rating: 5.0,
     reviewCount: 1,
     tourType: "boat + swim",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/26515b59f16b53ce61f5fbf764689278cd29dd550738272f0679b0c77568ba24.png",
+    image: "/images/tours/t1427696.png",
     imageAlt: "Puerto Rico Bioluminescent Bay Boat Tour with Swim — GetYourGuide tour photo",
   }),
 
@@ -508,7 +545,7 @@ export const TOURS: Tour[] = [
     rating: 4.1,
     reviewCount: 615,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/da8a232735fece84.jpeg",
+    image: "/images/tours/t400689.jpeg",
     imageAlt: "From San Juan: Bioluminescent Bay Kayak Adventure at Night — GetYourGuide tour photo",
   }),
   currentTour({
@@ -525,7 +562,7 @@ export const TOURS: Tour[] = [
     rating: 4.4,
     reviewCount: 96,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/5cad409c62144.jpeg",
+    image: "/images/tours/t230407.jpeg",
     imageAlt: "San Juan: Bioluminescent Laguna Grande Bay Night Kayaking — GetYourGuide tour photo",
   }),
   currentTour({
@@ -542,7 +579,7 @@ export const TOURS: Tour[] = [
     rating: 4.6,
     reviewCount: 167,
     tourType: "regular kayak (combo)",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/61e9a647a0567.png",
+    image: "/images/tours/t400232.png",
     imageAlt: "From San Juan: El Yunque Rainforest & Bio Bay Kayak Combo — GetYourGuide tour photo",
   }),
   currentTour({
@@ -559,7 +596,7 @@ export const TOURS: Tour[] = [
     rating: 4.7,
     reviewCount: 248,
     tourType: "regular kayak (combo)",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/6480a3848b7b6.jpeg",
+    image: "/images/tours/t279767.jpeg",
     imageAlt: "San Juan: El Yunque and Bio Bay Full-Day Tour with Transport — GetYourGuide tour photo",
   }),
   currentTour({
@@ -576,7 +613,7 @@ export const TOURS: Tour[] = [
     rating: null,
     reviewCount: null,
     tourType: "boat + swim",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/6206c2734c480.png",
+    image: "/images/tours/t406943.png",
     imageAlt: "From San Juan: La Parguera Glowing Bio Bay Boat Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -593,7 +630,7 @@ export const TOURS: Tour[] = [
     rating: 4.5,
     reviewCount: 8,
     tourType: "boat + swim",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/de21834b6b621f94dcd98e4937e9f12b8ec791f334260add7f8c9f18ced79969.jpeg",
+    image: "/images/tours/t1508483.jpeg",
     imageAlt: "San Juan to La Parguera Bio Bay Boat Ride and Swimming — GetYourGuide tour photo",
   }),
 
@@ -612,7 +649,7 @@ export const TOURS: Tour[] = [
     rating: 4.3,
     reviewCount: 9,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/fa85cf99d591c32d49d2d48a0f91c57d5f6ecd5b423ad7f3f188cd6d5c6bd2b7.jpeg",
+    image: "/images/tours/t781875.jpeg",
     imageAlt: "Bioluminescence Night Paddle — GetYourGuide tour photo",
   }),
   currentTour({
@@ -629,7 +666,11 @@ export const TOURS: Tour[] = [
     rating: null,
     reviewCount: null,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/251f5db4d39e3624ac83a7c9c2b3e219e60cf5f236528efa23166af99cdc62c4.jpg",
+    image: "/images/tours/t1520890.jpg",
+    viatorProductCode: "d30630-169809P2",
+    viatorSlugPath: "/tours/San-Juan-Islands/Bioluminescence-and-Sunset-Kayak-Tour-in-the-San-Juan-Islands/d30630-169809P2",
+    viatorPrice: 175,
+    viatorCheckedDate: "15 Dec 2026",
     imageAlt: "Friday Harbor: Sunset Bioluminescence Kayak Tour — GetYourGuide tour photo",
   }),
   currentTour({
@@ -646,7 +687,7 @@ export const TOURS: Tour[] = [
     rating: 4.4,
     reviewCount: 20,
     tourType: "regular kayak",
-    image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=70%2Cwidth=800%2Cheight=500/tour_img/b801d306937df4f6b79ffc456c3cd2fda5693bc2d8636981d02c53faf122c106.jpg",
+    image: "/images/tours/t969515.jpg",
     imageAlt: "Eastsound: Orcas Island Bioluminescent Kayak Tour — GetYourGuide tour photo",
   }),
 ];

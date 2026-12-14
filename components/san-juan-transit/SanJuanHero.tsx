@@ -69,7 +69,7 @@ export function SanJuanHero() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden shadow-sm border border-teal/10">
               <Image
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoNEYOADeAmzNoaFjsDKbMaaZuI4YKJjS-u5N8TPlc0OQHchVIbt2IcJQF8xzlE4yhNRFY9z_re-cV2730Gn81CF_2BAdqcyu_zaQNT_SSuJ3I5UU10Q7ixLIZ3k90n-GEDQ6U0xzYphJoKgHi9DyfClNuztaQcpOxIwgR2G2EqApgGabxQqSRedVbvZhI0-TR8u9fvkkXi9PZzDnPmmHYerkbTAxRD3hRvEkPphIMS7cThXi4-OG18-h1k7MDqZPtHBNcSa3-p05h"
+unoptimized                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoNEYOADeAmzNoaFjsDKbMaaZuI4YKJjS-u5N8TPlc0OQHchVIbt2IcJQF8xzlE4yhNRFY9z_re-cV2730Gn81CF_2BAdqcyu_zaQNT_SSuJ3I5UU10Q7ixLIZ3k90n-GEDQ6U0xzYphJoKgHi9DyfClNuztaQcpOxIwgR2G2EqApgGabxQqSRedVbvZhI0-TR8u9fvkkXi9PZzDnPmmHYerkbTAxRD3hRvEkPphIMS7cThXi4-OG18-h1k7MDqZPtHBNcSa3-p05h"
                 alt="San Juan Puerto Rico coastline and historic walls at twilight"
                 fill
                 priority

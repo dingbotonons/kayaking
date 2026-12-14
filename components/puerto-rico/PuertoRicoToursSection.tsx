@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ProviderPrices } from "@/components/regions/ProviderPrices";
 import { AFFILIATE_REL } from "@/lib/affiliates";
 import { getTourById, PRICE_CHECKED_DATE, type Tour } from "@/src/data/tours";
 import { Section } from "@/components/ui/Section";
@@ -31,7 +32,7 @@ export function PuertoRicoToursSection() {
                 <div>
                   <div className="relative aspect-[16/10] w-full">
                     <Image
-                      src={t.image}
+unoptimized                       src={t.image}
                       alt={t.imageAlt}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
@@ -64,24 +65,7 @@ export function PuertoRicoToursSection() {
                   </div>
                 </div>
 
-                <div className="p-6 pt-0 border-t border-border-soft flex items-center justify-between">
-                  <div>
-                    <span className="text-[11px] text-ink/60 uppercase tracking-wider block font-sans">
-                      Checked price
-                    </span>
-                    <span className="font-serif text-xl font-extrabold text-teal">
-                      {t.priceFormatted}
-                    </span>
-                  </div>
-                  <a
-                    href={t.affiliateUrl}
-                    target="_blank"
-                    rel={AFFILIATE_REL}
-                    className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150"
-                  >
-                    Check Dates
-                  </a>
-                </div>
+                <div className="p-6 pt-0 border-t border-border-soft"><ProviderPrices tour={t} /></div>
               </div>
             );
           })}

@@ -6,6 +6,7 @@ import { LocationPinIcon, ClockIcon } from "./Icons";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { SectionHeader } from "@/components/ui/SectionHeader";
+import { ProviderPrices } from "@/components/regions/ProviderPrices";
 
 interface BestToursSectionProps {
   tours: Tour[];
@@ -23,7 +24,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
         <SectionHeader
           titleId="best-tours-heading"
           title="Best bioluminescent kayaking tours"
-          intro="Our current bookable picks on GetYourGuide — launch points, ratings and checked prices."
+          intro="Our current bookable picks on GetYourGuide and Viator — launch points, ratings and checked prices."
           align="center"
         />
 
@@ -38,7 +39,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
               >
                 <div className="aspect-[16/10] relative overflow-hidden">
                   <Image
-                    src={tour.image}
+unoptimized                     src={tour.image}
                     alt={tour.imageAlt}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
@@ -78,24 +79,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
                     </div>
                   </div>
 
-                  <div className="pt-4 border-t border-border-soft flex items-center justify-between">
-                    <div>
-                      <span className="text-xs text-ink-muted block">
-                        Prices checked {tour.priceCheckedDate}
-                      </span>
-                      <span className="font-serif text-xl font-bold text-teal">
-                        {tour.priceFormatted}
-                      </span>
-                    </div>
-                    <a
-                      href={affiliateHref}
-                      target="_blank"
-                      rel={AFFILIATE_REL}
-                      className="inline-flex items-center justify-center text-sm bg-coral hover:bg-coral-hover text-[#16262B] h-12 px-6 rounded-md font-bold shadow-sm transition-all duration-150 active:scale-95"
-                    >
-                      Check dates on GetYourGuide →
-                    </a>
-                  </div>
+                  <div className="pt-4 border-t border-border-soft"><ProviderPrices tour={tour} /></div>
                 </div>
               </div>
             );

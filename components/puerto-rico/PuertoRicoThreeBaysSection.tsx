@@ -78,7 +78,7 @@ export function PuertoRicoThreeBaysSection() {
               <div>
                 <div className="relative aspect-[4/3] w-full">
                   <Image
-                    src={card.image}
+unoptimized                     src={card.image}
                     alt={card.imageAlt}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"

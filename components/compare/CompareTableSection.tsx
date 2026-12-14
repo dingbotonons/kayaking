@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { ExternalLink } from "@/components/ui/Icons";
-import { AFFILIATE_REL } from "@/lib/affiliates";
+import { AFFILIATE_REL, buildViatorUrl, VIATOR_LIVE } from "@/lib/affiliates";
 import { TOURS, PRICE_CHECKED_DATE, type Tour } from "@/src/data/tours";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
@@ -93,6 +93,9 @@ export function CompareTableSection() {
                   <th scope="col" className="py-4 px-4">
                     From
                   </th>
+                  <th scope="col" className="py-4 px-4">
+                    Provider
+                  </th>
                   <th scope="col" className="py-4 px-6 text-right">
                     Action
                   </th>
@@ -103,7 +106,7 @@ export function CompareTableSection() {
                   <Fragment key={group.slug}>
                     <tr className="bg-seafoam/30 border-y border-teal/10">
                       <td
-                        colSpan={6}
+                        colSpan={7}
                         className="py-3 px-6 text-xs font-bold uppercase tracking-wider text-teal"
                       >
                         {group.label} · {group.rows.length} kayak{" "}
@@ -130,6 +133,12 @@ export function CompareTableSection() {
                         >
                           {row.price}
                         </td>
+                        <td className="py-5 px-4 text-ink/80">
+                          GetYourGuide
+                          {VIATOR_LIVE && row.tour.viatorProductCode
+                            ? ` · Viator${row.tour.viatorPrice ? ` from $${row.tour.viatorPrice}` : ""}`
+                            : ""}
+                        </td>
                         <td className="py-5 px-6 text-right">
                           <a
                             href={row.tour.affiliateUrl}
@@ -140,6 +149,25 @@ export function CompareTableSection() {
                             <span>Check dates</span>
                             <ExternalLink className="w-3.5 h-3.5" />
                           </a>
+                          {VIATOR_LIVE &&
+                            buildViatorUrl(
+                              row.tour.viatorProductCode,
+                              row.tour.viatorSlugPath
+                            ) && (
+                              <a
+                                href={
+                                  buildViatorUrl(
+                                    row.tour.viatorProductCode,
+                                    row.tour.viatorSlugPath
+                                  )!
+                                }
+                                target="_blank"
+                                rel={AFFILIATE_REL}
+                                className="block mt-2 text-xs font-bold text-teal underline"
+                              >
+                                Viator dates →
+                              </a>
+                            )}
                         </td>
                       </tr>
                     ))}

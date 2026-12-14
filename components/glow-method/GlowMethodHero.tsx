@@ -43,7 +43,7 @@ export function GlowMethodHero() {
         {/* Hero Atmosphere Strip */}
         <div className="relative rounded-lg overflow-hidden shadow-sm border border-teal/15 aspect-[16/9] sm:aspect-[24/8] max-h-64 bg-teal/10">
           <Image
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQAETEveTlBKOM5T1h5UN6Gg3SMOihCf9CupzaINPLzHh3WW0n73IKyubsnkcwXoeKB-YifpGwASrGrFEWtof8nDLc7Qr63PXVvwE2sfvqCuCKo-9lSxdir0o5LqTeCcoBb2nUR3TZCiWDot7o5CiSJttrE4xnw9c29Y0a1rWaLG4N3lfNKXVgfQG4cFcJt14jVN0yvTulCZQSPQttzMSJAsTWv6nBfFM5Mu5zEDS31HCJ6bQ0w_wCTNtSw2KNuwX41cPrbuLilTbO"
+unoptimized             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQAETEveTlBKOM5T1h5UN6Gg3SMOihCf9CupzaINPLzHh3WW0n73IKyubsnkcwXoeKB-YifpGwASrGrFEWtof8nDLc7Qr63PXVvwE2sfvqCuCKo-9lSxdir0o5LqTeCcoBb2nUR3TZCiWDot7o5CiSJttrE4xnw9c29Y0a1rWaLG4N3lfNKXVgfQG4cFcJt14jVN0yvTulCZQSPQttzMSJAsTWv6nBfFM5Mu5zEDS31HCJ6bQ0w_wCTNtSw2KNuwX41cPrbuLilTbO"
             alt="Kayakers paddling across calm coastal waters at dusk under twilight skies"
             fill
             priority
