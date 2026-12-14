@@ -65,7 +65,7 @@ export function CocoaBeachLaunchAndOrlandoSections() {
                 Want route and timing advice?
               </span>
               <Link
-                href="/florida/bioluminescent-kayaking-near-orlando/"
+                href="/florida/bioluminescent-kayaking-near-orlando"
                 className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150 shrink-0"
               >
                 Orlando Day-Trip Guide →

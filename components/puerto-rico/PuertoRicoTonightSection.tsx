@@ -39,7 +39,7 @@ export async function PuertoRicoTonightSection() {
             </p>
           </div>
           <Link
-            href="/glow-forecast/"
+            href="/glow-forecast"
             className="inline-flex items-center gap-1.5 text-teal hover:text-coral text-sm font-bold group shrink-0"
           >
             <span>Full 7-Night Forecast</span>
@@ -85,7 +85,7 @@ export async function PuertoRicoTonightSection() {
               <div className="pt-4 border-t border-border-soft flex items-center justify-between">
                 <span className="text-xs text-ink/60">Updated daily</span>
                 <Link
-                  href="/glow-forecast/"
+                  href="/glow-forecast"
                   className="text-xs font-bold text-coral hover:underline"
                 >
                   View forecast →

@@ -31,7 +31,7 @@ export function ForecastMoonCalendarSection({
               </p>
             </div>
             <Link
-              href="/moon-phase-calendar/"
+              href="/moon-phase-calendar"
               className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full border border-teal text-teal hover:bg-seafoam text-sm font-bold transition-colors shrink-0"
             >
               <CalendarIcon className="w-4 h-4 text-teal" />

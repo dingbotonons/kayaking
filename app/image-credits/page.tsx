@@ -46,7 +46,7 @@ export default function ImageCreditsPage() {
           "@type": "ListItem",
           position: 2,
           name: "Image Credits",
-          item: "https://bioluminescentkayaking.us/image-credits/",
+          item: "https://bioluminescentkayaking.us/image-credits",
         },
       ],
     },
@@ -91,7 +91,7 @@ export default function ImageCreditsPage() {
                   own an image listed here and would like it credited
                   differently or removed, write to us via the{" "}
                   <Link
-                    href="/contact/"
+                    href="/contact"
                     className="text-teal font-semibold hover:underline"
                   >
                     contact page

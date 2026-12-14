@@ -83,7 +83,7 @@ export function TitusvilleLaunchAndCompareSections() {
                 Planning to stay beachfront?
               </span>
               <Link
-                href="/florida/cocoa-beach/"
+                href="/florida/cocoa-beach"
                 className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150 shrink-0"
               >
                 Explore Cocoa Beach Guide →

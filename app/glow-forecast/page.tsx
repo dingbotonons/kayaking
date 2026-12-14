@@ -17,6 +17,8 @@ import {
 import type { TonightCardData } from "@/components/home/TonightGlowSection";
 import { getTonightConditions } from "@/lib/conditions";
 import { getNextDarkNights } from "@/lib/glow";
+import { TourCardsSection } from "@/components/regions/TourCardsSection";
+
 
 export const metadata: Metadata = {
   title: "Tonight's Bioluminescence Forecast (0–100 Glow Score) | 12 Bays",
@@ -62,7 +64,7 @@ export default async function GlowForecastPage() {
             "@type": "ListItem",
             position: 2,
             name: "Glow Forecast",
-            item: "https://bioluminescentkayaking.us/glow-forecast/",
+            item: "https://bioluminescentkayaking.us/glow-forecast",
           },
         ],
       },
@@ -94,6 +96,7 @@ export default async function GlowForecastPage() {
       <main className="flex-grow">
         <ForecastHero />
         <TonightGlanceSection cards={tonightCards} />
+        <TourCardsSection tourIds={["t140169", "t697907", "t437542"]} title="Book a glowing night" intro="Tonight's estimate is only half the decision — the other half is a seat on a dark night. Current bookable picks with checked prices." variant="hub" bg="white" />
         <AllLocationsSection />
         <HowToReadSection />
         <ForecastMoonCalendarSection nights={next7Nights} />

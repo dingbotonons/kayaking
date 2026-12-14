@@ -114,6 +114,15 @@ export function LocationPage({ page }: { page: LocationPageContent }) {
               bg="white"
             />
           ) : null}
+          {page.id === "san-diego" && (
+            <TourCardsSection
+              tourIds={["t140169", "t697907", "t437542"]}
+              title="Want glow you can actually book?"
+              intro="San Diego's bloom is real but unpredictable, and local 'glow kayaks' are LED-lit. For a planned trip, these Florida and Puerto Rico paddles are the reliable picks."
+              variant="hub"
+              bg="seafoam"
+            />
+          )}
           <LocationSeasonSection page={page} />
           <RegionInfoSection
             eyebrow={page.infoEyebrow}

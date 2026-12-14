@@ -2,6 +2,8 @@ import { Metadata } from "next";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Footer";
 import { CompareHero } from "@/components/compare/CompareHero";
+import { DecisionHelperSection } from "@/components/compare/DecisionHelperSection";
+import { MobileStickyCta } from "@/components/ui/MobileStickyCta";
 import { CompareQuickPicksSection } from "@/components/compare/CompareQuickPicksSection";
 import { CompareTableSection } from "@/components/compare/CompareTableSection";
 import { CompareDetailedPicksSection } from "@/components/compare/CompareDetailedPicksSection";
@@ -12,7 +14,7 @@ import { getTourById } from "@/src/data/tours";
 // The four Quick Picks, in the same order the page shows them.
 // Schema is generated from tours.ts so prices can never drift from
 // the visible page (blueprint §8: Product + Offer, identical data).
-const QUICK_PICK_IDS = ["t922494", "t1470618", "t140169", "t400689"];
+const QUICK_PICK_IDS = ["t140169", "t1470618", "t437542", "t400689"];
 
 export const metadata: Metadata = {
   title: "10 Best Bioluminescent Kayaking Tours in the USA (Ranked)",
@@ -56,7 +58,7 @@ export default function BestBioluminescentKayakingToursPage() {
             "@type": "ListItem",
             position: 2,
             name: "Best Tours",
-            item: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours/",
+            item: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours",
           },
         ],
       },
@@ -104,12 +106,14 @@ export default function BestBioluminescentKayakingToursPage() {
         <Header />
         <main className="flex-1">
           <CompareHero />
+          <DecisionHelperSection />
           <CompareQuickPicksSection />
           <CompareTableSection />
           <CompareDetailedPicksSection />
           <CompareHowWePickAndTripTypeSections />
           <CompareFaqAndCtaSections />
         </main>
+        <MobileStickyCta />
         <Footer />
       </div>
     </>

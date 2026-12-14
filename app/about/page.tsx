@@ -42,7 +42,7 @@ export default function AboutPage() {
           "@type": "ListItem",
           position: 2,
           name: "About",
-          item: "https://bioluminescentkayaking.us/about/",
+          item: "https://bioluminescentkayaking.us/about",
         },
       ],
     },

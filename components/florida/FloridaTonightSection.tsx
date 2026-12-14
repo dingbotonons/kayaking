@@ -48,7 +48,7 @@ export async function FloridaTonightSection() {
             </p>
           </div>
           <Link
-            href="/glow-forecast/"
+            href="/glow-forecast"
             className="inline-flex items-center gap-1.5 text-teal hover:text-coral text-sm font-bold group shrink-0"
           >
             <span>Full 7-Night Forecast</span>
@@ -99,7 +99,7 @@ export async function FloridaTonightSection() {
                   Checked nightly
                 </span>
                 <Link
-                  href="/florida/"
+                  href="/florida"
                   className="text-sm font-bold text-teal hover:text-coral transition-colors"
                 >
                   View location guide →

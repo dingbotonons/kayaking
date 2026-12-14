@@ -45,7 +45,7 @@ export async function CocoaBeachTonightSection() {
 
             <div className="shrink-0">
               <Link
-                href="/glow-forecast/"
+                href="/glow-forecast"
                 className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Full 7-Night Forecast →

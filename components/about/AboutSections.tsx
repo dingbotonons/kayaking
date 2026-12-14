@@ -30,7 +30,7 @@ export function AboutSections() {
               </div>
               <div className="mt-8 pt-4 border-t border-teal/10 flex items-center gap-2 text-xs font-semibold text-teal">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
-                <Link href="/how-we-rank-tours/" className="hover:underline">
+                <Link href="/how-we-rank-tours" className="hover:underline">
                   How we compare tours
                 </Link>
               </div>
@@ -51,7 +51,7 @@ export function AboutSections() {
               </div>
               <div className="mt-8 pt-4 border-t border-teal/10 flex items-center gap-2 text-xs font-semibold text-teal">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
-                <Link href="/glow-forecast-method/" className="hover:underline">
+                <Link href="/glow-forecast-method" className="hover:underline">
                   Nightly lunar &amp; weather models
                 </Link>
               </div>
@@ -92,7 +92,7 @@ export function AboutSections() {
               </div>
               <p className="text-base text-ink/85 leading-relaxed font-normal">
                 We don&apos;t run tours, we don&apos;t take bookings, and we can&apos;t guarantee the glow — nobody honestly can. Bookings happen on GetYourGuide; we may earn a commission on them, at no extra cost to you. Read our full{" "}
-                <Link href="/affiliate-disclosure/" className="text-teal font-semibold hover:underline">
+                <Link href="/affiliate-disclosure" className="text-teal font-semibold hover:underline">
                   affiliate disclosure
                 </Link>
                 .
@@ -188,13 +188,13 @@ export function AboutSections() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
-                href="/glow-forecast/"
+                href="/glow-forecast"
                 className="w-full sm:w-auto bg-coral hover:bg-[#ff7b52] text-white text-sm font-bold h-12 px-6 rounded-full inline-flex items-center justify-center transition-colors shadow-md text-center"
               >
                 See tonight&apos;s glow forecast
               </Link>
               <Link
-                href="/moon-phase-calendar/"
+                href="/moon-phase-calendar"
                 className="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white border border-white/20 text-sm font-bold h-12 px-6 rounded-full inline-flex items-center justify-center transition-colors text-center"
               >
                 Open the moon calendar

@@ -23,7 +23,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
         <SectionHeader
           titleId="best-tours-heading"
           title="Best bioluminescent kayaking tours"
-          intro="Handpicked night paddles listed on GetYourGuide, with launch points and our honest best-for picks."
+          intro="Our current bookable picks on GetYourGuide — launch points, ratings and checked prices. We may earn a commission; it never changes the price you pay."
           align="center"
         />
 
@@ -64,6 +64,9 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
                       <span>Launch point: {tour.launchPoint}</span>
                     </div>
 
+                    {tour.rating !== null && tour.reviewCount !== null && (
+                      <p className="text-xs text-ink-muted mb-4">★ {tour.rating.toFixed(1)}/5 · {tour.reviewCount} reviews on GetYourGuide · {tour.tourType}</p>
+                    )}
                     {/* Honest Verdict Banner */}
                     <div className="bg-seafoam/60 border border-seafoam-border rounded-[16px] p-4 mb-6">
                       <span className="text-[10px] font-bold text-teal uppercase tracking-wider block mb-1">
@@ -90,7 +93,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
                       rel={AFFILIATE_REL}
                       className="inline-flex items-center justify-center text-sm bg-coral hover:bg-coral-hover text-white h-12 px-6 rounded-full font-bold shadow-sm transition-all duration-150 active:scale-95"
                     >
-                      Check dates
+                      Check dates on GetYourGuide →
                     </a>
                   </div>
                 </div>
@@ -102,7 +105,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
         {/* Center Button */}
         <div className="text-center">
           <Link
-            href="/best-bioluminescent-kayaking-tours/"
+            href="/best-bioluminescent-kayaking-tours"
             className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-white border border-border-soft text-teal text-sm font-bold shadow-sm hover:border-teal/50 transition-all duration-150 active:scale-95"
           >
             Compare all tours →

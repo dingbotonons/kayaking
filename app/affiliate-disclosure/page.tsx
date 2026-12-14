@@ -42,7 +42,7 @@ export default function AffiliateDisclosurePage() {
           "@type": "ListItem",
           position: 2,
           name: "Affiliate Disclosure",
-          item: "https://bioluminescentkayaking.us/affiliate-disclosure/",
+          item: "https://bioluminescentkayaking.us/affiliate-disclosure",
         },
       ],
     },

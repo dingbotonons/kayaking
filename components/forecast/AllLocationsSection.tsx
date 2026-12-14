@@ -105,7 +105,7 @@ export async function AllLocationsSection() {
 
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
                 {reg.locations.map(({ loc, tonight, outlookNights }) => {
-                  const href = loc.pageSlug || "/destinations/";
+                  const href = loc.pageSlug || "/destinations";
                   return (
                     <div
                       key={loc.id}

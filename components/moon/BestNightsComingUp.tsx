@@ -1,4 +1,4 @@
-import { getMonthCalendarData, type MonthCalendarData } from "@/lib/moon";
+import type { MonthCalendarData } from "@/lib/moon";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -26,9 +26,9 @@ function fullMoonText(cals: MonthCalendarData[]): string {
   return parts.join(" & ");
 }
 
-export function BestNightsComingUp() {
-  const november = getMonthCalendarData(2026, 10);
-  const december = getMonthCalendarData(2026, 11);
+export function BestNightsComingUp({ months }: { months: MonthCalendarData[] }) {
+  const november = months[0];
+  const december = months[1];
 
   return (
     <Section bg="seafoam" variant="compact" aria-labelledby="best-nights-heading">
@@ -46,7 +46,7 @@ export function BestNightsComingUp() {
             <div>
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold text-amber-900 uppercase tracking-wider">
-                  November window
+                  {november.monthName} window
                 </span>
                 <span className="px-2.5 py-0.5 rounded-full bg-gold text-ink text-xs font-bold">
                   Dark nights
@@ -77,7 +77,7 @@ export function BestNightsComingUp() {
             <div>
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold text-teal uppercase tracking-wider">
-                  December window
+                  {december.monthName} window
                 </span>
                 <span className="px-2.5 py-0.5 rounded-full bg-seafoam text-teal text-xs font-bold">
                   Next cycle
@@ -93,7 +93,7 @@ export function BestNightsComingUp() {
               </div>
 
               <p className="text-sm text-ink-muted leading-relaxed mb-4 font-sans">
-                Excellent late autumn and early winter paddle conditions.
+                Book dark-window departures early — they are the first to fill.
               </p>
             </div>
 

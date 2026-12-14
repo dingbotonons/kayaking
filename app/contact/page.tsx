@@ -43,7 +43,7 @@ export default function ContactPage() {
           "@type": "ListItem",
           position: 2,
           name: "Contact",
-          item: "https://bioluminescentkayaking.us/contact/",
+          item: "https://bioluminescentkayaking.us/contact",
         },
       ],
     },

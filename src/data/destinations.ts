@@ -44,7 +44,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
     countLabel: "3 Destinations",
     intro:
       "One lagoon system on the Space Coast — the only region that glows all year.",
-    hubHref: "/florida/",
+    hubHref: "/florida",
     isHubPublished: true,
     locations: [
       {
@@ -52,7 +52,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         name: "Cocoa Beach",
         badgeTag: "Banana River",
         waterAndSeason: "Banana River — glows all year, two seasons of glow",
-        href: "/florida/cocoa-beach/",
+        href: "/florida/cocoa-beach",
         isPublished: true,
         forecastId: "cocoa-beach",
         priceFormatted: getTourPrice("florida/cocoa-beach"),
@@ -64,7 +64,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         name: "Titusville & Merritt Island",
         badgeTag: "Mosquito Lagoon",
         waterAndSeason: "Mosquito Lagoon — the wild, dark side of the lagoon",
-        href: "/florida/titusville/",
+        href: "/florida/titusville",
         isPublished: true,
         forecastId: "titusville",
         priceFormatted: getTourPrice("florida/titusville"),
@@ -78,7 +78,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         badgeTag: "Space Coast Access (45–60 min drive)",
         waterAndSeason:
           "The glow trip for theme-park holidays, under an hour east",
-        href: "/florida/bioluminescent-kayaking-near-orlando/",
+        href: "/florida/bioluminescent-kayaking-near-orlando",
         isPublished: true,
         priceFormatted: getTourPrice("florida/bioluminescent-kayaking-near-orlando"),
         image: TOURS[0].image,
@@ -92,14 +92,14 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
     countLabel: "4 Destinations",
     intro:
       "Three famous bio bays, three different trips — the brightest water on Earth included.",
-    hubHref: "/puerto-rico/",
+    hubHref: "/puerto-rico",
     isHubPublished: true,
     locations: [
       {
         id: "mosquito-bay",
         name: "Mosquito Bay, Vieques",
         waterAndSeason: "The brightest bio bay on Earth — plan an overnight",
-        href: "/puerto-rico/mosquito-bay-vieques/",
+        href: "/puerto-rico/mosquito-bay-vieques",
         isPublished: true,
         forecastId: "mosquito-bay",
         priceFormatted: getTourPrice("puerto-rico/mosquito-bay-vieques"),
@@ -110,7 +110,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         id: "laguna-grande",
         name: "Laguna Grande, Fajardo",
         waterAndSeason: "The mangrove-channel paddle, an hour from San Juan",
-        href: "/puerto-rico/laguna-grande-fajardo/",
+        href: "/puerto-rico/laguna-grande-fajardo",
         isPublished: true,
         forecastId: "laguna-grande",
         priceFormatted: getTourPrice("puerto-rico/laguna-grande-fajardo"),
@@ -121,7 +121,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         id: "la-parguera",
         name: "La Parguera",
         waterAndSeason: "The bay you can swim in",
-        href: "/puerto-rico/la-parguera/",
+        href: "/puerto-rico/la-parguera",
         isPublished: true,
         forecastId: "la-parguera",
         priceFormatted: getTourPrice("puerto-rico/la-parguera"),
@@ -134,7 +134,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         name: "Bio Bay Tours from San Juan",
         badgeTag: "Hotel pickup available",
         waterAndSeason: "No car? Tours with transport included",
-        href: "/puerto-rico/bio-bay-tours-from-san-juan/",
+        href: "/puerto-rico/bio-bay-tours-from-san-juan",
         isPublished: true,
         priceFormatted: getTourPrice("puerto-rico/bio-bay-tours-from-san-juan"),
         image: "/images/bio_bay.webp",
@@ -149,7 +149,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
     countLabel: "2 Destinations",
     intro:
       "Dark-moon paddles on Tomales Bay, and San Diego's unpredictable red-tide blooms.",
-    hubHref: "/california/",
+    hubHref: "/california",
     isHubPublished: true,
     locations: [
       {
@@ -157,7 +157,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         name: "Tomales Bay",
         badgeTag: "Point Reyes National Seashore",
         waterAndSeason: "Dark-moon paddles by Point Reyes, June–October",
-        href: "/california/tomales-bay/",
+        href: "/california/tomales-bay",
         isPublished: true,
         forecastId: "tomales-bay",
         image: LOCATIONS_STATIC[6].image,
@@ -169,7 +169,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         badgeTag: "Southern California",
         waterAndSeason:
           "Red-tide blooms — unpredictable, tracked not scheduled",
-        href: "/california/san-diego/",
+        href: "/california/san-diego",
         isPublished: true,
         forecastId: "san-diego",
         image: REGIONS[2].image,
@@ -183,14 +183,14 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
     countLabel: "3 Destinations",
     intro:
       "A short summer season in the San Juan Islands — book the dark-moon weeks.",
-    hubHref: "/washington/",
+    hubHref: "/washington",
     isHubPublished: true,
     locations: [
       {
         id: "san-juan-island",
         name: "San Juan Island",
         waterAndSeason: "Summer-only night paddles from Friday Harbor",
-        href: "/washington/san-juan-island/",
+        href: "/washington/san-juan-island",
         isPublished: true,
         priceFormatted: getTourPrice("washington/san-juan-island"),
         forecastId: "san-juan-island",
@@ -201,7 +201,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         id: "orcas-island",
         name: "Orcas Island",
         waterAndSeason: "Eastsound's summer glow",
-        href: "/washington/orcas-island/",
+        href: "/washington/orcas-island",
         isPublished: true,
         priceFormatted: getTourPrice("washington/orcas-island"),
         forecastId: "orcas-island",
@@ -212,7 +212,7 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         id: "hood-canal",
         name: "Hood Canal",
         waterAndSeason: "The quiet mainland option",
-        href: "/washington/hood-canal/",
+        href: "/washington/hood-canal",
         isPublished: true,
         forecastId: "hood-canal",
         image: getLocationStatic("hood-canal")!.image,

@@ -19,7 +19,7 @@ export function MosquitoBayHero() {
               <span className="text-ink/40">/</span>
             </li>
             <li>
-              <Link href="/puerto-rico/" className="hover:text-teal transition-colors">
+              <Link href="/puerto-rico" className="hover:text-teal transition-colors">
                 Puerto Rico
               </Link>
             </li>

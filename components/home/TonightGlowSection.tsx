@@ -135,7 +135,7 @@ export function TonightGlowSection({ cards }: TonightGlowSectionProps) {
         {/* Center Button */}
         <div className="text-center">
           <Link
-            href="/glow-forecast/"
+            href="/glow-forecast"
             className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-white border border-seafoam-border text-teal text-sm font-bold shadow-sm hover:border-teal/50 transition-all duration-150 active:scale-95"
           >
             <CalendarIcon className="w-5 h-5 text-teal" />

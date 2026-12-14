@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { AFFILIATE_REL } from "@/lib/affiliates";
 import { getTourById, PRICE_CHECKED_DATE, type Tour } from "@/src/data/tours";
 import { Section } from "@/components/ui/Section";
@@ -107,7 +108,7 @@ export function TourCardsSection({
                     </h3>
                     {t.launchPoint && (
                       <p className="text-xs text-ink/70 font-sans mb-3">
-                        Launch: {t.launchPoint}
+                        Launch: {t.launchPoint} · {t.tourType}
                       </p>
                     )}
 
@@ -120,8 +121,7 @@ export function TourCardsSection({
 
                     {t.rating !== null && t.reviewCount !== null && (
                       <p className="text-xs text-ink/60 font-sans">
-                        Rated {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on
-                        GetYourGuide
+                        ★ {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on {t.provider} · checked {t.priceCheckedDate}
                       </p>
                     )}
                   </div>
@@ -142,7 +142,7 @@ export function TourCardsSection({
                     rel={AFFILIATE_REL}
                     className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150"
                   >
-                    Check Dates
+                    Check dates on {t.provider} →
                   </a>
                 </div>
               </div>
@@ -169,7 +169,7 @@ export function TourCardsSection({
 
                   {t.launchPoint && (
                     <p className="text-xs text-ink/70 font-sans mb-3">
-                      Launch: {t.launchPoint}
+                      Launch: {t.launchPoint} · {t.tourType}
                     </p>
                   )}
 
@@ -182,8 +182,7 @@ export function TourCardsSection({
 
                   {t.rating !== null && t.reviewCount !== null && (
                     <p className="text-xs text-ink/60 font-sans -mt-3 mb-6">
-                      Rated {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on
-                      GetYourGuide
+                      ★ {t.rating.toFixed(1)}/5 · {t.reviewCount} reviews on {t.provider} · checked {t.priceCheckedDate}
                     </p>
                   )}
                 </div>
@@ -203,12 +202,18 @@ export function TourCardsSection({
                     rel={AFFILIATE_REL}
                     className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150"
                   >
-                    Check Dates
+                    Check dates on {t.provider} →
                   </a>
                 </div>
               </div>
             )
           )}
+        </div>
+        <div className="text-center mt-10">
+          <Link href="/best-bioluminescent-kayaking-tours" className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-white border border-teal/30 text-teal text-sm font-bold shadow-sm hover:border-teal transition-colors">
+            Compare all tours →
+          </Link>
+          <p className="text-xs text-ink/60 mt-3 font-sans">Dark-moon nights are the first to fill — check your dates early, and pick a cancellable option when the forecast is uncertain.</p>
         </div>
       </Container>
     </Section>

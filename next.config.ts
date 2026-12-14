@@ -1,10 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* Trailing slash is the site's canonical URL form: sitemap,
-     canonical tags and every internal link already use it. This makes
-     the server serve /florida/ as the 200 page and redirect /florida
-     to it, instead of the other way round. */
+  /* No trailing slash is the canonical form: sitemap, canonical tags
+     and internal links use /florida (not /florida/). Next redirects
+     the slash form to it, consolidating both GSC variants. */
   trailingSlash: false,
   experimental: {
     agentFeedback: true,

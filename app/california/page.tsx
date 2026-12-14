@@ -53,7 +53,7 @@ export default function CaliforniaRegionPage() {
             "@type": "ListItem",
             position: 2,
             name: "California",
-            item: "https://bioluminescentkayaking.us/california/",
+            item: "https://bioluminescentkayaking.us/california",
           },
         ],
       },

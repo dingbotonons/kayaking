@@ -12,14 +12,14 @@ import { PuertoRicoFaqSection } from "@/components/puerto-rico/PuertoRicoFaqSect
 export const metadata: Metadata = {
   title: "Puerto Rico Bioluminescent Bay Tours: 3 Bio Bays Compared",
   description:
-    "Which Puerto Rico bio bay is best? Compare Mosquito Bay (brightest), Laguna Grande (near San Juan) & La Parguera (swimming allowed). Tours from $55 + glow score.",
+    "Which Puerto Rico bio bay should you book now? Laguna Grande is the reliable pick, La Parguera for swimming, Mosquito Bay under a Sep 2026 blackout warning. Checked tour prices.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/puerto-rico",
   },
   openGraph: {
     title: "Puerto Rico Bioluminescent Bay Tours: 3 Bio Bays Compared",
     description:
-      "Which Puerto Rico bio bay is best? Compare Mosquito Bay (brightest), Laguna Grande (near San Juan) & La Parguera (swimming allowed). Tours from $55 + glow score.",
+      "Which Puerto Rico bio bay should you book now? Laguna Grande is the reliable pick, La Parguera for swimming, Mosquito Bay under a Sep 2026 blackout warning. Checked tour prices.",
     url: "https://bioluminescentkayaking.us/puerto-rico",
     siteName: "BioluminescentKayaking.us",
     images: [
@@ -52,7 +52,7 @@ export default function PuertoRicoRegionPage() {
             "@type": "ListItem",
             "position": 2,
             "name": "Puerto Rico",
-            "item": "https://bioluminescentkayaking.us/puerto-rico/",
+            "item": "https://bioluminescentkayaking.us/puerto-rico",
           },
         ],
       },
@@ -105,9 +105,9 @@ export default function PuertoRicoRegionPage() {
         <main className="flex-grow">
           <PuertoRicoHero />
           <PuertoRicoTonightSection />
+          <PuertoRicoToursSection />
           <PuertoRicoComparisonSection />
           <PuertoRicoThreeBaysSection />
-          <PuertoRicoToursSection />
           <PuertoRicoPlanTripSection />
           <PuertoRicoFaqSection />
         </main>

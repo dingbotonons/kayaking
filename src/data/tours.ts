@@ -25,7 +25,7 @@ export interface Tour {
   region: string;
   locationSlug: string;
   launchPoint: string;
-  provider: "GetYourGuide";
+  provider: "GetYourGuide" | "Viator"; // Viator rows stay unpublished until written approval
   providerProductId: string;
   affiliateUrl: string;
   duration: string;
@@ -132,7 +132,7 @@ export const TOURS: Tour[] = [
     duration: "2 hours",
     startingPrice: 112,
     priceFormatted: "from $112",
-    verdict: "The full clear-kayak paddle on the brightest bay — 2 hours on the water",
+    verdict: "Full clear-kayak paddle in Mosquito Bay — check current glow reports before booking (blackout reported Sep 2026)",
     rating: 4.7,
     reviewCount: 108,
     tourType: "clear kayak",
@@ -840,7 +840,7 @@ export function getFromPriceFormatted(locationSlug: string): string | undefined 
 }
 
 /** Homepage Best Tours picks (feature tours from the database report). */
-export const FEATURED_TOUR_IDS = ["t697907", "t922494", "t140169"];
+export const FEATURED_TOUR_IDS = ["t697907", "t140169", "t437542"];
 
 export function getTourById(id: string): Tour | undefined {
   return TOURS.find((t) => t.providerProductId === id);

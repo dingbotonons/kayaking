@@ -43,7 +43,7 @@ export default function TermsPage() {
           "@type": "ListItem",
           position: 2,
           name: "Terms",
-          item: "https://bioluminescentkayaking.us/terms/",
+          item: "https://bioluminescentkayaking.us/terms",
         },
       ],
     },

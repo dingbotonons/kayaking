@@ -87,13 +87,13 @@ export const CALIFORNIA_REGION: RegionPageContent = {
       id: "tomales-bay",
       name: "Tomales Bay",
       subhead: "Point Reyes National Seashore",
-      href: "/california/tomales-bay/",
+      href: "/california/tomales-bay",
     },
     {
       id: "san-diego",
       name: "San Diego",
       subhead: "Red-tide bloom tracker",
-      href: "/california/san-diego/",
+      href: "/california/san-diego",
     },
   ],
   locationsTitle: "Where to paddle in California",
@@ -113,7 +113,7 @@ export const CALIFORNIA_REGION: RegionPageContent = {
         "Booked direct with local outfitters",
       ],
       ...locImage("tomales-bay"),
-      href: "/california/tomales-bay/",
+      href: "/california/tomales-bay",
     },
     {
       id: "san-diego",
@@ -129,7 +129,7 @@ export const CALIFORNIA_REGION: RegionPageContent = {
       ],
       image: regionImage("california").image,
       imageAlt: "Waves rolling onto a Southern California beach at sunset",
-      href: "/california/san-diego/",
+      href: "/california/san-diego",
     },
   ],
   seasonIntro:
@@ -207,19 +207,19 @@ export const WASHINGTON_REGION: RegionPageContent = {
       id: "san-juan-island",
       name: "San Juan Island",
       subhead: "Friday Harbor / Griffin Bay",
-      href: "/washington/san-juan-island/",
+      href: "/washington/san-juan-island",
     },
     {
       id: "orcas-island",
       name: "Orcas Island",
       subhead: "Eastsound",
-      href: "/washington/orcas-island/",
+      href: "/washington/orcas-island",
     },
     {
       id: "hood-canal",
       name: "Hood Canal",
       subhead: "Brinnon, Olympic Peninsula",
-      href: "/washington/hood-canal/",
+      href: "/washington/hood-canal",
     },
   ],
   locationsTitle: "Where to paddle in Washington",
@@ -239,7 +239,7 @@ export const WASHINGTON_REGION: RegionPageContent = {
         "Plan an overnight — tours end after the last ferry",
       ],
       ...locImage("san-juan-island"),
-      href: "/washington/san-juan-island/",
+      href: "/washington/san-juan-island",
     },
     {
       id: "orcas-island",
@@ -255,7 +255,7 @@ export const WASHINGTON_REGION: RegionPageContent = {
       ],
       image: regionImage("washington").image,
       imageAlt: regionImage("washington").imageAlt,
-      href: "/washington/orcas-island/",
+      href: "/washington/orcas-island",
     },
     {
       id: "hood-canal",
@@ -272,7 +272,7 @@ export const WASHINGTON_REGION: RegionPageContent = {
       image: locImage("hood-canal").image,
       imageAlt:
         "Rocky pine-covered coastline and calm waters in Washington at twilight",
-      href: "/washington/hood-canal/",
+      href: "/washington/hood-canal",
     },
   ],
   seasonIntro:

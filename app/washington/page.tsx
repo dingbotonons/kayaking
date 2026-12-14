@@ -53,7 +53,7 @@ export default function WashingtonRegionPage() {
             "@type": "ListItem",
             position: 2,
             name: "Washington",
-            item: "https://bioluminescentkayaking.us/washington/",
+            item: "https://bioluminescentkayaking.us/washington",
           },
         ],
       },

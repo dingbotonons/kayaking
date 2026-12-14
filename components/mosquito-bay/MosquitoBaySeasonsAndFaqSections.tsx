@@ -143,7 +143,7 @@ export function MosquitoBaySeasonsAndFaqSections() {
                 Browse Mosquito Bay Tours
               </a>
               <Link
-                href="/glow-forecast/"
+                href="/glow-forecast"
                 className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-seafoam hover:bg-seafoam-border text-teal font-bold text-sm transition-colors duration-200 border border-teal/15"
               >
                 Check Tonight&apos;s Glow

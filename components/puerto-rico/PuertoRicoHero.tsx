@@ -37,7 +37,7 @@ export function PuertoRicoHero() {
             </h1>
 
             <p className="text-base leading-7 text-ink/80 mb-8 max-w-2xl font-sans">
-              Puerto Rico has three year-round bioluminescent bays — more than anywhere else in the United States. All three glow with the same organism, <em className="italic font-serif font-bold text-teal">Pyrodinium bahamense</em>, but each one is a different trip: Vieques is the brightest, Fajardo is the easiest, and La Parguera is the one you can swim in.
+              Puerto Rico has three year-round bioluminescent bays — more than anywhere else in the United States. All three glow with the same organism, <em className="italic font-serif font-bold text-teal">Pyrodinium bahamense</em>, but each one is a different trip: Fajardo (Laguna Grande) is the reliable bookable pick right now, La Parguera is the one you can swim in, and Mosquito Bay is under a blackout warning — glow counts hit zero in late September 2026, so check current reports before booking Vieques.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

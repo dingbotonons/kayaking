@@ -51,7 +51,7 @@ export async function RegionTonightSection({
             </p>
           </div>
           <Link
-            href="/glow-forecast/"
+            href="/glow-forecast"
             className="inline-flex items-center gap-1.5 text-teal hover:text-coral text-sm font-bold group shrink-0"
           >
             <span>Full 7-Night Forecast</span>

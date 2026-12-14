@@ -46,14 +46,14 @@ export function DestinationsHowToChoose() {
 
           <div className="flex flex-wrap items-center gap-4">
             <Link
-              href="/best-bioluminescent-kayaking-tours/"
+              href="/best-bioluminescent-kayaking-tours"
               className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors"
             >
               <span>Compare the best tours</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/glow-forecast/"
+              href="/glow-forecast"
               className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full font-bold text-sm bg-white text-teal hover:bg-seafoam shadow-sm transition-colors"
             >
               <span>See tonight&apos;s glow forecast</span>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Footer";
 import { MoonHero } from "@/components/moon/MoonHero";
@@ -10,6 +11,8 @@ import { MoonFaqSection } from "@/components/moon/MoonFaqSection";
 import { MoonCtaBand } from "@/components/moon/MoonCtaBand";
 
 import { getMonthCalendarData } from "@/lib/moon";
+import { TourCardsSection } from "@/components/regions/TourCardsSection";
+
 
 export const metadata: Metadata = {
   title: "Bioluminescence Moon Calendar 2026–2027: Best Dark Sky Nights",
@@ -29,12 +32,16 @@ export const metadata: Metadata = {
   },
 };
 
-export default function MoonPhaseCalendarPage() {
-  // Computed calendar grids:
-  // Nov 2026 (month 10), Dec 2026 (month 11) & Jan 2027 (month 0)
-  const novemberData = getMonthCalendarData(2026, 10);
-  const decemberData = getMonthCalendarData(2026, 11);
-  const januaryData = getMonthCalendarData(2027, 0);
+export const instant = false; // rolling months are request-time
+
+export default async function MoonPhaseCalendarPage() {
+  await connection(); // rolling months render per-request, never stale
+  // Rolling calendar: current month + next two, never stale.
+  const now = new Date();
+  const months = [0, 1, 2].map((offset) => {
+    const d = new Date(now.getFullYear(), now.getMonth() + offset, 1);
+    return getMonthCalendarData(d.getFullYear(), d.getMonth());
+  });
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -50,7 +57,7 @@ export default function MoonPhaseCalendarPage() {
         "@type": "ListItem",
         position: 2,
         name: "Moon Phase Calendar",
-        item: "https://bioluminescentkayaking.us/moon-phase-calendar/",
+        item: "https://bioluminescentkayaking.us/moon-phase-calendar",
       },
     ],
   };
@@ -65,12 +72,19 @@ export default function MoonPhaseCalendarPage() {
 
       <main className="flex-grow">
         <MoonHero />
-        <BestNightsComingUp />
+        <BestNightsComingUp months={months} />
 
         {/* Month Grids: strict alternating rhythm per design system */}
-        <MonthGrid calendar={novemberData} bg="white" />
-        <MonthGrid calendar={decemberData} bg="seafoam" />
-        <MonthGrid calendar={januaryData} bg="white" />
+        {months.map((cal, i) => (
+          <MonthGrid key={cal.monthName} calendar={cal} bg={i % 2 ? "seafoam" : "white"} />
+        ))}
+        <TourCardsSection
+          tourIds={["t140169", "t697907", "t437542"]}
+          title="Tours on the next dark nights"
+          intro="Dark-moon departures fill first. These are our current bookable picks — check your exact dates on GetYourGuide before the window closes."
+          variant="hub"
+          bg="white"
+        />
 
         {/* Section: How to use this calendar */}
         <HowToUseSection />

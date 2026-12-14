@@ -36,7 +36,7 @@ export function MoonCalendarSection({ nights }: MoonCalendarSectionProps) {
             </div>
 
             <Link
-              href="/moon-phase-calendar/"
+              href="/moon-phase-calendar"
               className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-teal text-white text-sm font-bold hover:bg-teal/90 transition-all shadow-sm active:scale-95 self-start lg:self-auto shrink-0"
             >
               <CalendarIcon className="w-4 h-4 text-white" />

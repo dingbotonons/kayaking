@@ -9,6 +9,8 @@ import {
   DESTINATION_REGIONS,
   DESTINATIONS_HERO_IMAGE,
 } from "@/src/data/destinations";
+import { TourCardsSection } from "@/components/regions/TourCardsSection";
+
 
 export const metadata: Metadata = {
   title: "Where to See Bioluminescence in the USA: 12 Glowing Bays",
@@ -52,7 +54,7 @@ export default function DestinationsHubPage() {
             "@type": "ListItem",
             position: 2,
             name: "Destinations",
-            item: "https://bioluminescentkayaking.us/destinations/",
+            item: "https://bioluminescentkayaking.us/destinations",
           },
         ],
       },
@@ -97,6 +99,7 @@ export default function DestinationsHubPage() {
         <main className="flex-1">
           <DestinationsHero />
           <DestinationsTonightStrip />
+          <TourCardsSection tourIds={["t140169", "t697907", "t437542"]} title="Most-booked glowing bays" intro="Start with the reliable picks: Laguna Grande near San Juan, Cocoa Beach on the Space Coast, and La Parguera for swimming. Prices checked on GetYourGuide." variant="hub" bg="white" />
           <DestinationsRegionSections />
           <DestinationsHowToChoose />
         </main>

@@ -24,7 +24,7 @@ const LOCATIONS: FloridaLocation[] = [
     highlights: ["Clear kayaks widely available", "Closest to Orlando beach resorts", "Banana River mangrove trails"],
     image: "/images/cocoa_beach.webp",
     imageAlt: "Kayakers paddling through a mangrove tunnel in Cocoa Beach, Florida",
-    href: "/best-bioluminescent-kayaking-tours/",
+    href: "/best-bioluminescent-kayaking-tours",
   },
   {
     name: "Titusville & Merritt Island",
@@ -34,7 +34,7 @@ const LOCATIONS: FloridaLocation[] = [
     highlights: ["Merritt Island National Wildlife Refuge", "Darker skies for brighter contrast", "Manatees & dolphins frequent the canal"],
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDM2fZw2_v9kHqUhoopapW7BvyNvE_E-onGpCmtDQsXgoAv2k4MY-xUHxCFJ9vZ18WDRBNVSJnPqOsvID6u6SwX9aNwAlxheTmyyMdpV2VnoMmm9I03mPHgueihw4DmEHOwx2SL4WLuvq2ZIyjF7_18nLAQ6Rq3fUVVOBhbfxWm831nwzjUorM5d-Mn_3f-NWtQBDPYeAF2oOqEUteXIkWJkmeFRnCHGQGTKJXikZMo2sIfI6yfGEDcDXElrEiiw0i9TaUf_qkW-SZx",
     imageAlt: "Wild protected waterways and mangrove islands in Merritt Island National Wildlife Refuge near Titusville",
-    href: "/best-bioluminescent-kayaking-tours/",
+    href: "/best-bioluminescent-kayaking-tours",
   },
   {
     name: "Near Orlando",
@@ -44,7 +44,7 @@ const LOCATIONS: FloridaLocation[] = [
     highlights: ["45 to 60 minute easy highway drive", "Perfect post-theme-park evening trip", "Rental car or rideshare accessible"],
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBqkA18hVmCaxWldXtFGHmzrFpf1dE9jBL75iP3trbIzOgKIT1KOH80ruoUj6AZgSePZNVBN-UlrHeG1G9nE8c9WGJPtkSRaZpW2sdP3E4UFQgS85Ywdv6XRtaJSi3waOpbBOLPOT9Uak1BKi0FSpa1fWjE_oeZW6oj8uB3MpULIlxUOTCMMljxvPfP2U4_RaCjbeOhy2slNu_y7pjZ9YaPzOIOH4qLayZTz5av0YXn3sI27DPY9fJ5J9WfXB_I-3Lizlfx3N8ZQZ-G",
     imageAlt: "Nighttime kayaking under starlit Florida skies within an easy drive of Orlando",
-    href: "/best-bioluminescent-kayaking-tours/",
+    href: "/best-bioluminescent-kayaking-tours",
   },
 ];
 

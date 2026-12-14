@@ -8,10 +8,10 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 
 const CARD_DEFS = [
   {
-    id: "t922494",
-    badge: "Brightest bay on Earth",
+    id: "t140169",
+    badge: "Current Puerto Rico pick",
     badgeClass: "bg-cream text-teal border border-gold/30",
-    location: "Mosquito Bay, Vieques",
+    location: "Laguna Grande, Fajardo",
     anchorId: "#tour-detail-1" as string | null,
   },
   {
@@ -22,10 +22,10 @@ const CARD_DEFS = [
     anchorId: "#tour-detail-2" as string | null,
   },
   {
-    id: "t140169",
-    badge: "Easiest from San Juan",
+    id: "t437542",
+    badge: "Best for swimming",
     badgeClass: "bg-seafoam text-teal",
-    location: "Laguna Grande, Fajardo",
+    location: "La Parguera, Lajas",
     anchorId: "#tour-detail-3" as string | null,
   },
   {

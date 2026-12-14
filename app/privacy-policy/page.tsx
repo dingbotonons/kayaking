@@ -43,7 +43,7 @@ export default function PrivacyPolicyPage() {
           "@type": "ListItem",
           position: 2,
           name: "Privacy Policy",
-          item: "https://bioluminescentkayaking.us/privacy-policy/",
+          item: "https://bioluminescentkayaking.us/privacy-policy",
         },
       ],
     },

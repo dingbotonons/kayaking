@@ -42,7 +42,7 @@ export default function HowWeRankToursPage() {
           "@type": "ListItem",
           position: 2,
           name: "How We Rank Tours",
-          item: "https://bioluminescentkayaking.us/how-we-rank-tours/",
+          item: "https://bioluminescentkayaking.us/how-we-rank-tours",
         },
       ],
     },

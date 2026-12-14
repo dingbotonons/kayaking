@@ -13,7 +13,7 @@ interface ComparisonRow {
 const COMPARISON_ROWS: ComparisonRow[] = [
   {
     bay: "Mosquito Bay, Vieques",
-    brightness: "The brightest anywhere",
+    brightness: "Blackout warning (Sep 2026) — check reports",
     gettingThere: "Ferry or short flight to Vieques",
     stayOver: { label: "Yes — overnight", highlight: true },
     swim: { label: "No", highlight: false },

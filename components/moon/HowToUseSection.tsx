@@ -78,7 +78,7 @@ export function HowToUseSection() {
             </div>
           </div>
           <Link
-            href="/florida/"
+            href="/florida"
             className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white text-sm font-bold shadow-sm transition-all active:scale-95 shrink-0"
           >
             Explore Florida tours

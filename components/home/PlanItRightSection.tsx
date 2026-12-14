@@ -35,7 +35,7 @@ export function PlanItRightSection() {
               </p>
             </div>
             <Link
-              href="/guides/moon-phase-and-bioluminescence/"
+              href="/guides/moon-phase-and-bioluminescence"
               className="inline-flex items-center gap-1 text-sm font-bold text-teal group-hover:text-coral transition-colors"
             >
               <span>Read guide</span>
@@ -57,7 +57,7 @@ export function PlanItRightSection() {
               </p>
             </div>
             <Link
-              href="/guides/dinoflagellates-vs-comb-jellies/"
+              href="/guides/dinoflagellates-vs-comb-jellies"
               className="inline-flex items-center gap-1 text-sm font-bold text-teal group-hover:text-coral transition-colors"
             >
               <span>Read guide</span>
@@ -79,7 +79,7 @@ export function PlanItRightSection() {
               </p>
             </div>
             <Link
-              href="/guides/what-is-bioluminescence/"
+              href="/guides/what-is-bioluminescence"
               className="inline-flex items-center gap-1 text-sm font-bold text-teal group-hover:text-coral transition-colors"
             >
               <span>Read guide</span>

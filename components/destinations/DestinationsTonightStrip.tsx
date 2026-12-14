@@ -41,7 +41,7 @@ export async function DestinationsTonightStrip() {
           {chips.map((chip) => (
             <Link
               key={chip.id}
-              href="/glow-forecast/"
+              href="/glow-forecast"
               className="bg-white rounded-[20px] border border-teal/15 p-5 flex items-center justify-between gap-4 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 group"
             >
               <div>
@@ -78,7 +78,7 @@ export async function DestinationsTonightStrip() {
 
         <div className="text-center">
           <Link
-            href="/glow-forecast/"
+            href="/glow-forecast"
             className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors"
           >
             <span>See the full glow forecast</span>

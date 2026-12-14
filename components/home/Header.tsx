@@ -7,12 +7,12 @@ import { SparklesIcon, MenuIcon, CloseIcon } from "./Icons";
 import { Container } from "@/components/ui/Container";
 
 const NAV_LINKS = [
-  { href: "/destinations/", label: "Destinations" },
-  { href: "/glow-forecast/", label: "Glow Forecast" },
-  { href: "/moon-phase-calendar/", label: "Moon Calendar" },
-  { href: "/best-bioluminescent-kayaking-tours/", label: "Best Tours" },
-  { href: "/guides/", label: "Guides" },
-  { href: "/about/", label: "About" },
+  { href: "/destinations", label: "Destinations" },
+  { href: "/glow-forecast", label: "Glow Forecast" },
+  { href: "/moon-phase-calendar", label: "Moon Calendar" },
+  { href: "/best-bioluminescent-kayaking-tours", label: "Best Tours" },
+  { href: "/guides", label: "Guides" },
+  { href: "/about", label: "About" },
 ];
 
 export function Header() {
@@ -57,14 +57,14 @@ export function Header() {
           {/* Desktop Trailing Action Button */}
           <div className="hidden sm:flex items-center">
             <Link
-              href="/glow-forecast/"
+              href="/best-bioluminescent-kayaking-tours"
               className="inline-flex items-center justify-center gap-2 bg-coral hover:bg-coral-hover text-white font-bold h-12 px-6 rounded-full transition-all duration-150 active:scale-95 shadow-sm text-sm group"
             >
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
               </span>
-              <span>Tonight&apos;s Glow</span>
+              <span>Book a tour</span>
             </Link>
           </div>
 
@@ -103,12 +103,12 @@ export function Header() {
 
             <div className="pt-2">
               <Link
-                href="/glow-forecast/"
+                href="/best-bioluminescent-kayaking-tours"
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full inline-flex items-center justify-center gap-2 bg-coral hover:bg-coral-hover text-white font-bold h-12 px-6 rounded-full shadow-sm text-sm transition-all"
               >
                 <SparklesIcon className="w-4 h-4" />
-                See Tonight&apos;s Glow
+                Book a tour — check dates
               </Link>
             </div>
           </nav>

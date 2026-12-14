@@ -52,7 +52,7 @@ export default function GuidesHubPage() {
             "@type": "ListItem",
             position: 2,
             name: "Guides",
-            item: "https://bioluminescentkayaking.us/guides/",
+            item: "https://bioluminescentkayaking.us/guides",
           },
         ],
       },

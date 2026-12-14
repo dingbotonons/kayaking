@@ -42,21 +42,21 @@ export function HeroSection() {
           </h1>
 
           <p className="text-base leading-7 text-ink-muted mb-8 font-sans">
-            Compare every glowing-water kayak tour in Florida, Puerto Rico, California and Washington — and pick a night when it will actually glow.
+            Verdict first: Laguna Grande and Florida&apos;s Space Coast are the reliable bookable picks right now. Compare tours with checked prices, then pick a dark-moon night when it will actually glow.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 mb-8">
             <Link
-              href="/glow-forecast/"
+              href="/best-bioluminescent-kayaking-tours"
               className="inline-flex items-center justify-center h-12 px-6 bg-coral hover:bg-coral-hover text-white rounded-full transition-all duration-150 shadow-sm active:scale-95 font-bold text-sm"
             >
-              See tonight&apos;s glow
+              Compare tours & check dates
             </Link>
             <Link
-              href="/best-bioluminescent-kayaking-tours/"
+              href="/glow-forecast"
               className="inline-flex items-center justify-center h-12 px-6 bg-white hover:bg-seafoam text-teal border border-teal rounded-full transition-all duration-150 shadow-sm active:scale-95 font-bold text-sm"
             >
-              Browse tours
+              See tonight&apos;s glow
             </Link>
           </div>
 

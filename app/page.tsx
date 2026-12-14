@@ -72,8 +72,8 @@ export default async function HomePage() {
       <main>
         <HeroSection />
         <TonightGlowSection cards={tonightCards} />
-        <WhereWaterGlowsSection />
         <BestToursSection tours={featuredTours} />
+        <WhereWaterGlowsSection />
         <MoonCalendarSection nights={nextNights} />
         <PlanItRightSection />
         <FaqSection />

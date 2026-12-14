@@ -18,7 +18,7 @@ export function WhyMoonsetSection() {
             The phase isn&apos;t the whole story. A bright moon that sets before your tour starts does no harm — for an hour or two the sky is properly dark. That&apos;s why the glow forecast checks moonrise and moonset times for every location, every night. The calendar shows you the phase; the forecast does the fine print.
           </p>
           <Link
-            href="/glow-forecast/"
+            href="/glow-forecast"
             className="inline-flex items-center justify-center gap-2 rounded-full bg-teal hover:bg-teal/90 text-white h-12 px-6 text-sm font-bold active:scale-95 transition-all shadow-sm shrink-0"
           >
             <MoonIcon className="w-4 h-4 text-white" />

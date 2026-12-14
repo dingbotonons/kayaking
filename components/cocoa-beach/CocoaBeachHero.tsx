@@ -22,7 +22,7 @@ export function CocoaBeachHero() {
               <span className="text-ink/40">/</span>
             </li>
             <li>
-              <Link href="/florida/" className="hover:text-teal transition-colors">
+              <Link href="/florida" className="hover:text-teal transition-colors">
                 Florida
               </Link>
             </li>

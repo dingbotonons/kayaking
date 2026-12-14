@@ -232,7 +232,7 @@ export default async function GuideArticlePage({
               variant="hub"
               bg="white"
               sectionVariant="compact"
-              showDisclosure={false}
+              showDisclosure={true}
               className="py-10 lg:py-14"
             />
           )}

@@ -52,7 +52,7 @@ export default function FloridaRegionPage() {
             "@type": "ListItem",
             "position": 2,
             "name": "Florida",
-            "item": "https://bioluminescentkayaking.us/florida/",
+            "item": "https://bioluminescentkayaking.us/florida",
           },
         ],
       },
@@ -98,8 +98,8 @@ export default function FloridaRegionPage() {
         <main className="flex-grow">
           <FloridaHero />
           <FloridaTonightSection />
-          <FloridaWhereToPaddle />
           <FloridaToursSection />
+          <FloridaWhereToPaddle />
           <FloridaTwoGlowsSection />
           <FloridaPlanTripSection />
           <FloridaFaqSection />

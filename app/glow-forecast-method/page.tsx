@@ -50,7 +50,7 @@ export default function GlowForecastMethodPage() {
           "@type": "ListItem",
           position: 2,
           name: "Glow Forecast Method",
-          item: "https://bioluminescentkayaking.us/glow-forecast-method/",
+          item: "https://bioluminescentkayaking.us/glow-forecast-method",
         },
       ],
     },

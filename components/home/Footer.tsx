@@ -29,17 +29,17 @@ export async function Footer() {
             </p>
             <ul className="space-y-2 text-sm text-[#C8ECE7]">
               <li>
-                <Link href="/privacy-policy/" className="hover:text-white transition-colors">
+                <Link href="/privacy-policy" className="hover:text-white transition-colors">
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link href="/terms/" className="hover:text-white transition-colors">
+                <Link href="/terms" className="hover:text-white transition-colors">
                   Terms of Service
                 </Link>
               </li>
               <li>
-                <Link href="/image-credits/" className="hover:text-white transition-colors">
+                <Link href="/image-credits" className="hover:text-white transition-colors">
                   Image Credits
                 </Link>
               </li>
@@ -53,32 +53,32 @@ export async function Footer() {
             </h4>
             <ul className="space-y-2 text-sm text-[#C8ECE7]">
               <li>
-                <Link href="/florida/" className="hover:text-white transition-colors">
+                <Link href="/florida" className="hover:text-white transition-colors">
                   Florida (Indian River Lagoon)
                 </Link>
               </li>
               <li>
-                <Link href="/florida/" className="hover:text-white transition-colors">
+                <Link href="/florida" className="hover:text-white transition-colors">
                   Cocoa Beach &amp; Titusville
                 </Link>
               </li>
               <li>
-                <Link href="/puerto-rico/" className="hover:text-white transition-colors">
+                <Link href="/puerto-rico" className="hover:text-white transition-colors">
                   Puerto Rico (Mosquito Bay)
                 </Link>
               </li>
               <li>
-                <Link href="/puerto-rico/" className="hover:text-white transition-colors">
+                <Link href="/puerto-rico" className="hover:text-white transition-colors">
                   Laguna Grande, Fajardo
                 </Link>
               </li>
               <li>
-                <Link href="/california/" className="hover:text-white transition-colors">
+                <Link href="/california" className="hover:text-white transition-colors">
                   California (Tomales Bay)
                 </Link>
               </li>
               <li>
-                <Link href="/washington/" className="hover:text-white transition-colors">
+                <Link href="/washington" className="hover:text-white transition-colors">
                   Washington (San Juan Islands)
                 </Link>
               </li>
@@ -92,27 +92,27 @@ export async function Footer() {
             </h4>
             <ul className="space-y-2 text-sm text-[#C8ECE7]">
               <li>
-                <Link href="/about/" className="hover:text-white transition-colors">
+                <Link href="/about" className="hover:text-white transition-colors">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/how-we-rank-tours/" className="hover:text-white transition-colors">
+                <Link href="/how-we-rank-tours" className="hover:text-white transition-colors">
                   How We Rate Tours
                 </Link>
               </li>
               <li>
-                <Link href="/glow-forecast-method/" className="hover:text-white transition-colors">
+                <Link href="/glow-forecast-method" className="hover:text-white transition-colors">
                   How our glow forecast works
                 </Link>
               </li>
               <li>
-                <Link href="/affiliate-disclosure/" className="hover:text-white transition-colors">
+                <Link href="/affiliate-disclosure" className="hover:text-white transition-colors">
                   Why We Link to GetYourGuide
                 </Link>
               </li>
               <li>
-                <Link href="/contact/" className="hover:text-white transition-colors">
+                <Link href="/contact" className="hover:text-white transition-colors">
                   Contact
                 </Link>
               </li>

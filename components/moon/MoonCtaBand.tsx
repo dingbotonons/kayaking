@@ -16,13 +16,13 @@ export function MoonCtaBand() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
-                href="/glow-forecast/"
+                href="/glow-forecast"
                 className="w-full sm:w-auto rounded-full bg-coral hover:bg-coral-hover text-white h-12 px-6 text-sm font-bold shadow-sm active:scale-95 transition-all text-center inline-flex items-center justify-center"
               >
                 Open the glow forecast
               </Link>
               <Link
-                href="/best-bioluminescent-kayaking-tours/"
+                href="/best-bioluminescent-kayaking-tours"
                 className="w-full sm:w-auto rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/20 h-12 px-6 text-sm font-bold active:scale-95 transition-all text-center inline-flex items-center justify-center"
               >
                 Compare the best tours
