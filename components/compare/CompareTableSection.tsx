@@ -70,7 +70,7 @@ export function CompareTableSection() {
       <Container>
         <SectionHeader
           title="Comparison table"
-          description={`All ${totalRows} kayak tours in the catalogue, grouped by launch area — lengths, ratings and starting rates side by side. Prices checked on GetYourGuide, ${PRICE_CHECKED_DATE}.`}
+          description={`All ${totalRows} kayak tours in the catalogue, grouped by launch area — lengths, ratings and starting rates side by side. GetYourGuide prices checked ${PRICE_CHECKED_DATE}; Viator prices checked 15 Dec 2026.`}
         />
 
         <div className="bg-white rounded-lg border border-teal/15 shadow-sm overflow-hidden">
@@ -134,8 +134,8 @@ export function CompareTableSection() {
                           {row.price}
                         </td>
                         <td className="py-5 px-4 text-ink/80">
-                          GetYourGuide
-                          {VIATOR_LIVE && row.tour.viatorProductCode
+                          {row.tour.provider}
+                          {VIATOR_LIVE && row.tour.provider !== "Viator" && row.tour.viatorProductCode
                             ? ` · Viator${row.tour.viatorPrice ? ` from $${row.tour.viatorPrice}` : ""}`
                             : ""}
                         </td>
@@ -149,7 +149,7 @@ export function CompareTableSection() {
                             <span>Check dates</span>
                             <ExternalLink className="w-3.5 h-3.5" />
                           </a>
-                          {VIATOR_LIVE &&
+                          {VIATOR_LIVE && row.tour.provider !== "Viator" &&
                             buildViatorUrl(
                               row.tour.viatorProductCode,
                               row.tour.viatorSlugPath

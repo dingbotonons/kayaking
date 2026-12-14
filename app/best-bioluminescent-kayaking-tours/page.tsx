@@ -4,6 +4,7 @@ import { Footer } from "@/components/home/Footer";
 import { CompareHero } from "@/components/compare/CompareHero";
 import { DecisionHelperSection } from "@/components/compare/DecisionHelperSection";
 import { MobileStickyCta } from "@/components/ui/MobileStickyCta";
+import { AllToursGridSection } from "@/components/compare/AllToursGridSection";
 import { CompareQuickPicksSection } from "@/components/compare/CompareQuickPicksSection";
 import { CompareTableSection } from "@/components/compare/CompareTableSection";
 import { CompareDetailedPicksSection } from "@/components/compare/CompareDetailedPicksSection";
@@ -19,14 +20,14 @@ const QUICK_PICK_IDS = ["t140169", "t1470618", "t437542", "t400689"];
 export const metadata: Metadata = {
   title: "10 Best Bioluminescent Kayaking Tours in the USA (Ranked)",
   description:
-    "Top-rated bioluminescent kayak tours compared across Florida, Puerto Rico & WA. Unbiased rankings, clear-hull kayak picks, and verified prices from $55 to $226.",
+    "All bioluminescent kayaking tours compared across Florida, Puerto Rico & Washington — GetYourGuide and Viator prices side by side, filterable by region, clear kayak, swim and transport.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours",
   },
   openGraph: {
     title: "10 Best Bioluminescent Kayaking Tours in the USA (Ranked)",
     description:
-      "Top-rated bioluminescent kayak tours compared across Florida, Puerto Rico & WA. Unbiased rankings, clear-hull kayak picks, and verified prices from $55 to $226.",
+      "All bioluminescent kayaking tours compared across Florida, Puerto Rico & Washington — GetYourGuide and Viator prices side by side, filterable by region, clear kayak, swim and transport.",
     url: "https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours",
     siteName: "BioluminescentKayaking.us",
     type: "website",
@@ -107,6 +108,7 @@ export default function BestBioluminescentKayakingToursPage() {
         <main className="flex-1">
           <CompareHero />
           <DecisionHelperSection />
+          <AllToursGridSection />
           <CompareQuickPicksSection />
           <CompareTableSection />
           <CompareDetailedPicksSection />

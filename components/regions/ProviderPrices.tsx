@@ -8,7 +8,26 @@ import type { Tour } from "@/src/data/tours";
  */
 export function ProviderPrices({ tour }: { tour: Tour }) {
   const viatorUrl = buildViatorUrl(tour.viatorProductCode, tour.viatorSlugPath);
-  const showViator = VIATOR_LIVE && viatorUrl;
+  const showViator = VIATOR_LIVE && viatorUrl && tour.provider !== "Viator";
+
+  if (tour.provider === "Viator") {
+    return (
+      <div className="flex items-center justify-between gap-3">
+        <div>
+          <span className="text-[11px] text-ink/60 uppercase tracking-wider block font-sans">
+            Viator · checked {tour.priceCheckedDate}
+          </span>
+          <span className="font-serif text-xl font-extrabold text-teal">
+            {tour.priceFormatted}
+          </span>
+        </div>
+        <a href={tour.affiliateUrl} target="_blank" rel={AFFILIATE_REL}
+          className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150">
+          Check dates on Viator →
+        </a>
+      </div>
+    );
+  }
 
   if (!showViator) {
     return (

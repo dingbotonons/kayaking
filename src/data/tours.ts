@@ -1,4 +1,4 @@
-import { buildAffiliateUrl } from "@/lib/affiliates";
+import { buildAffiliateUrl, buildViatorUrl } from "@/lib/affiliates";
 
 /**
  * Tour database — GetYourGuide only.
@@ -25,7 +25,7 @@ export interface Tour {
   region: string;
   locationSlug: string;
   launchPoint: string;
-  provider: "GetYourGuide" | "Viator"; // Viator rows stay unpublished until written approval
+  provider: "GetYourGuide" | "Viator"; // Viator approved 2026-12-15, pid links only
   providerProductId: string;
   affiliateUrl: string;
   duration: string;
@@ -91,6 +91,19 @@ function currentTour(seed: TourSeed): Tour {
     provider: "GetYourGuide",
     affiliateUrl: buildAffiliateUrl(seed.providerProductId),
     priceCheckedDate: PRICE_CHECKED_DATE,
+    status: "current",
+    slug: seed.id,
+  };
+}
+
+/** Viator-only row (approval + pid 2026-12-15, links only, no API).
+ *  Price/rating are the dated Viator snapshot in the seed. */
+function viatorTour(seed: TourSeed & { viatorProductCode: string }): Tour {
+  return {
+    ...seed,
+    provider: "Viator",
+    affiliateUrl: buildViatorUrl(seed.viatorProductCode, seed.viatorSlugPath) ?? "",
+    priceCheckedDate: seed.viatorCheckedDate ?? "15 Dec 2026",
     status: "current",
     slug: seed.id,
   };
@@ -690,6 +703,125 @@ export const TOURS: Tour[] = [
     image: "/images/tours/t969515.jpg",
     imageAlt: "Eastsound: Orcas Island Bioluminescent Kayak Tour — GetYourGuide tour photo",
   }),
+  // ── Viator-only rows (added 2026-12-15, pid links only) ────────────────
+  viatorTour({
+    id: "v9266P3",
+    name: "Bio Bay Kayak Tour in Fajardo — Kayaking Puerto Rico",
+    region: "Puerto Rico",
+    locationSlug: "puerto-rico/laguna-grande-fajardo",
+    launchPoint: "Kayak Village, Las Croabas, Fajardo",
+    providerProductId: "9266P3",
+    duration: "2 hours",
+    startingPrice: 89,
+    priceFormatted: "from $89",
+    verdict: "Laguna Grande's deepest review base on Viator — tandem kayaks through the mangrove channel",
+    rating: 4.8,
+    reviewCount: 2232,
+    tourType: "regular kayak",
+    image: "/images/puerto_rico.webp",
+    imageAlt: "Laguna Grande, Fajardo, Puerto Rico shoreline at dusk",
+    viatorProductCode: "d23854-9266P3",
+    viatorSlugPath: "/tours/Fajardo/Bio-Bay-Kayak-Tour/d23854-9266P3",
+    viatorPrice: 89, viatorRating: 4.8, viatorReviews: 2232, viatorCheckedDate: "15 Dec 2026",
+  }),
+  viatorTour({
+    id: "v203015P1",
+    name: "Puerto Rico Bio Bay Kayak Adventure — Yokahu Kayak Trips",
+    region: "Puerto Rico",
+    locationSlug: "puerto-rico/laguna-grande-fajardo",
+    launchPoint: "Las Croabas, Fajardo (green tent)",
+    providerProductId: "203015P1",
+    duration: "2 hours",
+    startingPrice: 67,
+    priceFormatted: "from $67",
+    verdict: "The budget Laguna Grande paddle on Viator, with water and light snacks included",
+    rating: 4.6,
+    reviewCount: 1845,
+    tourType: "regular kayak",
+    image: "/images/bio_bay.webp",
+    imageAlt: "Bioluminescent bay water glowing at night in Puerto Rico",
+    viatorProductCode: "d23854-203015P1",
+    viatorSlugPath: "/tours/Fajardo/Bio-Bay-Kayak-Tour/d23854-203015P1",
+    viatorPrice: 67, viatorRating: 4.6, viatorReviews: 1845, viatorCheckedDate: "15 Dec 2026",
+  }),
+  viatorTour({
+    id: "v24791P4",
+    name: "Laguna Grande Bio Bay Group Kayaking — Pure Adventure",
+    region: "Puerto Rico",
+    locationSlug: "puerto-rico/laguna-grande-fajardo",
+    launchPoint: "Kayak Village, Fajardo",
+    providerProductId: "24791P4",
+    duration: "2 hours",
+    startingPrice: null,
+    priceFormatted: "See price on Viator",
+    verdict: "Marine-biologist-led Laguna Grande group paddle from Kayak Village",
+    rating: 4.6,
+    reviewCount: 1652,
+    tourType: "regular kayak",
+    image: "/images/puerto_rico.webp",
+    imageAlt: "Laguna Grande, Fajardo, Puerto Rico shoreline at dusk",
+    viatorProductCode: "d23854-24791P4",
+    viatorSlugPath: "/tours/Fajardo/Bio-Bay-Kayak-Tour-in-Fajardo/d23854-24791P4",
+    viatorPrice: null, viatorRating: 4.6, viatorReviews: 1652, viatorCheckedDate: "15 Dec 2026",
+  }),
+  viatorTour({
+    id: "v65756P5",
+    name: "Bioluminescence Kayak Tour — A Day Away Kayak Tours",
+    region: "Florida",
+    locationSlug: "florida/cocoa-beach",
+    launchPoint: "Kiwanis Island Park, Merritt Island",
+    providerProductId: "65756P5",
+    duration: "2 hours",
+    startingPrice: 75,
+    priceFormatted: "from $75",
+    verdict: "Cocoa Beach's most-reviewed bioluminescence paddle on Viator, launching at Kiwanis Island Park",
+    rating: 4.8,
+    reviewCount: 936,
+    tourType: "regular kayak",
+    image: "/images/cocoa_beach.webp",
+    imageAlt: "Cocoa Beach, Florida lagoon shoreline",
+    viatorProductCode: "d25319-65756P5",
+    viatorPrice: 75, viatorRating: 4.8, viatorReviews: 936, viatorCheckedDate: "15 Dec 2026",
+  }),
+  viatorTour({
+    id: "v115023P4",
+    name: "Bio Bay Night Kayaking with Transport from San Juan",
+    region: "Puerto Rico",
+    locationSlug: "puerto-rico/bio-bay-tours-from-san-juan",
+    launchPoint: "San Juan (transport included)",
+    providerProductId: "115023P4",
+    duration: "5 hours",
+    startingPrice: 137.5,
+    priceFormatted: "from $137.50",
+    verdict: "Laguna Grande from San Juan with round-trip transport handled, on Viator",
+    rating: 4.3,
+    reviewCount: 140,
+    tourType: "regular kayak",
+    image: "/images/bio_bay.webp",
+    imageAlt: "Bioluminescent bay water glowing at night in Puerto Rico",
+    viatorProductCode: "d903-115023P4",
+    viatorPrice: 137.5, viatorRating: 4.3, viatorReviews: 140, viatorCheckedDate: "15 Dec 2026",
+  }),
+  viatorTour({
+    id: "v5535976P5",
+    name: "La Parguera Bio Bay Boat Tour with Swim",
+    region: "Puerto Rico",
+    locationSlug: "puerto-rico/la-parguera",
+    launchPoint: "La Parguera waterfront, Lajas",
+    providerProductId: "5535976P5",
+    duration: "2 hours",
+    startingPrice: null,
+    priceFormatted: "See price on Viator",
+    verdict: "La Parguera boat trip with a swim stop — the bay where swimming is generally permitted",
+    rating: 4.7,
+    reviewCount: 64,
+    tourType: "boat + swim",
+    image: "/images/la_parguera.webp",
+    imageAlt: "La Parguera, Puerto Rico waterfront",
+    viatorProductCode: "d36-5535976P5",
+    viatorPrice: null, viatorRating: 4.7, viatorReviews: 64, viatorCheckedDate: "15 Dec 2026",
+  }),
+
 ];
 
 /**
@@ -884,5 +1016,5 @@ export function getFromPriceFormatted(locationSlug: string): string | undefined 
 export const FEATURED_TOUR_IDS = ["t697907", "t140169", "t437542"];
 
 export function getTourById(id: string): Tour | undefined {
-  return TOURS.find((t) => t.providerProductId === id);
+  return TOURS.find((t) => t.providerProductId === id || t.id === id);
 }
