@@ -5,7 +5,6 @@ import Image from "next/image";
 import { TOURS, type Tour } from "@/src/data/tours";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
-import { SectionHeader } from "@/components/ui/SectionHeader";
 import { ProviderPrices } from "@/components/regions/ProviderPrices";
 
 /**
@@ -57,30 +56,28 @@ export function AllToursGridSection() {
   }, [region, provider, clearOnly, swimOnly, transportOnly, sort]);
 
   const chip = (active: boolean) =>
-    `h-10 px-4 rounded-md border text-sm font-bold transition-colors ${
+    `h-9 px-3.5 rounded-md border text-sm font-bold whitespace-nowrap shrink-0 transition-colors ${
       active
         ? "bg-teal text-white border-teal"
         : "bg-white text-teal border-teal/25 hover:border-teal"
     }`;
 
   return (
-    <Section id="all-tours" bg="seafoam">
+    <Section id="all-tours" bg="seafoam" variant="tight">
       <Container>
-        <SectionHeader
-          eyebrow="Every bookable tour we track"
-          title="All bioluminescent tours"
-          intro="Filter by region and provider, or narrow to clear kayaks, swim stops and transport-included departures. One card per tour — where both GetYourGuide and Viator sell it, both prices show."
-          align="center"
-        />
+        <div className="text-center mb-4">
+          <span className="text-[11px] font-extrabold tracking-[0.2em] uppercase text-[#B97A08]">Every bookable tour we track</span>
+          <h2 className="font-serif text-2xl lg:text-3xl leading-tight font-semibold uppercase text-ink tracking-wide">All bioluminescent tours</h2>
+        </div>
 
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-4" role="group" aria-label="Filter by region">
+        <div className="flex flex-nowrap overflow-x-auto lg:flex-wrap items-center justify-start lg:justify-center gap-2 mb-2 pb-1" role="group" aria-label="Filter by region">
           {REGIONS.map((r) => (
             <button key={r} onClick={() => setRegion(r)} className={chip(region === r)} aria-pressed={region === r}>
               {r}
             </button>
           ))}
         </div>
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-4" role="group" aria-label="Filter by provider and features">
+        <div className="flex flex-nowrap overflow-x-auto lg:flex-wrap items-center justify-start lg:justify-center gap-2 mb-2 pb-1" role="group" aria-label="Filter by provider and features">
           {PROVIDERS.map((p) => (
             <button key={p} onClick={() => setProvider(p)} className={chip(provider === p)} aria-pressed={provider === p}>
               {p}
@@ -94,7 +91,7 @@ export function AllToursGridSection() {
             <select
               value={sort}
               onChange={(e) => setSort(e.target.value)}
-              className="h-10 rounded-md border border-teal/25 bg-white px-2 text-sm font-bold text-teal"
+              className="h-9 rounded-md border border-teal/25 bg-white px-2 text-sm font-bold text-teal"
             >
               <option value="recommended">Recommended</option>
               <option value="price">Price: low to high</option>
@@ -103,7 +100,7 @@ export function AllToursGridSection() {
           </label>
         </div>
 
-        <p className="text-center text-sm font-bold text-ink/70 mb-8" aria-live="polite">
+        <p className="text-center text-sm font-bold text-ink/70 mb-4" aria-live="polite">
           Showing {filtered.length} of {TOURS.length} tours
           {region === "California" && filtered.length === 0
             ? " — no bookable real-glow tours in California right now; San Diego glow is unpredictable red tide, and the clear-illuminated kayaks there are LED, not bioluminescence."
@@ -124,7 +121,7 @@ export function AllToursGridSection() {
                   </span>
                 )}
               </div>
-              <div className="p-6 flex flex-col flex-1">
+              <div className="p-5 flex flex-col flex-1">
                 <div className="flex flex-wrap gap-2 mb-3">
                   <span className="bg-seafoam text-teal text-[11px] font-bold px-2.5 py-1 rounded-md">
                     {tour.provider === "Viator"

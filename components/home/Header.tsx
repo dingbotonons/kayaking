@@ -76,7 +76,7 @@ export function Header() {
               </Link>
             ))}
             <Link href="/best-bioluminescent-kayaking-tours" onClick={() => setMobileMenuOpen(false)} className="mt-4 w-full inline-flex items-center justify-center h-12 px-6 bg-coral hover:bg-coral-hover text-[#16262B] rounded-md font-extrabold uppercase tracking-wide text-sm">
-              Book a tour — check dates
+              Book a tour
             </Link>
           </nav>
         </div>

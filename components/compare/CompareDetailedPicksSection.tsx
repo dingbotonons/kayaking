@@ -86,9 +86,9 @@ unoptimized                 src={viequesTour.image}
                   href={gygViequesUrl}
                   target="_blank"
                   rel={AFFILIATE_REL}
-                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
+                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-5 whitespace-nowrap shrink-0 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
                 >
-                  <span>Check dates</span>
+                  <span>Check Availability</span>
                   <ExternalLink className="w-4 h-4" />
                 </a>
               </div>
@@ -158,9 +158,9 @@ unoptimized                 src={cocoaTour.image}
                   href={gygCocoaUrl}
                   target="_blank"
                   rel={AFFILIATE_REL}
-                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
+                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-5 whitespace-nowrap shrink-0 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
                 >
-                  <span>Check dates</span>
+                  <span>Check Availability</span>
                   <ExternalLink className="w-4 h-4" />
                 </a>
               </div>
@@ -230,9 +230,9 @@ unoptimized                 src={fajardoTour.image}
                   href={gygFajardoUrl}
                   target="_blank"
                   rel={AFFILIATE_REL}
-                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
+                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-5 whitespace-nowrap shrink-0 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
                 >
-                  <span>Check dates</span>
+                  <span>Check Availability</span>
                   <ExternalLink className="w-4 h-4" />
                 </a>
               </div>

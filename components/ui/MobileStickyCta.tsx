@@ -12,7 +12,7 @@ export function MobileStickyCta() {
         href="/best-bioluminescent-kayaking-tours"
         className="flex-1 inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-md"
       >
-        Check tour dates →
+        Check Availability
       </Link>
       <button
         type="button"

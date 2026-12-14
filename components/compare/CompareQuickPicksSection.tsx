@@ -110,18 +110,18 @@ unoptimized                   src={card.image}
                   {card.anchorId ? (
                   <a
                     href={card.anchorId}
-                    className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 rounded-md text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"
+                    className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 whitespace-nowrap shrink-0 rounded-md text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"
                   >
-                    <span>Read details</span>
+                    <span>Check Availability</span>
                   </a>
                 ) : (
                   <a
                     href={card.url}
                     target="_blank"
                     rel={AFFILIATE_REL}
-                    className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 rounded-md text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"
+                    className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 whitespace-nowrap shrink-0 rounded-md text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"
                   >
-                    <span>Check dates</span>
+                    <span>Check Availability</span>
                     <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 )}

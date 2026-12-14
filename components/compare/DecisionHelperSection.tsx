@@ -32,7 +32,7 @@ export function DecisionHelperSection() {
               <li>It&apos;s a dark-moon weekend — those departures fill first, so check dates early and prefer cancellable options.</li>
             </ul>
             <p className="mt-4 text-sm text-ink/70 font-sans">
-              Watch out: LED-lit &ldquo;glow kayaks&rdquo; are not bioluminescence. Every tour below is a real glowing-water paddle, or we say so plainly.
+              Watch out: LED-lit &ldquo;glow kayaks&rdquo; are not bioluminescence. Every tour above is a real glowing-water paddle, or we say so plainly.
             </p>
           </div>
         </div>

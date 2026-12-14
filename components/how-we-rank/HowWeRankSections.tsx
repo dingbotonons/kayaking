@@ -184,7 +184,7 @@ export function HowWeRankSections() {
               <div className="flex flex-wrap items-center gap-4">
                 <Link
                   href="/best-bioluminescent-kayaking-tours"
-                  className="rounded-md bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 text-sm font-bold shadow-sm transition-colors inline-flex items-center justify-center gap-2"
+                  className="rounded-md bg-coral hover:bg-[#ff7b52] text-white h-12 px-5 whitespace-nowrap shrink-0 text-sm font-bold shadow-sm transition-colors inline-flex items-center justify-center gap-2"
                 >
                   <span>Best bioluminescent kayaking tours</span>
                   <ArrowRight className="w-4 h-4" />

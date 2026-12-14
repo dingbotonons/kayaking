@@ -22,8 +22,8 @@ export function ProviderPrices({ tour }: { tour: Tour }) {
           </span>
         </div>
         <a href={tour.affiliateUrl} target="_blank" rel={AFFILIATE_REL}
-          className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150">
-          Check dates on Viator →
+          className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm whitespace-nowrap shrink-0 transition-colors duration-150">
+          Check Availability
         </a>
       </div>
     );
@@ -44,9 +44,9 @@ export function ProviderPrices({ tour }: { tour: Tour }) {
           href={tour.affiliateUrl}
           target="_blank"
           rel={AFFILIATE_REL}
-          className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150"
+          className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm whitespace-nowrap shrink-0 transition-colors duration-150"
         >
-          Check dates on GetYourGuide →
+          Check Availability
         </a>
       </div>
     );
@@ -66,7 +66,7 @@ export function ProviderPrices({ tour }: { tour: Tour }) {
         <span className="font-serif text-lg font-extrabold text-teal">
           {tour.priceFormatted}
         </span>
-        <span className="block text-xs font-bold mt-1">Check dates →</span>
+        <span className="block text-[11px] font-bold mt-1 whitespace-nowrap">Check Availability</span>
       </a>
       <a
         href={viatorUrl}
@@ -83,7 +83,7 @@ export function ProviderPrices({ tour }: { tour: Tour }) {
         <span className="font-serif text-lg font-extrabold text-teal">
           {tour.viatorPrice ? `from $${tour.viatorPrice}` : "See price"}
         </span>
-        <span className="block text-xs font-bold mt-1">Check dates →</span>
+        <span className="block text-[11px] font-bold mt-1 whitespace-nowrap">Check Availability</span>
       </a>
     </div>
   );

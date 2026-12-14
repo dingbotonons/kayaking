@@ -249,7 +249,7 @@ export function GlowMethodSections() {
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link
                 href="/glow-forecast"
-                className="inline-flex items-center justify-center gap-2 bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md font-bold text-sm transition-colors shadow-sm"
+                className="inline-flex items-center justify-center gap-2 bg-coral hover:bg-[#ff7b52] text-white h-12 px-5 whitespace-nowrap shrink-0 rounded-md font-bold text-sm transition-colors shadow-sm"
               >
                 <Eye className="w-4 h-4" />
                 <span>Tonight&apos;s glow forecast</span>

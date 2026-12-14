@@ -107,8 +107,8 @@ export default function BestBioluminescentKayakingToursPage() {
         <Header />
         <main className="flex-1">
           <CompareHero />
-          <DecisionHelperSection />
           <AllToursGridSection />
+          <DecisionHelperSection />
           <CompareQuickPicksSection />
           <CompareTableSection />
           <CompareDetailedPicksSection />

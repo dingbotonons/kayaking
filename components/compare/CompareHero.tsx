@@ -1,42 +1,51 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "@/components/ui/Icons";
-import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 
+/** Compact image hero: tours must be visible in the first viewport. */
 export function CompareHero() {
   return (
-    <Section variant="hero" bg="white">
-      <Container>
-        {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-6">
-          <ol className="flex items-center space-x-2 text-xs md:text-sm text-ink/70">
+    <section className="relative w-full overflow-hidden bg-[#0B2E35] text-white">
+      <Image
+        src="/images/hero.webp"
+        alt="Kayakers paddling on glowing bioluminescent water at night"
+        fill
+        priority
+        unoptimized
+        className="object-cover opacity-55"
+        sizes="100vw"
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#0B2E35]/90 via-[#0B2E35]/60 to-transparent" />
+      <Container className="relative py-7 lg:py-9">
+        <nav aria-label="Breadcrumb" className="mb-3">
+          <ol className="flex items-center space-x-2 text-xs text-white/80">
             <li>
-              <Link href="/" className="hover:text-teal transition-colors">
+              <Link href="/" className="hover:text-white transition-colors">
                 Home
               </Link>
             </li>
-            <ChevronRight className="w-3.5 h-3.5 text-ink/40" />
-            <li className="font-semibold text-teal" aria-current="page">
+            <ChevronRight className="w-3.5 h-3.5 text-white/50" />
+            <li className="font-semibold text-amber-300" aria-current="page">
               Best Tours
             </li>
           </ol>
         </nav>
-
-        {/* Headline Block */}
         <div className="max-w-3xl hero-enter">
-          <div className="inline-flex items-center gap-2 bg-seafoam border border-teal/20 text-teal px-3.5 h-7 rounded-full text-xs uppercase tracking-wider font-bold mb-4">
-            <span>Curated Comparison</span>
-          </div>
-
-          <h1 className="font-serif text-4xl lg:text-5xl font-bold text-ink tracking-tight mb-4 leading-tight">
+          <h1 className="font-serif text-3xl lg:text-4xl font-bold uppercase tracking-wide leading-tight mb-2">
             Best Bioluminescent Kayaking Tours
           </h1>
-
-          <p className="text-ink/80 text-base leading-7 mb-6">
-            Our independent picks from GetYourGuide — chosen for glow strength, clear kayaks and how easy each launch is to reach. The right tour is usually the good one near where you&apos;re staying, on a dark night.
+          <p className="text-white/90 text-sm lg:text-base leading-6 mb-3">
+            Every bookable tour we track, GetYourGuide and Viator prices side by
+            side. Pick the good one near where you&apos;re staying, on a dark night.
           </p>
+          <div className="flex flex-wrap gap-2 text-[11px] font-extrabold uppercase tracking-wider">
+            <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">37 tours</span>
+            <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">2 providers</span>
+            <span className="bg-white/15 border border-white/25 px-2.5 py-1 rounded-md">Checked prices</span>
+          </div>
         </div>
       </Container>
-    </Section>
+    </section>
   );
 }
