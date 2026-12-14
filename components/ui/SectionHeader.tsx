@@ -39,7 +39,7 @@ export function SectionHeader({
         <div className="mb-4 inline-flex">{badge}</div>
       ) : eyebrow ? (
         <div className="mb-4">
-          <span className="text-xs font-bold tracking-widest uppercase text-teal">
+          <span className="text-xs font-extrabold tracking-[0.2em] uppercase text-[#B97A08]">
             {eyebrow}
           </span>
         </div>
@@ -47,7 +47,7 @@ export function SectionHeader({
 
       <h2
         id={titleId}
-        className="font-serif text-3xl lg:text-4xl leading-snug font-bold text-teal tracking-tight"
+        className="font-serif text-3xl lg:text-[2.6rem] leading-tight font-semibold uppercase text-ink tracking-wide"
       >
         {title}
       </h2>

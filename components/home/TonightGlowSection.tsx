@@ -122,7 +122,7 @@ export function TonightGlowSection({ cards }: TonightGlowSectionProps) {
 
                   <Link
                     href={loc.pageSlug}
-                    className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors mt-2"
+                    className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-md font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors mt-2"
                   >
                     See tours →
                   </Link>

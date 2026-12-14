@@ -73,7 +73,7 @@ export const LOCATIONS_STATIC: LocationStatic[] = [
     regionId: "puerto-rico",
     pageSlug: "/puerto-rico",
     toursSlug: "/best-bioluminescent-kayaking-tours",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCC6KGXXcV4pQ5Xn04iDN0gfFXdcBM7xrAPLE61effG2pPG5BLxYVLLtVzqox7Dy1aE6KbaCCdjtwdPBLskB6RVl3sXOM88Wtk0SBgFXKCFYIKBrc_XwSVE74_y_18T64FdA1xsXM6Uk0VeCRXAuIWx8eOKwo4Dbg2JfwnMXprQRRKSsaKeQ5tCsWOjbp7UAT3TOz4neZb3vDF8tQz5svOwGm0fEU0ViWjkRJTHlqRQVpqokHwL5SJ9X7pp6b6uMbxVZck5tVtHMnpY",
+    image: "/images/puerto_rico.webp",
     imageAlt: "Tandem kayak navigating through a mangrove tunnel leading into Laguna Grande Fajardo at dusk",
   },
   {
@@ -148,7 +148,7 @@ export function getLocationStatic(id: string): LocationStatic | undefined {
 /** The four locations featured in the homepage / forecast-page tonight strips. */
 export const TONIGHT_FEATURED_IDS = [
   "cocoa-beach",
-  "mosquito-bay",
+  "laguna-grande",
   "tomales-bay",
   "san-juan-island",
 ] as const;

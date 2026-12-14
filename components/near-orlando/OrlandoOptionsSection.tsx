@@ -41,7 +41,7 @@ export function OrlandoOptionsSection() {
         />
 
         {/* Options Table */}
-        <div className="bg-white rounded-[20px] border border-teal/10 shadow-sm overflow-hidden">
+        <div className="bg-white rounded-lg border border-teal/10 shadow-sm overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse font-sans">
               <thead>

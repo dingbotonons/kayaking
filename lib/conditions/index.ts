@@ -3,7 +3,11 @@ import "server-only";
 import { cacheLife } from "next/cache";
 import { chanceLabelForScore } from "../glow";
 import { getBaselineForMonth } from "../../src/data/season-baselines";
-import { getLocationMeta, type LocationMeta } from "./locations-meta";
+import { getGlowOverride, type GlowOverride } from "../../src/data/glow-overrides";
+import {
+  getLocationMeta,
+  type LocationMeta,
+} from "./locations-meta";
 import { getMoonForNight, type MoonNightData } from "./moon";
 import { getNightWeatherByDate, type NightWeather } from "./weather";
 import { getWaterTemperature } from "./water";
@@ -25,6 +29,7 @@ export type OutlookChance =
   | "Good"
   | "Fair"
   | "Poor"
+  | "Blackout"
   | "Off season";
 
 export interface ConditionInputs {
@@ -56,6 +61,8 @@ export interface TonightConditions {
   summary: string;
   rainCapped: boolean;
   weatherUnavailable: boolean;
+  /** Dated status override (e.g. Mosquito Bay blackout), if active. */
+  statusOverride: GlowOverride | null;
 }
 
 export interface OutlookNight {
@@ -163,6 +170,7 @@ async function computeTonight(locationId: string): Promise<TonightConditions> {
       summary: "No bloom reported right now",
       rainCapped: false,
       weatherUnavailable: false,
+      statusOverride: null,
     };
   }
 
@@ -202,15 +210,27 @@ async function computeTonight(locationId: string): Promise<TonightConditions> {
     parts.push("Score capped — heavy rain in the last 48 hours dilutes the bay");
   }
 
-  const summary = weatherFailed || !weather
-    ? `${moonDescriptor(moon)} · weather unavailable`
-    : `${moonDescriptor(moon)} · ${cloudWord(weather.cloudMeanPct)} · ${windWord(weather.windMeanKmh)}`;
+  const override = getGlowOverride(locationId, tonight);
+  const displayScore = override
+    ? Math.min(result.score, override.scoreCap)
+    : result.score;
+  if (override) parts.push(override.note);
+
+  const summary = override
+    ? `blackout reported — check current reports before booking`
+    : weatherFailed || !weather
+      ? `${moonDescriptor(moon)} · weather unavailable`
+      : `${moonDescriptor(moon)} · ${cloudWord(weather.cloudMeanPct)} · ${windWord(weather.windMeanKmh)}`;
 
   return {
     locationId,
     dateLocal: tonight,
-    score: result.score,
-    label: offSeason ? "Off season" : chanceLabelForScore(result.score),
+    score: displayScore,
+    label: override
+      ? override.label
+      : offSeason
+        ? "Off season"
+        : chanceLabelForScore(result.score),
     offSeason,
     bloomTracker: false,
     breakdown: result.breakdown,
@@ -219,6 +239,7 @@ async function computeTonight(locationId: string): Promise<TonightConditions> {
     summary,
     rainCapped: result.rainCapped,
     weatherUnavailable: result.weatherUnavailable,
+    statusOverride: override,
   };
 }
 
@@ -255,13 +276,18 @@ async function computeOutlook(locationId: string): Promise<SevenNightOutlook> {
       };
     }
     const offSeason = scored.baseline <= 6;
+    const override = getGlowOverride(locationId, dateStr);
     return {
       dateLocal: dateStr,
       dayLabel: idx === 0 ? "Tonight" : weekdayLabel(meta.timezone, dateStr),
-      score: scored.result.score,
-      label: offSeason
-        ? ("Off season" as OutlookChance)
-        : shortChanceLabel(scored.result.score),
+      score: override
+        ? Math.min(scored.result.score, override.scoreCap)
+        : scored.result.score,
+      label: override
+        ? ("Blackout" as OutlookChance)
+        : offSeason
+          ? ("Off season" as OutlookChance)
+          : shortChanceLabel(scored.result.score),
     };
   });
 

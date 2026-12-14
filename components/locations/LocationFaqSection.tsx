@@ -24,7 +24,7 @@ export function LocationFaqSection({ page }: { page: LocationPageContent }) {
               <details
                 key={faq.question}
                 open={index === 0}
-                className="group bg-white rounded-[20px] p-6 border border-teal/10 open:border-teal/20 shadow-sm transition-colors"
+                className="group bg-white rounded-lg p-6 border border-teal/10 open:border-teal/20 shadow-sm transition-colors"
               >
                 <summary className="font-serif text-xl font-bold text-teal cursor-pointer flex items-center justify-between list-none">
                   <span>{faq.question}</span>
@@ -43,7 +43,7 @@ export function LocationFaqSection({ page }: { page: LocationPageContent }) {
 
       <Section bg="white" variant="cta">
         <Container size="narrow">
-          <div className="bg-white rounded-[20px] p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
+          <div className="bg-white rounded-lg p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
             <h2 className="font-serif text-3xl lg:text-4xl font-extrabold text-teal leading-snug">
               {page.ctaTitle}
             </h2>
@@ -53,7 +53,7 @@ export function LocationFaqSection({ page }: { page: LocationPageContent }) {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 {page.toursSlug ? `Browse ${page.name} Tours` : "How Booking Works"}
               </a>

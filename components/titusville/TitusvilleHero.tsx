@@ -66,7 +66,7 @@ export function TitusvilleHero() {
             <div className="flex flex-wrap items-center gap-4">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Explore Titusville Tours
               </a>
@@ -81,7 +81,7 @@ export function TitusvilleHero() {
 
           {/* Right Column: Hero Image Showcase */}
           <div className="lg:col-span-6">
-            <div className="relative aspect-[16/9] w-full rounded-[20px] overflow-hidden shadow-sm border border-teal/10">
+            <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden shadow-sm border border-teal/10">
               <Image
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeT1WnpbtSvCfn1qP0D1R295Rk-fK2P3wbEyIElBIfOqsMDkLiB1Wmzxls2UH7fA7VpeKjk2T4edjivnMKw8WupKYEAMoi7ZE2v59YcljYc9Y_0rFR93QrTr-CLmZc6VbxJEX8lcJUqjUPHFhbTrsrQvvR50d6GBCgVtJQEqJrI6lXjfEzgVBsqcRwc_frt3dHmv6B7ta9_-gzWEjYHZsrrzhP81zFzef54PzvPnZ5jdoHlYmySAmagkxzFUKf6ptMHJWvApd_B562"
                 alt="Kayakers paddling through tranquil bioluminescent waters at night near Titusville in Merritt Island National Wildlife Refuge"

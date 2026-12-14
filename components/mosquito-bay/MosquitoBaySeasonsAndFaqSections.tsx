@@ -39,7 +39,7 @@ export function MosquitoBaySeasonsAndFaqSections() {
     {
       question: "Is Mosquito Bay really the brightest in the world?",
       answer:
-        "Yes — Guinness World Records lists it as the brightest bioluminescent bay. Brightness still varies night to night with the moon and recent rain, which is exactly what the glow forecast tracks.",
+        "Historically yes — Guinness World Records lists it as the brightest bioluminescent bay. Right now it is under a blackout warning: counts hit zero in late September 2026 and no recovery had been reported through December 2026 checks, so check current reports before booking.",
     },
   ];
 
@@ -49,7 +49,7 @@ export function MosquitoBaySeasonsAndFaqSections() {
       {/* Section 5: When to go */}
       <Section bg="seafoam" id="when-to-go">
         <Container>
-          <div className="bg-white rounded-[20px] border border-teal/10 p-6 lg:p-10 shadow-sm space-y-6">
+          <div className="bg-white rounded-lg border border-teal/10 p-6 lg:p-10 shadow-sm space-y-6">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cream text-teal text-xs font-bold uppercase tracking-wider mb-4 border border-teal/10 h-7">
                 Annual Patterns
@@ -58,7 +58,7 @@ export function MosquitoBaySeasonsAndFaqSections() {
                 When to go
               </h2>
               <p className="text-base leading-7 text-ink/80 font-sans">
-                Mosquito Bay glows year-round because the water temperature stays warm. The driest and usually brightest stretch runs from December to April — and, as everywhere, the new-moon dark nights are the ones to target.
+                Mosquito Bay normally glows year-round, brightest December to April on new-moon nights. That pattern is suspended during the current blackout (zero counts late September 2026, no recovery reported through December 2026) — the forecast score is capped until recovery is reported.
               </p>
             </div>
 
@@ -71,7 +71,7 @@ export function MosquitoBaySeasonsAndFaqSections() {
                 {months.map((m, idx) => (
                   <div
                     key={idx}
-                    className={`p-2.5 rounded-[12px] flex flex-col items-center justify-center ${m.isBrightest
+                    className={`p-2.5 rounded-md flex flex-col items-center justify-center ${m.isBrightest
                       ? "bg-teal text-white shadow-xs"
                       : "bg-seafoam text-teal border border-teal/10"
                       }`}
@@ -108,7 +108,7 @@ export function MosquitoBaySeasonsAndFaqSections() {
               <details
                 key={faq.question}
                 open={index === 0}
-                className="group bg-white rounded-[20px] p-6 border border-teal/10 open:border-teal/20 shadow-sm transition-colors"
+                className="group bg-white rounded-lg p-6 border border-teal/10 open:border-teal/20 shadow-sm transition-colors"
               >
                 <summary className="font-serif text-xl font-bold text-teal cursor-pointer flex items-center justify-between list-none">
                   <span>{faq.question}</span>
@@ -128,7 +128,7 @@ export function MosquitoBaySeasonsAndFaqSections() {
       {/* Section 7: Final CTA Band */}
       <Section bg="seafoam" variant="cta">
         <Container size="narrow">
-          <div className="bg-white rounded-[20px] p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
+          <div className="bg-white rounded-lg p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
             <h2 className="font-serif text-3xl lg:text-4xl font-extrabold text-teal leading-snug">
               Experience the brightest bay on Earth
             </h2>
@@ -138,7 +138,7 @@ export function MosquitoBaySeasonsAndFaqSections() {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Browse Mosquito Bay Tours
               </a>

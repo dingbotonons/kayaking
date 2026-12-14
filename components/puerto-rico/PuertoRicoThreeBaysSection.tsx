@@ -49,7 +49,7 @@ const LOCATION_CARDS: BayLocationCard[] = [
   {
     name: "Bio bay tours from San Juan",
     badge: "The no-car version",
-    badgeBg: "bg-coral text-white",
+    badgeBg: "bg-coral text-[#16262B]",
     description: "Staying in San Juan without a car? These tours handle the driving — Fajardo evenings and Vieques day trips with transfers.",
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCeT1WnpbtSvCfn1qP0D1R295Rk-fK2P3wbEyIElBIfOqsMDkLiB1Wmzxls2UH7fA7VpeKjk2T4edjivnMKw8WupKYEAMoi7ZE2v59YcljYc9Y_0rFR93QrTr-CLmZc6VbxJEX8lcJUqjUPHFhbTrsrQvvR50d6GBCgVtJQEqJrI6lXjfEzgVBsqcRwc_frt3dHmv6B7ta9_-gzWEjYHZsrrzhP81zFzef54PzvPnZ5jdoHlYmySAmagkxzFUKf6ptMHJWvApd_B562",
     imageAlt: "A tour van driving eastward from San Juan along the Puerto Rico coast towards evening kayak departures.",
@@ -73,7 +73,7 @@ export function PuertoRicoThreeBaysSection() {
           {LOCATION_CARDS.map((card) => (
             <div
               key={card.name}
-              className="bg-white rounded-[20px] overflow-hidden border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
+              className="bg-white rounded-lg overflow-hidden border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
             >
               <div>
                 <div className="relative aspect-[4/3] w-full">

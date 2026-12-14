@@ -23,7 +23,7 @@ export async function LocationTonightSection({
     return (
       <Section bg="seafoam" id="tonight">
         <Container>
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="space-y-3">
               <div className="flex flex-wrap items-center gap-3">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream text-teal text-xs font-bold border border-teal/10 h-7">
@@ -54,7 +54,7 @@ export async function LocationTonightSection({
             <div className="shrink-0">
               <Link
                 href="/glow-forecast"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Tonight&apos;s Bookable Bays →
               </Link>
@@ -72,7 +72,7 @@ export async function LocationTonightSection({
     <Section bg="seafoam" id="tonight">
       <Container>
         <div className="space-y-6">
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="space-y-3">
               <div className="flex flex-wrap items-center gap-3">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream text-teal text-xs font-bold border border-teal/10 h-7">
@@ -100,14 +100,14 @@ export async function LocationTonightSection({
             <div className="shrink-0">
               <Link
                 href="/glow-forecast"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Full 7-Night Forecast →
               </Link>
             </div>
           </div>
 
-          <div className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-sm">
+          <div className="bg-white rounded-lg p-6 border border-teal/10 shadow-sm">
             <span className="text-xs font-bold uppercase tracking-wider text-teal block mb-3 font-sans">
               7-Night Glow Outlook
             </span>

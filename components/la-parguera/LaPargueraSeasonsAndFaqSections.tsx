@@ -64,7 +64,7 @@ export function LaPargueraSeasonsAndFaqSections() {
               {months.map((m) => (
                 <div
                   key={m.name}
-                  className={`p-2.5 rounded-[12px] border text-center transition-colors ${
+                  className={`p-2.5 rounded-md border text-center transition-colors ${
                     m.brightest
                       ? "bg-white border-teal shadow-xs"
                       : "bg-white/80 border-teal/10"
@@ -97,7 +97,7 @@ export function LaPargueraSeasonsAndFaqSections() {
           />
 
           <div className="space-y-4">
-            <details className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs">
+            <details className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs">
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                 <span>Can you really swim in La Parguera?</span>
                 <span className="text-teal font-bold ml-2">+</span>
@@ -107,7 +107,7 @@ export function LaPargueraSeasonsAndFaqSections() {
               </p>
             </details>
 
-            <details className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs">
+            <details className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs">
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                 <span>Is it bright enough to see when swimming?</span>
                 <span className="text-teal font-bold ml-2">+</span>
@@ -117,7 +117,7 @@ export function LaPargueraSeasonsAndFaqSections() {
               </p>
             </details>
 
-            <details className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs">
+            <details className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs">
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                 <span>Can I do this as a day trip from San Juan?</span>
                 <span className="text-teal font-bold ml-2">+</span>
@@ -127,7 +127,7 @@ export function LaPargueraSeasonsAndFaqSections() {
               </p>
             </details>
 
-            <details className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs">
+            <details className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs">
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                 <span>Kayak or boat at La Parguera?</span>
                 <span className="text-teal font-bold ml-2">+</span>
@@ -143,7 +143,7 @@ export function LaPargueraSeasonsAndFaqSections() {
       {/* Final CTA Band */}
       <Section bg="white" variant="cta">
         <Container size="narrow">
-          <div className="bg-seafoam border border-teal/15 rounded-[20px] p-8 lg:p-12 text-center shadow-sm space-y-6">
+          <div className="bg-seafoam border border-teal/15 rounded-lg p-8 lg:p-12 text-center shadow-sm space-y-6">
             <h2 className="font-serif text-3xl lg:text-4xl font-bold text-teal leading-snug">
               Ready to swim in the bioluminescent bay?
             </h2>
@@ -153,7 +153,7 @@ export function LaPargueraSeasonsAndFaqSections() {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Browse Tours
               </a>

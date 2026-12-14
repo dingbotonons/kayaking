@@ -72,7 +72,7 @@ export function GlowMethodSections() {
           />
 
           {/* Composition Proportion Bar */}
-          <div className="bg-white p-6 lg:p-8 rounded-[20px] border border-teal/15 shadow-sm mb-8">
+          <div className="bg-white p-6 lg:p-8 rounded-lg border border-teal/15 shadow-sm mb-8">
             <div className="flex items-center justify-between text-sm font-bold text-teal mb-3">
               <span>Total Forecast Composition</span>
               <span>100 Points Total</span>
@@ -101,7 +101,7 @@ export function GlowMethodSections() {
                 <span>Clear skies (15 pts)</span>
               </div>
               <div className="flex items-center gap-2">
-                <span className="w-3 h-3 rounded-full bg-coral shrink-0"></span>
+                <span className="w-3 h-3 rounded-md bg-coral shrink-0"></span>
                 <span>Calm water (15 pts)</span>
               </div>
             </div>
@@ -114,7 +114,7 @@ export function GlowMethodSections() {
               return (
                 <div
                   key={f.title}
-                  className="bg-white p-6 lg:p-8 rounded-[20px] border border-teal/15 shadow-sm flex flex-col justify-between h-full"
+                  className="bg-white p-6 lg:p-8 rounded-lg border border-teal/15 shadow-sm flex flex-col justify-between h-full"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
@@ -141,7 +141,7 @@ export function GlowMethodSections() {
           </div>
 
           {/* Note Card: Rain Adjustment Callout */}
-          <div className="rounded-[20px] bg-white border border-teal/20 p-6 flex items-start gap-4 shadow-sm">
+          <div className="rounded-lg bg-white border border-teal/20 p-6 flex items-start gap-4 shadow-sm">
             <div className="w-10 h-10 rounded-full bg-seafoam flex items-center justify-center shrink-0 text-teal">
               <Droplet className="w-5 h-5" />
             </div>
@@ -171,10 +171,10 @@ export function GlowMethodSections() {
               return (
                 <div
                   key={src.title}
-                  className="bg-white p-6 rounded-[20px] border border-teal/15 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
+                  className="bg-white p-6 rounded-lg border border-teal/15 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
                 >
                   <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-[20px] bg-seafoam flex items-center justify-center text-teal shrink-0">
+                    <div className="w-12 h-12 rounded-lg bg-seafoam flex items-center justify-center text-teal shrink-0">
                       <Icon className="w-6 h-6" />
                     </div>
                     <div>
@@ -214,9 +214,9 @@ export function GlowMethodSections() {
       {/* SECTION 3: What the forecast can't know */}
       <Section id="what-the-forecast-cant-know" bg="seafoam">
         <Container>
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm max-w-4xl">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm max-w-4xl">
             <div className="flex flex-col md:flex-row gap-6 items-start">
-              <div className="w-12 h-12 rounded-[20px] bg-seafoam flex items-center justify-center text-teal shrink-0">
+              <div className="w-12 h-12 rounded-lg bg-seafoam flex items-center justify-center text-teal shrink-0">
                 <Sun className="w-6 h-6" />
               </div>
               <div className="flex-1">
@@ -239,7 +239,7 @@ export function GlowMethodSections() {
       {/* CTA BAND: See it in action */}
       <Section variant="cta" bg="white">
         <Container size="readable">
-          <div className="rounded-[20px] bg-gradient-to-r from-teal to-[#164e63] text-white p-8 lg:p-12 text-center shadow-md">
+          <div className="rounded-lg bg-gradient-to-r from-teal to-[#164e63] text-white p-8 lg:p-12 text-center shadow-md">
             <h2 className="font-serif text-3xl lg:text-4xl font-bold mb-3">
               See it in action
             </h2>
@@ -249,7 +249,7 @@ export function GlowMethodSections() {
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link
                 href="/glow-forecast"
-                className="inline-flex items-center justify-center gap-2 bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-full font-bold text-sm transition-colors shadow-sm"
+                className="inline-flex items-center justify-center gap-2 bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md font-bold text-sm transition-colors shadow-sm"
               >
                 <Eye className="w-4 h-4" />
                 <span>Tonight&apos;s glow forecast</span>

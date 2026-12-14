@@ -24,7 +24,7 @@ export function PlanItRightSection() {
           {/* Guide Card 1 */}
           <div className="custom-card p-6 flex flex-col justify-between bg-white border border-border-soft h-full group">
             <div>
-              <div className="w-12 h-12 rounded-[20px] bg-seafoam text-teal flex items-center justify-center mb-6">
+              <div className="w-12 h-12 rounded-lg bg-seafoam text-teal flex items-center justify-center mb-6">
                 <MoonIcon className="w-6 h-6 text-teal" />
               </div>
               <h3 className="font-serif text-xl font-bold text-teal mb-3 leading-snug group-hover:text-coral transition-colors">
@@ -46,7 +46,7 @@ export function PlanItRightSection() {
           {/* Guide Card 2 */}
           <div className="custom-card p-6 flex flex-col justify-between bg-white border border-border-soft h-full group">
             <div>
-              <div className="w-12 h-12 rounded-[20px] bg-seafoam text-teal flex items-center justify-center mb-6">
+              <div className="w-12 h-12 rounded-lg bg-seafoam text-teal flex items-center justify-center mb-6">
                 <WaterDropIcon className="w-6 h-6 text-teal" />
               </div>
               <h3 className="font-serif text-xl font-bold text-teal mb-3 leading-snug group-hover:text-coral transition-colors">
@@ -68,7 +68,7 @@ export function PlanItRightSection() {
           {/* Guide Card 3 */}
           <div className="custom-card p-6 flex flex-col justify-between bg-white border border-border-soft h-full group">
             <div>
-              <div className="w-12 h-12 rounded-[20px] bg-seafoam text-teal flex items-center justify-center mb-6">
+              <div className="w-12 h-12 rounded-lg bg-seafoam text-teal flex items-center justify-center mb-6">
                 <CameraIcon className="w-6 h-6 text-teal" />
               </div>
               <h3 className="font-serif text-xl font-bold text-teal mb-3 leading-snug group-hover:text-coral transition-colors">

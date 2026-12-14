@@ -39,7 +39,7 @@ export function SanJuanDecisionAndFaqSections() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-5xl mx-auto">
             {/* Scenario 1 */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="w-12 h-12 rounded-[16px] bg-seafoam flex items-center justify-center text-teal mb-4">
                   <Bus className="w-6 h-6" />
@@ -57,7 +57,7 @@ export function SanJuanDecisionAndFaqSections() {
             </div>
 
             {/* Scenario 2 */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="w-12 h-12 rounded-[16px] bg-seafoam flex items-center justify-center text-teal mb-4">
                   <Sparkles className="w-6 h-6" />
@@ -69,13 +69,13 @@ export function SanJuanDecisionAndFaqSections() {
                   Recommendation: Vieques day trip.
                 </div>
                 <p className="text-base leading-7 text-ink/75 font-sans">
-                  A very long day, but Mosquito Bay is measurably brighter than anywhere else in the world.
+                  A very long day — and right now Mosquito Bay is under a blackout warning (zero counts late September 2026), so Laguna Grande is the reliable choice until recovery is reported.
                 </p>
               </div>
             </div>
 
             {/* Scenario 3 */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="w-12 h-12 rounded-[16px] bg-seafoam flex items-center justify-center text-teal mb-4">
                   <Key className="w-6 h-6" />
@@ -98,7 +98,7 @@ export function SanJuanDecisionAndFaqSections() {
       {/* Section 4: Tonight's glow forecast callout */}
       <Section bg="white">
         <Container size="readable">
-          <div className="bg-seafoam border border-teal/15 rounded-[20px] p-6 lg:p-10 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div className="bg-seafoam border border-teal/15 rounded-lg p-6 lg:p-10 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-6">
             <div className="space-y-2">
               <span className="text-xs font-bold uppercase tracking-wider text-teal block h-7">
                 Live Conditions
@@ -134,7 +134,7 @@ export function SanJuanDecisionAndFaqSections() {
             {faqs.map((faq) => (
               <details
                 key={faq.q}
-                className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs"
+                className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs"
               >
                 <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                   <span>{faq.q}</span>
@@ -152,7 +152,7 @@ export function SanJuanDecisionAndFaqSections() {
       {/* Final CTA Band */}
       <Section bg="white" variant="cta">
         <Container size="narrow">
-          <div className="bg-seafoam border border-teal/15 rounded-[20px] p-8 lg:p-12 text-center shadow-sm space-y-6">
+          <div className="bg-seafoam border border-teal/15 rounded-lg p-8 lg:p-12 text-center shadow-sm space-y-6">
             <h2 className="font-serif text-3xl lg:text-4xl font-bold text-teal leading-snug">
               Ready to kayak from San Juan?
             </h2>
@@ -162,7 +162,7 @@ export function SanJuanDecisionAndFaqSections() {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a
                 href="#comparison-table"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Compare Tours with Transport
               </a>

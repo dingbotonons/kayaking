@@ -17,7 +17,7 @@ export function CocoaBeachLaunchAndOrlandoSections() {
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm space-y-3 h-full">
               <div className="flex items-center gap-2 text-teal font-bold">
                 <span className="w-2.5 h-2.5 rounded-full bg-teal" />
                 <h3 className="font-serif text-xl font-bold">
@@ -29,7 +29,7 @@ export function CocoaBeachLaunchAndOrlandoSections() {
               </p>
             </div>
 
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm space-y-3 h-full">
               <div className="flex items-center gap-2 text-teal font-bold">
                 <span className="w-2.5 h-2.5 rounded-full bg-gold" />
                 <h3 className="font-serif text-xl font-bold">
@@ -47,7 +47,7 @@ export function CocoaBeachLaunchAndOrlandoSections() {
       {/* Section 5: Coming from Orlando? */}
       <Section bg="seafoam" id="coming-from-orlando">
         <Container size="readable">
-          <div className="bg-white rounded-[20px] p-6 lg:p-10 border border-teal/10 shadow-sm space-y-6">
+          <div className="bg-white rounded-lg p-6 lg:p-10 border border-teal/10 shadow-sm space-y-6">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-seafoam text-teal text-xs font-bold uppercase tracking-wider mb-4 h-7 border border-teal/15">
                 Day-Trip Logistics
@@ -66,7 +66,7 @@ export function CocoaBeachLaunchAndOrlandoSections() {
               </span>
               <Link
                 href="/florida/bioluminescent-kayaking-near-orlando"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150 shrink-0"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150 shrink-0"
               >
                 Orlando Day-Trip Guide →
               </Link>

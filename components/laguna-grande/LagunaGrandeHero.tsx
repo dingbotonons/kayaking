@@ -57,7 +57,7 @@ export function LagunaGrandeHero() {
             <div className="flex flex-wrap items-center gap-4">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Kayak Tours from $65.78
               </a>
@@ -72,7 +72,7 @@ export function LagunaGrandeHero() {
 
           {/* Right Hero Image Card */}
           <div className="lg:col-span-5">
-            <div className="relative aspect-[16/9] w-full rounded-[20px] overflow-hidden shadow-sm border border-teal/10">
+            <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden shadow-sm border border-teal/10">
               <Image
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCC6KGXXcV4pQ5Xn04iDN0gfFXdcBM7xrAPLE61effG2pPG5BLxYVLLtVzqox7Dy1aE6KbaCCdjtwdPBLskB6RVl3sXOM88Wtk0SBgFXKCFYIKBrc_XwSVE74_y_18T64FdA1xsXM6Uk0VeCRXAuIWx8eOKwo4Dbg2JfwnMXprQRRKSsaKeQ5tCsWOjbp7UAT3TOz4neZb3vDF8tQz5svOwGm0fEU0ViWjkRJTHlqRQVpqokHwL5SJ9X7pp6b6uMbxVZck5tVtHMnpY"
                 alt="Kayaking through the mangrove channel into Laguna Grande Fajardo"

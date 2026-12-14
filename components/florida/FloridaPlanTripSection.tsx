@@ -35,7 +35,7 @@ export function FloridaPlanTripSection() {
           {tips.map((tip) => (
             <div
               key={tip.title}
-              className="bg-white rounded-[20px] p-6 lg:p-8 shadow-sm border border-teal/10 flex flex-col justify-between h-full"
+              className="bg-white rounded-lg p-6 lg:p-8 shadow-sm border border-teal/10 flex flex-col justify-between h-full"
             >
               <div>
                 <div className="text-xs font-bold uppercase tracking-wider text-teal mb-2">

@@ -74,7 +74,7 @@ export function HowWeRankSections() {
               return (
                 <div
                   key={item.num}
-                  className="bg-white rounded-[20px] border border-teal/15 p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow h-full"
+                  className="bg-white rounded-lg border border-teal/15 p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow h-full"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
@@ -102,7 +102,7 @@ export function HowWeRankSections() {
       {/* SECTION 2: How a page gets built */}
       <Section bg="white">
         <Container>
-          <div className="bg-seafoam/40 rounded-[20px] border border-teal/15 p-6 lg:p-8 shadow-sm">
+          <div className="bg-seafoam/40 rounded-lg border border-teal/15 p-6 lg:p-8 shadow-sm">
             <div className="max-w-xl mb-8">
               <span className="text-xs font-bold uppercase tracking-wider text-teal block mb-2">
                 Systematic Process
@@ -138,9 +138,9 @@ export function HowWeRankSections() {
         <Container>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
             {/* Card A: What gets a tour removed */}
-            <div className="bg-white rounded-[20px] border border-teal/15 p-6 lg:p-8 shadow-sm h-full">
+            <div className="bg-white rounded-lg border border-teal/15 p-6 lg:p-8 shadow-sm h-full">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-12 h-12 rounded-[20px] bg-amber-50 text-amber-800 flex items-center justify-center border border-amber-200">
+                <div className="w-12 h-12 rounded-lg bg-amber-50 text-amber-800 flex items-center justify-center border border-amber-200">
                   <ShieldAlert className="w-6 h-6" />
                 </div>
                 <h2 className="font-serif text-2xl font-bold text-ink">
@@ -153,9 +153,9 @@ export function HowWeRankSections() {
             </div>
 
             {/* Card B: About ratings */}
-            <div className="bg-white rounded-[20px] border border-teal/15 p-6 lg:p-8 shadow-sm h-full">
+            <div className="bg-white rounded-lg border border-teal/15 p-6 lg:p-8 shadow-sm h-full">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-12 h-12 rounded-[20px] bg-seafoam text-teal flex items-center justify-center border border-teal/15">
+                <div className="w-12 h-12 rounded-lg bg-seafoam text-teal flex items-center justify-center border border-teal/15">
                   <ExternalLink className="w-6 h-6" />
                 </div>
                 <h2 className="font-serif text-2xl font-bold text-ink">
@@ -163,11 +163,7 @@ export function HowWeRankSections() {
                 </h2>
               </div>
               <p className="text-sm text-ink/80 leading-relaxed">
-                We don&apos;t publish our own star ratings, and we don&apos;t copy review scores into our rankings. Ratings and reviews live on GetYourGuide, one click from every tour card, where you can read them in full. Read more in our{" "}
-                <Link href="/affiliate-disclosure" className="text-teal font-semibold hover:underline">
-                  affiliate disclosure
-                </Link>
-                .
+                We don&apos;t publish our own star ratings, and we don&apos;t copy review scores into our rankings. Ratings and reviews live on GetYourGuide, one click from every tour card, where you can read them in full..
               </p>
             </div>
           </div>
@@ -177,7 +173,7 @@ export function HowWeRankSections() {
       {/* SECTION 5: Pre-footer Callout / CTA */}
       <Section variant="cta" bg="white">
         <Container>
-          <div className="rounded-[20px] bg-gradient-to-r from-teal to-[#164e63] text-white p-8 lg:p-12 shadow-md">
+          <div className="rounded-lg bg-gradient-to-r from-teal to-[#164e63] text-white p-8 lg:p-12 shadow-md">
             <div className="max-w-2xl">
               <h2 className="font-serif text-3xl font-bold mb-3">
                 See the rankings in action
@@ -188,7 +184,7 @@ export function HowWeRankSections() {
               <div className="flex flex-wrap items-center gap-4">
                 <Link
                   href="/best-bioluminescent-kayaking-tours"
-                  className="rounded-full bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 text-sm font-bold shadow-sm transition-colors inline-flex items-center justify-center gap-2"
+                  className="rounded-md bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 text-sm font-bold shadow-sm transition-colors inline-flex items-center justify-center gap-2"
                 >
                   <span>Best bioluminescent kayaking tours</span>
                   <ArrowRight className="w-4 h-4" />

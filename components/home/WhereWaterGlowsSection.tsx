@@ -29,7 +29,7 @@ export function WhereWaterGlowsSection() {
               className="custom-card p-6 flex flex-col justify-between bg-white group block h-full"
             >
               <div>
-                <div className="aspect-[4/3] rounded-[20px] overflow-hidden mb-6 relative">
+                <div className="aspect-[4/3] rounded-lg overflow-hidden mb-6 relative">
                   <Image
                     src={region.image}
                     alt={region.imageAlt}

@@ -34,7 +34,7 @@ export function DirectBookingSection({
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
-          <div className="lg:col-span-7 bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm space-y-4">
+          <div className="lg:col-span-7 bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm space-y-4">
             {paragraphs.map((paragraph, idx) => (
               <p
                 key={idx}
@@ -45,7 +45,7 @@ export function DirectBookingSection({
             ))}
           </div>
 
-          <div className="lg:col-span-5 bg-seafoam/50 rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm">
+          <div className="lg:col-span-5 bg-seafoam/50 rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm">
             <h3 className="font-serif text-xl font-bold text-teal leading-snug mb-4">
               {noteTitle}
             </h3>

@@ -30,7 +30,7 @@ export function LocationSeasonSection({ page }: { page: LocationPageContent }) {
           align="center"
         />
 
-        <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm">
+        <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
             <span className="inline-flex items-center px-3 h-7 rounded-full bg-seafoam text-teal text-xs font-bold">
               {entry.organism}

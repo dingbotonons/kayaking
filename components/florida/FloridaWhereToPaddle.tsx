@@ -63,7 +63,7 @@ export function FloridaWhereToPaddle() {
           {LOCATIONS.map((loc) => (
             <div
               key={loc.name}
-              className="bg-white rounded-[20px] overflow-hidden border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
+              className="bg-white rounded-lg overflow-hidden border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
             >
               <div>
                 <div className="relative aspect-[4/3] w-full">

@@ -39,7 +39,7 @@ export function TermsHero({ intro }: TermsHeroProps) {
           </h1>
 
           {/* Intro Callout Card */}
-          <div className="bg-seafoam/50 border border-teal/20 rounded-[20px] p-6 lg:p-8 shadow-sm">
+          <div className="bg-seafoam/50 border border-teal/20 rounded-lg p-6 lg:p-8 shadow-sm">
             <p className="font-serif text-xl lg:text-2xl text-teal font-semibold leading-relaxed">
               {intro}
             </p>

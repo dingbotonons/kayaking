@@ -16,9 +16,9 @@ export function AboutSections() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
             {/* Card 1 */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
-                <div className="w-12 h-12 rounded-[20px] bg-seafoam text-teal flex items-center justify-center mb-6">
+                <div className="w-12 h-12 rounded-lg bg-seafoam text-teal flex items-center justify-center mb-6">
                   <Compass className="w-6 h-6" />
                 </div>
                 <h3 className="font-serif text-xl font-bold text-teal mb-3">
@@ -37,9 +37,9 @@ export function AboutSections() {
             </div>
 
             {/* Card 2 */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
-                <div className="w-12 h-12 rounded-[20px] bg-seafoam text-teal flex items-center justify-center mb-6">
+                <div className="w-12 h-12 rounded-lg bg-seafoam text-teal flex items-center justify-center mb-6">
                   <Moon className="w-6 h-6" />
                 </div>
                 <h3 className="font-serif text-xl font-bold text-teal mb-3">
@@ -58,9 +58,9 @@ export function AboutSections() {
             </div>
 
             {/* Card 3 */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
-                <div className="w-12 h-12 rounded-[20px] bg-seafoam text-teal flex items-center justify-center mb-6">
+                <div className="w-12 h-12 rounded-lg bg-seafoam text-teal flex items-center justify-center mb-6">
                   <Eye className="w-6 h-6" />
                 </div>
                 <h3 className="font-serif text-xl font-bold text-teal mb-3">
@@ -82,7 +82,7 @@ export function AboutSections() {
       {/* SECTION 2: What we don't do */}
       <Section bg="white">
         <Container>
-          <div className="bg-seafoam/40 rounded-[20px] p-6 lg:p-8 border border-teal/20 relative overflow-hidden">
+          <div className="bg-seafoam/40 rounded-lg p-6 lg:p-8 border border-teal/20 relative overflow-hidden">
             <div className="max-w-3xl relative z-10">
               <div className="flex items-center gap-2 mb-3 text-teal">
                 <ShieldAlert className="w-5 h-5 text-teal" />
@@ -91,11 +91,7 @@ export function AboutSections() {
                 </h2>
               </div>
               <p className="text-base text-ink/85 leading-relaxed font-normal">
-                We don&apos;t run tours, we don&apos;t take bookings, and we can&apos;t guarantee the glow — nobody honestly can. Bookings happen on GetYourGuide; we may earn a commission on them, at no extra cost to you. Read our full{" "}
-                <Link href="/affiliate-disclosure" className="text-teal font-semibold hover:underline">
-                  affiliate disclosure
-                </Link>
-                .
+                We don&apos;t run tours, we don&apos;t take bookings, and we can&apos;t guarantee the glow — nobody honestly can. Bookings happen on GetYourGuide..
               </p>
             </div>
           </div>
@@ -105,7 +101,7 @@ export function AboutSections() {
       {/* SECTION 3: Why the moon runs this site */}
       <Section bg="seafoam">
         <Container>
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8">
                 <div className="inline-flex items-center gap-1.5 text-gold text-xs font-bold uppercase tracking-wider mb-3">
@@ -121,7 +117,7 @@ export function AboutSections() {
               </div>
 
               <div className="lg:col-span-4 flex justify-center">
-                <div className="bg-seafoam/40 rounded-[20px] p-5 border border-teal/20 w-full max-w-sm space-y-3">
+                <div className="bg-seafoam/40 rounded-lg p-5 border border-teal/20 w-full max-w-sm space-y-3">
                   <div className="text-xs font-bold uppercase tracking-wider text-teal">
                     Glow Contrast by Phase
                   </div>
@@ -165,7 +161,7 @@ export function AboutSections() {
         <Container>
           <SectionHeader title="About the author" align="left" />
 
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm">
             <div className="mb-6">
               <AuthorByline />
             </div>
@@ -179,7 +175,7 @@ export function AboutSections() {
       {/* CTA Band: Start with tonight */}
       <Section variant="cta" bg="white">
         <Container size="readable">
-          <div className="bg-gradient-to-r from-teal to-[#164e63] text-white rounded-[20px] p-8 lg:p-12 shadow-lg text-center">
+          <div className="bg-gradient-to-r from-teal to-[#164e63] text-white rounded-lg p-8 lg:p-12 shadow-lg text-center">
             <h2 className="font-serif text-3xl lg:text-4xl font-bold mb-4">
               Start with tonight
             </h2>
@@ -189,7 +185,7 @@ export function AboutSections() {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
                 href="/glow-forecast"
-                className="w-full sm:w-auto bg-coral hover:bg-[#ff7b52] text-white text-sm font-bold h-12 px-6 rounded-full inline-flex items-center justify-center transition-colors shadow-md text-center"
+                className="w-full sm:w-auto bg-coral hover:bg-[#ff7b52] text-white text-sm font-bold h-12 px-6 rounded-md inline-flex items-center justify-center transition-colors shadow-md text-center"
               >
                 See tonight&apos;s glow forecast
               </Link>

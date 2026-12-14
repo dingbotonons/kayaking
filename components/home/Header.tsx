@@ -1,116 +1,83 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { SparklesIcon, MenuIcon, CloseIcon } from "./Icons";
+import { MenuIcon, CloseIcon } from "./Icons";
 import { Container } from "@/components/ui/Container";
+import { getMoonPhase } from "@/lib/moon";
 
 const NAV_LINKS = [
   { href: "/destinations", label: "Destinations" },
   { href: "/glow-forecast", label: "Glow Forecast" },
   { href: "/moon-phase-calendar", label: "Moon Calendar" },
-  { href: "/best-bioluminescent-kayaking-tours", label: "Best Tours" },
+  { href: "/best-bioluminescent-kayaking-tours", label: "Tours" },
   { href: "/guides", label: "Guides" },
   { href: "/about", label: "About" },
 ];
 
+function ConditionsStrip() {
+  const [moonPct, setMoonPct] = useState<number | null>(null);
+  useEffect(() => {
+    const phase = getMoonPhase(new Date());
+    setMoonPct(Math.round(((1 - Math.cos(2 * Math.PI * phase)) / 2) * 100));
+  }, []);
+  const dark =
+    moonPct === null ? "" : moonPct <= 25 ? "Dark window" : moonPct <= 60 ? "Part-lit moon" : "Bright moon — glow washed out";
+  return (
+    <div className="bg-[#071E24] text-white/85 text-xs sm:text-[13px]">
+      <Container className="flex flex-wrap items-center gap-x-5 gap-y-1 py-2">
+        <span className="font-extrabold tracking-[0.18em] uppercase text-coral">Tonight</span>
+        <span>{moonPct === null ? "Moon …" : `Moon ${moonPct}% lit · ${dark}`}</span>
+        <span className="hidden sm:inline">Best reliable bay: Laguna Grande, Puerto Rico</span>
+        <span className="hidden md:inline text-amber-300">Mosquito Bay: blackout warning</span>
+        <Link href="/glow-forecast" className="ml-auto font-bold text-white hover:text-coral">
+          Glow forecast →
+        </Link>
+      </Container>
+    </div>
+  );
+}
+
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
   return (
-    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md shadow-sm border-b border-border-soft">
-      <Container className="flex items-center justify-between h-20">
-        <Link
-          href="/"
-          aria-label="Bioluminescent Kayaking US — home"
-          className="flex items-center gap-2 sm:gap-2.5 group shrink-0"
-        >
-          <Image
-            src="/images/logo.png"
-            alt="BioluminescentKayaking.us logo"
-            width={640}
-            height={640}
-            className="h-9 sm:h-11 w-auto transition-transform group-hover:scale-102"
-            unoptimized
-            priority
-          />
-          <span className="font-serif font-bold text-xs sm:text-sm text-ink tracking-tight group-hover:text-teal transition-colors">
-            Bioluminescent Kayaking 🇺🇸
+    <header className="sticky top-0 z-50 w-full bg-[#0B2E35] text-white shadow-md">
+      <Container className="flex items-center justify-between h-16 lg:h-[72px]">
+        <Link href="/" aria-label="Bioluminescent Kayaking US — home" className="flex items-center gap-2.5 shrink-0">
+          <Image src="/images/logo.png" alt="BioluminescentKayaking.us logo" width={640} height={640} className="h-9 sm:h-10 w-auto" unoptimized priority />
+          <span className="font-serif font-semibold uppercase tracking-wide text-sm sm:text-base leading-none">
+            Bioluminescent<br className="sm:hidden" /> Kayaking <span aria-hidden>🇺🇸</span>
           </span>
         </Link>
-
-        {/* Desktop Navigation Links & Action Button */}
-        <div className="flex items-center gap-8 ml-auto">
+        <div className="flex items-center gap-6 ml-auto">
           <nav aria-label="Main Navigation" className="hidden lg:flex items-center gap-6">
             {NAV_LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="text-sm font-semibold text-ink-muted hover:text-teal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-teal after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200"
-              >
+              <Link key={link.href} href={link.href} className="text-[13px] font-bold uppercase tracking-wider text-white/85 hover:text-coral transition-colors py-1">
                 {link.label}
               </Link>
             ))}
           </nav>
-
-          {/* Desktop Trailing Action Button */}
-          <div className="hidden sm:flex items-center">
-            <Link
-              href="/best-bioluminescent-kayaking-tours"
-              className="inline-flex items-center justify-center gap-2 bg-coral hover:bg-coral-hover text-white font-bold h-12 px-6 rounded-full transition-all duration-150 active:scale-95 shadow-sm text-sm group"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
-              </span>
-              <span>Book a tour</span>
-            </Link>
-          </div>
-
-          {/* Mobile Hamburger / Close Button */}
-          <button
-            type="button"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-expanded={mobileMenuOpen}
-            aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full text-teal hover:bg-seafoam border border-seafoam-border transition-colors focus:outline-none focus:ring-2 focus:ring-teal/30"
-          >
-            {mobileMenuOpen ? (
-              <CloseIcon className="w-5 h-5" />
-            ) : (
-              <MenuIcon className="w-5 h-5" />
-            )}
+          <Link href="/best-bioluminescent-kayaking-tours" className="hidden sm:inline-flex items-center justify-center h-11 px-5 bg-coral hover:bg-coral-hover text-[#16262B] rounded-md font-extrabold uppercase tracking-wide text-[13px] shadow-sm active:scale-95 transition-all">
+            Book a tour
+          </Link>
+          <button type="button" onClick={() => setMobileMenuOpen(!mobileMenuOpen)} aria-expanded={mobileMenuOpen} aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"} className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-white hover:bg-white/10 border border-white/25 focus:outline-none focus:ring-2 focus:ring-coral/60">
+            {mobileMenuOpen ? <CloseIcon className="w-5 h-5" /> : <MenuIcon className="w-5 h-5" />}
           </button>
         </div>
       </Container>
-
-      {/* Mobile Navigation Dropdown Menu */}
+      <ConditionsStrip />
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-white border-b border-border-soft px-4 sm:px-6 py-6 shadow-md animate-in slide-in-from-top-2 duration-200">
-          <nav aria-label="Mobile Navigation" className="flex flex-col space-y-4">
+        <div className="lg:hidden bg-[#0B2E35] border-t border-white/15 px-4 sm:px-6 py-4 shadow-md">
+          <nav aria-label="Mobile Navigation" className="flex flex-col">
             {NAV_LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-base font-bold text-ink hover:text-teal transition-colors py-2 border-b border-seafoam/50 flex items-center justify-between"
-              >
-                <span>{link.label}</span>
-                <span className="text-teal text-xs">→</span>
+              <Link key={link.href} href={link.href} onClick={() => setMobileMenuOpen(false)} className="text-base font-bold uppercase tracking-wide text-white hover:text-coral py-3 border-b border-white/10 flex items-center justify-between">
+                <span>{link.label}</span><span className="text-coral text-xs">→</span>
               </Link>
             ))}
-
-            <div className="pt-2">
-              <Link
-                href="/best-bioluminescent-kayaking-tours"
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full inline-flex items-center justify-center gap-2 bg-coral hover:bg-coral-hover text-white font-bold h-12 px-6 rounded-full shadow-sm text-sm transition-all"
-              >
-                <SparklesIcon className="w-4 h-4" />
-                Book a tour — check dates
-              </Link>
-            </div>
+            <Link href="/best-bioluminescent-kayaking-tours" onClick={() => setMobileMenuOpen(false)} className="mt-4 w-full inline-flex items-center justify-center h-12 px-6 bg-coral hover:bg-coral-hover text-[#16262B] rounded-md font-extrabold uppercase tracking-wide text-sm">
+              Book a tour — check dates
+            </Link>
           </nav>
         </div>
       )}

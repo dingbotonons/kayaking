@@ -47,7 +47,7 @@ export function FaqSection() {
           {FAQS.map((faq, index) => (
             <details
               key={index}
-              className="group bg-white p-6 rounded-[20px] cursor-pointer border border-border-soft shadow-sm transition-all duration-200"
+              className="group bg-white p-6 rounded-lg cursor-pointer border border-border-soft shadow-sm transition-all duration-200"
               {...(index === 0 ? { open: true } : {})}
             >
               <summary className="flex items-center justify-between font-serif text-xl font-bold text-teal list-none">

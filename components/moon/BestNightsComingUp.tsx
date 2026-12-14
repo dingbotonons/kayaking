@@ -42,7 +42,7 @@ export function BestNightsComingUp({ months }: { months: MonthCalendarData[] }) 
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           {/* Card 1: Darkest nights this month */}
-          <div className="custom-card p-6 border-2 border-gold relative overflow-hidden group hover:-translate-y-0.5 transition-all duration-200 bg-white rounded-[20px] shadow-sm flex flex-col justify-between h-full">
+          <div className="custom-card p-6 border-2 border-gold relative overflow-hidden group hover:-translate-y-0.5 transition-all duration-200 bg-white rounded-lg shadow-sm flex flex-col justify-between h-full">
             <div>
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold text-amber-900 uppercase tracking-wider">
@@ -73,7 +73,7 @@ export function BestNightsComingUp({ months }: { months: MonthCalendarData[] }) 
           </div>
 
           {/* Card 2: Next new moon */}
-          <div className="custom-card p-6 border border-teal/10 group hover:-translate-y-0.5 transition-all duration-200 bg-white rounded-[20px] shadow-sm flex flex-col justify-between h-full">
+          <div className="custom-card p-6 border border-teal/10 group hover:-translate-y-0.5 transition-all duration-200 bg-white rounded-lg shadow-sm flex flex-col justify-between h-full">
             <div>
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold text-teal uppercase tracking-wider">
@@ -104,7 +104,7 @@ export function BestNightsComingUp({ months }: { months: MonthCalendarData[] }) 
           </div>
 
           {/* Card 3: Full moons to avoid */}
-          <div className="custom-card p-6 border border-teal/10 group hover:-translate-y-0.5 transition-all duration-200 bg-white rounded-[20px] shadow-sm flex flex-col justify-between h-full">
+          <div className="custom-card p-6 border border-teal/10 group hover:-translate-y-0.5 transition-all duration-200 bg-white rounded-lg shadow-sm flex flex-col justify-between h-full">
             <div>
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold text-stone-500 uppercase tracking-wider">

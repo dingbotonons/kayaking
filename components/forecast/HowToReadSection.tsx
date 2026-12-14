@@ -25,7 +25,7 @@ export function HowToReadSection() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {/* Legend 1: Excellent */}
-            <div className="bg-white rounded-[20px] p-6 custom-card border-t-4 border-t-teal space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 custom-card border-t-4 border-t-teal space-y-3 h-full">
               <div className="flex items-center gap-2">
                 <span className="w-3 h-3 rounded-full bg-teal" />
                 <h3 className="font-serif text-xl text-teal font-bold">
@@ -38,7 +38,7 @@ export function HowToReadSection() {
             </div>
 
             {/* Legend 2: Good */}
-            <div className="bg-white rounded-[20px] p-6 custom-card border-t-4 border-t-[#19827d] space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 custom-card border-t-4 border-t-[#19827d] space-y-3 h-full">
               <div className="flex items-center gap-2">
                 <span className="w-3 h-3 rounded-full bg-[#19827d]" />
                 <h3 className="font-serif text-xl text-teal font-bold">Good</h3>
@@ -49,7 +49,7 @@ export function HowToReadSection() {
             </div>
 
             {/* Legend 3: Fair */}
-            <div className="bg-white rounded-[20px] p-6 custom-card border-t-4 border-t-[#c6891a] space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 custom-card border-t-4 border-t-[#c6891a] space-y-3 h-full">
               <div className="flex items-center gap-2">
                 <span className="w-3 h-3 rounded-full bg-[#c6891a]" />
                 <h3 className="font-serif text-xl text-teal font-bold">Fair</h3>
@@ -60,7 +60,7 @@ export function HowToReadSection() {
             </div>
 
             {/* Legend 4: Poor */}
-            <div className="bg-white rounded-[20px] p-6 custom-card border-t-4 border-t-stone-400 space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 custom-card border-t-4 border-t-stone-400 space-y-3 h-full">
               <div className="flex items-center gap-2">
                 <span className="w-3 h-3 rounded-full bg-stone-400" />
                 <h3 className="font-serif text-xl text-teal font-bold">Poor</h3>
@@ -84,7 +84,7 @@ export function HowToReadSection() {
           />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-            <div className="bg-white rounded-[20px] p-6 custom-card space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 custom-card space-y-3 h-full">
               <div className="w-12 h-12 rounded-[16px] bg-seafoam flex items-center justify-center text-teal">
                 <MoonNightIcon className="w-6 h-6" />
               </div>
@@ -96,7 +96,7 @@ export function HowToReadSection() {
               </p>
             </div>
 
-            <div className="bg-white rounded-[20px] p-6 custom-card space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 custom-card space-y-3 h-full">
               <div className="w-12 h-12 rounded-[16px] bg-seafoam flex items-center justify-center text-teal">
                 <RainIcon className="w-6 h-6" />
               </div>
@@ -108,7 +108,7 @@ export function HowToReadSection() {
               </p>
             </div>
 
-            <div className="bg-white rounded-[20px] p-6 custom-card space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 custom-card space-y-3 h-full">
               <div className="w-12 h-12 rounded-[16px] bg-seafoam flex items-center justify-center text-teal">
                 <WindIcon className="w-6 h-6" />
               </div>
@@ -120,7 +120,7 @@ export function HowToReadSection() {
               </p>
             </div>
 
-            <div className="bg-white rounded-[20px] p-6 custom-card space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 custom-card space-y-3 h-full">
               <div className="w-12 h-12 rounded-[16px] bg-seafoam flex items-center justify-center text-teal">
                 <ThermometerIcon className="w-6 h-6" />
               </div>

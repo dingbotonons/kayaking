@@ -63,7 +63,7 @@ export function CompareQuickPicksSection() {
           {cards.map((card) => (
             <div
               key={card.title}
-              className="bg-white rounded-[20px] overflow-hidden border border-teal/15 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between h-full group"
+              className="bg-white rounded-lg overflow-hidden border border-teal/15 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between h-full group"
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden">
                 <Image
@@ -103,7 +103,7 @@ export function CompareQuickPicksSection() {
                 {card.anchorId ? (
                   <a
                     href={card.anchorId}
-                    className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 rounded-full text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"
+                    className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 rounded-md text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"
                   >
                     <span>Read details</span>
                   </a>
@@ -112,7 +112,7 @@ export function CompareQuickPicksSection() {
                     href={card.url}
                     target="_blank"
                     rel={AFFILIATE_REL}
-                    className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 rounded-full text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"
+                    className="bg-coral hover:bg-[#ff7b52] text-white h-10 px-4 rounded-md text-xs font-bold transition-colors shadow-sm inline-flex items-center justify-center gap-1.5"
                   >
                     <span>Check dates</span>
                     <ExternalLink className="w-3.5 h-3.5" />

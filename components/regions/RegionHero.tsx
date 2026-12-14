@@ -43,7 +43,7 @@ export function RegionHero({ region }: { region: RegionPageContent }) {
             <div className="flex flex-wrap items-center gap-4">
               <a
                 href="#where-to-paddle"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Explore Locations
               </a>
@@ -57,7 +57,7 @@ export function RegionHero({ region }: { region: RegionPageContent }) {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="relative aspect-[16/9] w-full rounded-[20px] overflow-hidden shadow-sm border border-teal/10">
+            <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden shadow-sm border border-teal/10">
               <Image
                 src={region.heroImage}
                 alt={region.heroImageAlt}

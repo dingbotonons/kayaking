@@ -14,7 +14,7 @@ export function PuertoRicoFaqSection() {
     {
       question: "Which Puerto Rico bio bay is the best?",
       answer:
-        "Brightest: Mosquito Bay. Easiest from San Juan: Laguna Grande. Only one you can swim in: La Parguera. The best bay is the one that fits the trip you're actually taking.",
+        "Brightest right now: Laguna Grande — Mosquito Bay is under a blackout warning (zero counts late September 2026, no recovery reported through December 2026). Easiest from San Juan: Laguna Grande. Only one you can swim in: La Parguera.",
     },
     {
       question: "Can I do a bio bay tour from San Juan without a car?",
@@ -45,7 +45,7 @@ export function PuertoRicoFaqSection() {
               <details
                 key={faq.question}
                 open={index === 0}
-                className="group bg-seafoam/40 rounded-[20px] p-6 border border-teal/10 open:bg-seafoam/80 transition-colors"
+                className="group bg-seafoam/40 rounded-lg p-6 border border-teal/10 open:bg-seafoam/80 transition-colors"
               >
                 <summary className="font-serif text-xl font-bold text-teal cursor-pointer flex items-center justify-between list-none">
                   <span>{faq.question}</span>
@@ -65,7 +65,7 @@ export function PuertoRicoFaqSection() {
       {/* Final CTA Band */}
       <Section bg="seafoam" variant="cta">
         <Container size="narrow">
-          <div className="bg-white rounded-[20px] p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
+          <div className="bg-white rounded-lg p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
             <h2 className="font-serif text-3xl lg:text-4xl font-extrabold text-teal leading-snug">
               Ready to kayak the glowing bays of Puerto Rico?
             </h2>
@@ -75,7 +75,7 @@ export function PuertoRicoFaqSection() {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Browse Puerto Rico Tours
               </a>

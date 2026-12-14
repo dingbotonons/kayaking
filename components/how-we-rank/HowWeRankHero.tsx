@@ -39,8 +39,8 @@ export function HowWeRankHero() {
         </div>
 
         {/* Independence Commitment Banner */}
-        <div className="rounded-[20px] bg-seafoam/40 border border-teal/20 p-6 lg:p-8 flex items-start gap-4 shadow-sm">
-          <div className="p-3 bg-white rounded-[20px] text-teal shrink-0 shadow-sm border border-teal/10">
+        <div className="rounded-lg bg-seafoam/40 border border-teal/20 p-6 lg:p-8 flex items-start gap-4 shadow-sm">
+          <div className="p-3 bg-white rounded-lg text-teal shrink-0 shadow-sm border border-teal/10">
             <Gavel className="w-6 h-6 text-teal" />
           </div>
           <div className="space-y-1">

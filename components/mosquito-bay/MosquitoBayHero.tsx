@@ -46,16 +46,16 @@ export function MosquitoBayHero() {
             </h1>
 
             {/* Verdict Callout Card */}
-            <div className="bg-seafoam/60 border border-teal/20 rounded-[20px] p-6 shadow-sm">
+            <div className="bg-seafoam/60 border border-teal/20 rounded-lg p-6 shadow-sm">
               <p className="text-base leading-7 text-ink/80 font-sans">
-                The brightest bioluminescent bay on Earth — a Guinness World Record holder that glows all year round. The catch is the journey: you have to get to Vieques island, and you have to stay the night. It&apos;s worth it.
+                Historically the brightest bioluminescent bay on Earth — but under a blackout warning right now: glow counts hit zero in late September 2026, with no recovery reported through December 2026 checks. Check current operator reports before booking Vieques; Laguna Grande is the reliable pick until it recovers.
               </p>
             </div>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Clear-Kayak Tours from $55
               </a>
@@ -70,7 +70,7 @@ export function MosquitoBayHero() {
 
           {/* Right Column: Hero Visual Showcase */}
           <div className="lg:col-span-5">
-            <div className="relative aspect-[16/9] w-full rounded-[20px] overflow-hidden shadow-sm border border-teal/10">
+            <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden shadow-sm border border-teal/10">
               <Image
                 src="/images/mosquito_bay.webp"
                 alt="Clear kayak gliding through electric blue bioluminescent water in Mosquito Bay Vieques Puerto Rico at twilight"

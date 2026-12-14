@@ -8,7 +8,7 @@ export function ForecastCtaBand() {
   return (
     <Section bg="white" variant="cta">
       <Container size="readable">
-        <div className="bg-gradient-to-r from-teal to-[#164e63] text-white rounded-[20px] p-8 sm:p-12 text-center space-y-6 shadow-md">
+        <div className="bg-gradient-to-r from-teal to-[#164e63] text-white rounded-lg p-8 sm:p-12 text-center space-y-6 shadow-md">
           <div className="space-y-2">
             <h2 className="font-serif text-3xl lg:text-4xl text-white tracking-tight font-bold leading-snug">
               Picked your night?
@@ -21,7 +21,7 @@ export function ForecastCtaBand() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
             <Link
               href="/best-bioluminescent-kayaking-tours"
-              className="bg-coral hover:bg-coral-hover text-white h-12 px-6 rounded-full text-sm font-bold shadow-sm inline-flex items-center justify-center gap-2 transition-all active:scale-95"
+              className="bg-coral hover:bg-coral-hover text-[#16262B] h-12 px-6 rounded-md text-sm font-bold shadow-sm inline-flex items-center justify-center gap-2 transition-all active:scale-95"
             >
               <KayakIcon className="w-5 h-5 text-white" />
               Compare the best tours

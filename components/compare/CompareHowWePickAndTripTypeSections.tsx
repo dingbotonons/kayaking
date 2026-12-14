@@ -60,7 +60,7 @@ export function CompareHowWePickAndTripTypeSections() {
       {/* Section 4: How we pick */}
       <Section id="how-we-pick" bg="white">
         <Container>
-          <div className="bg-seafoam/40 border border-teal/15 rounded-[20px] p-6 lg:p-8 shadow-sm">
+          <div className="bg-seafoam/40 border border-teal/15 rounded-lg p-6 lg:p-8 shadow-sm">
             <SectionHeader
               title="How we pick"
               description="What we look at before a tour earns a place here."
@@ -72,7 +72,7 @@ export function CompareHowWePickAndTripTypeSections() {
                 return (
                   <div
                     key={item.title}
-                    className="p-6 rounded-[20px] bg-white border border-teal/15 shadow-sm space-y-2 h-full flex flex-col"
+                    className="p-6 rounded-lg bg-white border border-teal/15 shadow-sm space-y-2 h-full flex flex-col"
                   >
                     <div className="w-10 h-10 rounded-full bg-seafoam flex items-center justify-center text-teal mb-3">
                       <Icon className="w-5 h-5" />
@@ -114,7 +114,7 @@ export function CompareHowWePickAndTripTypeSections() {
               <Link
                 key={trip.title}
                 href={trip.href}
-                className="bg-white rounded-[20px] p-6 border border-teal/15 shadow-sm border-t-4 border-t-teal flex flex-col justify-between h-full group hover:shadow-md transition-shadow"
+                className="bg-white rounded-lg p-6 border border-teal/15 shadow-sm border-t-4 border-t-teal flex flex-col justify-between h-full group hover:shadow-md transition-shadow"
               >
                 <div>
                   <span className="text-xs font-bold uppercase tracking-wider text-teal block mb-2">

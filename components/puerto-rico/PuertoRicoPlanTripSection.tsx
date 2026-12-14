@@ -26,7 +26,7 @@ export function PuertoRicoPlanTripSection() {
     <Section bg="seafoam" id="plan">
       <Container>
         {/* Editorial Container: One organism, three bays */}
-        <div className="bg-white rounded-[20px] p-6 lg:p-10 border border-teal/10 shadow-sm mb-10 lg:mb-12">
+        <div className="bg-white rounded-lg p-6 lg:p-10 border border-teal/10 shadow-sm mb-10 lg:mb-12">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cream text-teal text-xs font-bold uppercase tracking-wider mb-4 border border-teal/10 h-7">
               Biology &amp; Climate
@@ -65,7 +65,7 @@ export function PuertoRicoPlanTripSection() {
           {tips.map((tip) => (
             <div
               key={tip.title}
-              className="bg-white rounded-[20px] p-6 lg:p-8 shadow-sm border border-teal/10 flex flex-col justify-between h-full"
+              className="bg-white rounded-lg p-6 lg:p-8 shadow-sm border border-teal/10 flex flex-col justify-between h-full"
             >
               <div>
                 <div className="text-xs font-bold uppercase tracking-wider text-teal mb-2">

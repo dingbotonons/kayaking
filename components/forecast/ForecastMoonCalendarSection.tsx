@@ -14,7 +14,7 @@ export function ForecastMoonCalendarSection({
   return (
     <Section bg="white" aria-labelledby="dark-nights-heading">
       <Container>
-        <div className="bg-white rounded-[20px] p-6 sm:p-8 lg:p-10 custom-card border border-teal/10 space-y-6">
+        <div className="bg-white rounded-lg p-6 sm:p-8 lg:p-10 custom-card border border-teal/10 space-y-6">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
               <span className="text-xs font-bold text-amber-900 uppercase tracking-wider bg-gold/20 px-3 py-1 rounded-full border border-gold/40 h-7 inline-flex items-center">
@@ -49,7 +49,7 @@ export function ForecastMoonCalendarSection({
                 return (
                   <div
                     key={idx}
-                    className={`p-3 rounded-[12px] bg-white flex flex-col items-center justify-between min-h-[96px] ${
+                    className={`p-3 rounded-md bg-white flex flex-col items-center justify-between min-h-[96px] ${
                       isPeak
                         ? "border-2 border-gold shadow-sm"
                         : "border border-cream-border"

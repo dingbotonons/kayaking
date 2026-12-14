@@ -46,7 +46,7 @@ export function LagunaGrandeMangroveAndLogisticsSections() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-5xl mx-auto">
             {/* Card 1: From San Juan */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="w-10 h-10 rounded-[16px] bg-seafoam flex items-center justify-center mb-4 text-teal">
                   <Car className="w-5 h-5 text-teal" />
@@ -61,7 +61,7 @@ export function LagunaGrandeMangroveAndLogisticsSections() {
             </div>
 
             {/* Card 2: Pair with El Yunque */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="w-10 h-10 rounded-[16px] bg-seafoam flex items-center justify-center mb-4 text-teal">
                   <Sun className="w-5 h-5 text-teal" />
@@ -76,7 +76,7 @@ export function LagunaGrandeMangroveAndLogisticsSections() {
             </div>
 
             {/* Card 3: Two tour times */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="w-10 h-10 rounded-[16px] bg-seafoam flex items-center justify-center mb-4 text-teal">
                   <Moon className="w-5 h-5 text-teal" />

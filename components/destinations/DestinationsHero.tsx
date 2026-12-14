@@ -49,7 +49,7 @@ export function DestinationsHero() {
           </ol>
         </nav>
 
-        <div className="max-w-xl bg-white p-6 sm:p-8 lg:p-10 rounded-[20px] border border-border-soft shadow-sm hero-enter">
+        <div className="max-w-xl bg-white p-6 sm:p-8 lg:p-10 rounded-lg border border-border-soft shadow-sm hero-enter">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/20 border border-gold/40 mb-4 h-7">
             <Compass className="w-4 h-4 text-amber-800" />
             <span className="text-[11px] uppercase tracking-wider font-bold text-amber-900">

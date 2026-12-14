@@ -109,7 +109,7 @@ export async function AllLocationsSection() {
                   return (
                     <div
                       key={loc.id}
-                      className="bg-white rounded-[20px] p-6 custom-card border border-teal/10 flex flex-col justify-between"
+                      className="bg-white rounded-lg p-6 custom-card border border-teal/10 flex flex-col justify-between"
                     >
                       <div>
                         <div className="flex items-start justify-between gap-4 mb-3">

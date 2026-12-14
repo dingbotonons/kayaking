@@ -26,7 +26,7 @@ export function MosquitoBayWhyAndTransitSections() {
       {/* Section 3: Why is it so bright here? */}
       <Section bg="seafoam" id="why-so-bright">
         <Container>
-          <div className="bg-white rounded-[20px] border border-teal/10 p-6 lg:p-12 shadow-sm">
+          <div className="bg-white rounded-lg border border-teal/10 p-6 lg:p-12 shadow-sm">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream text-teal font-bold text-xs uppercase tracking-wider mb-4 border border-teal/10 h-7">
                 Marine Biology &amp; Geography
@@ -72,7 +72,7 @@ export function MosquitoBayWhyAndTransitSections() {
             {transitCards.map((card) => (
               <div
                 key={card.title}
-                className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
+                className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
               >
                 <div>
                   <div className="w-8 h-8 rounded-full bg-teal text-white flex items-center justify-center font-bold text-sm mb-4">

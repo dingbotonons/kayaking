@@ -25,7 +25,7 @@ export async function LaPargueraTonightSection() {
         />
 
         {/* Forecast Card */}
-        <div className="bg-white rounded-[20px] shadow-sm border border-teal/10 p-6 lg:p-8 max-w-4xl mx-auto mb-8">
+        <div className="bg-white rounded-lg shadow-sm border border-teal/10 p-6 lg:p-8 max-w-4xl mx-auto mb-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
             {/* Score circle */}
             <div className="md:col-span-4 flex flex-col items-center justify-center text-center p-4 bg-seafoam/40 rounded-[16px] border border-teal/10">

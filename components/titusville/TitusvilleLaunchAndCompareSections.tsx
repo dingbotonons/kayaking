@@ -18,7 +18,7 @@ export function TitusvilleLaunchAndCompareSections() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
             {/* Launch Area 1 */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="flex items-center gap-3 mb-4">
                   <span className="w-8 h-8 rounded-full bg-teal text-white flex items-center justify-center font-bold text-sm">
@@ -39,7 +39,7 @@ export function TitusvilleLaunchAndCompareSections() {
             </div>
 
             {/* Launch Area 2 */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between h-full">
               <div>
                 <div className="flex items-center gap-3 mb-4">
                   <span className="w-8 h-8 rounded-full bg-teal text-white flex items-center justify-center font-bold text-sm">
@@ -65,7 +65,7 @@ export function TitusvilleLaunchAndCompareSections() {
       {/* Section 4: Titusville vs Cocoa Beach */}
       <Section bg="white" id="compare-cocoa">
         <Container size="readable">
-          <div className="bg-white rounded-[20px] p-6 lg:p-10 border border-teal/10 shadow-sm space-y-6">
+          <div className="bg-white rounded-lg p-6 lg:p-10 border border-teal/10 shadow-sm space-y-6">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-seafoam text-teal text-xs font-bold uppercase tracking-wider mb-4 h-7 border border-teal/15">
                 Head-to-Head Comparison
@@ -84,7 +84,7 @@ export function TitusvilleLaunchAndCompareSections() {
               </span>
               <Link
                 href="/florida/cocoa-beach"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150 shrink-0"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150 shrink-0"
               >
                 Explore Cocoa Beach Guide →
               </Link>

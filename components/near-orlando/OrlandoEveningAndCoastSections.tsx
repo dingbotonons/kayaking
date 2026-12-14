@@ -37,7 +37,7 @@ export function OrlandoEveningAndCoastSections() {
             {steps.map((step) => (
               <div
                 key={step.num}
-                className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between h-full"
+                className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between h-full"
               >
                 <div>
                   <div className="text-4xl font-serif font-extrabold text-teal/30 mb-4">
@@ -59,7 +59,7 @@ export function OrlandoEveningAndCoastSections() {
       {/* Section 4: Space Coast Pairing Callout */}
       <Section bg="white" id="coast-pairing">
         <Container size="readable">
-          <div className="bg-white rounded-[20px] p-6 lg:p-10 border border-teal/10 shadow-sm space-y-4">
+          <div className="bg-white rounded-lg p-6 lg:p-10 border border-teal/10 shadow-sm space-y-4">
             <span className="text-xs font-bold uppercase tracking-wider text-teal block h-7">
               Pair with Kennedy Space Center
             </span>

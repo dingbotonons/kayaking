@@ -27,7 +27,7 @@ export function RegionFaqSection({
           {faqs.map((faq) => (
             <details
               key={faq.question}
-              className="group bg-seafoam/40 rounded-[20px] p-6 border border-teal/10 open:bg-seafoam/80 transition-colors"
+              className="group bg-seafoam/40 rounded-lg p-6 border border-teal/10 open:bg-seafoam/80 transition-colors"
             >
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer flex items-center justify-between list-none">
                 <span>{faq.question}</span>

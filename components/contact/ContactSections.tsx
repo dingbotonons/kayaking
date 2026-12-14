@@ -20,9 +20,9 @@ export function ContactSections() {
         <Container size="readable">
           <SectionHeader title="Before you write" align="left" />
 
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm">
             <div className="flex items-start gap-4">
-              <div className="w-12 h-12 rounded-[20px] bg-seafoam flex items-center justify-center text-teal shrink-0">
+              <div className="w-12 h-12 rounded-lg bg-seafoam flex items-center justify-center text-teal shrink-0">
                 <ShieldAlert className="w-6 h-6" />
               </div>
               <div className="space-y-4 text-base leading-7 text-ink/80 font-sans">
@@ -46,7 +46,7 @@ export function ContactSections() {
             </div>
 
             <div className="lg:col-span-4">
-              <div className="bg-seafoam/50 rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm">
+              <div className="bg-seafoam/50 rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm">
                 <h3 className="font-serif text-xl font-bold text-ink leading-snug mb-3">
                   Prefer email?
                 </h3>
@@ -84,10 +84,10 @@ export function ContactSections() {
               return (
                 <article
                   key={item.id}
-                  className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm h-full flex flex-col justify-between"
+                  className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm h-full flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-12 h-12 rounded-[20px] bg-seafoam flex items-center justify-center text-teal mb-6">
+                    <div className="w-12 h-12 rounded-lg bg-seafoam flex items-center justify-center text-teal mb-6">
                       <Icon className="w-6 h-6" />
                     </div>
                     <h3 className="font-serif text-xl font-bold text-ink leading-snug mb-3">

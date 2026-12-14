@@ -16,7 +16,7 @@ export function PrivacySections({ sections, lastUpdated }: PrivacySectionsProps)
             <article
               key={section.id}
               id={section.id}
-              className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm"
+              className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm"
             >
               <h2 className="font-serif text-2xl font-bold text-teal mb-4 leading-snug">
                 {section.title}

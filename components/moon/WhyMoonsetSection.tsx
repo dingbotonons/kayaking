@@ -7,7 +7,7 @@ export function WhyMoonsetSection() {
   return (
     <Section bg="white" variant="compact" aria-labelledby="why-moonset-heading">
       <Container size="readable">
-        <div className="custom-card bg-seafoam p-8 md:p-12 border border-seafoam-border rounded-[20px] shadow-sm relative overflow-hidden">
+        <div className="custom-card bg-seafoam p-8 md:p-12 border border-seafoam-border rounded-lg shadow-sm relative overflow-hidden">
           <h2
             id="why-moonset-heading"
             className="font-serif text-3xl lg:text-4xl text-teal tracking-tight font-bold mb-4 leading-snug"

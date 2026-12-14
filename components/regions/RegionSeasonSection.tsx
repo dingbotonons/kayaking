@@ -34,7 +34,7 @@ export function RegionSeasonSection({
             return (
               <div
                 key={locationId}
-                className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm"
+                className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm"
               >
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
                   <h3 className="font-serif text-xl font-bold text-teal">

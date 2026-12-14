@@ -43,7 +43,7 @@ export function ForecastFaqSection() {
           {FORECAST_FAQS.map((faq, index) => (
             <details
               key={index}
-              className="group custom-card bg-white border border-border-soft p-6 rounded-[20px] shadow-sm transition-all"
+              className="group custom-card bg-white border border-border-soft p-6 rounded-lg shadow-sm transition-all"
               {...(index === 0 ? { open: true } : {})}
             >
               <summary className="flex items-center justify-between cursor-pointer list-none font-serif text-xl text-teal font-bold">

@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-teal: #0E6E6B;
-  --color-seafoam: #EAF6F3;
-  --color-coral: #FF8C66;
-  --color-coral-hover: #F07A52;
-  --color-gold: #F2B544;
+  --color-teal: #0B3B45;
+  --color-seafoam: #EEF3F1;
+  --color-coral: #F5A623;
+  --color-coral-hover: #D98E0B;
+  --color-gold: #F5A623;
   --color-cream: #FFF9F0;
-  --color-ink: #24404D;
+  --color-ink: #16262B;
   --color-ink-muted: #4A6163;
   --color-border-soft: #E5EFEF;
   --color-seafoam-border: #D5EAE5;
   --color-cream-border: #F2E8DC;
 
-  --font-serif: var(--font-fraunces), Georgia, serif;
-  --font-sans: var(--font-nunito-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-oswald), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 :root {
@@ -24,7 +24,7 @@
   --card-foreground: #24404D;
   --popover: #ffffff;
   --popover-foreground: #24404D;
-  --primary: #0E6E6B;
+  --primary: #0B3B45;
   --primary-foreground: #ffffff;
   --secondary: #EAF6F3;
   --secondary-foreground: #0E6E6B;
@@ -37,7 +37,7 @@
   --border: #D5EAE5;
   --input: #D5EAE5;
   --ring: #0E6E6B;
-  --radius: 1.25rem;
+  --radius: 0.5rem;
   --teal: #0E6E6B;
   --seafoam: #EAF6F3;
   --coral: #FF8C66;
@@ -80,12 +80,16 @@ body {
 
 h1, h2, h3, h4 {
   font-family: var(--font-serif);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
+h1 { line-height: 1.05 !important; }
+h2 { line-height: 1.12 !important; }
 
 .custom-card {
   background: #ffffff;
   border: 1px solid var(--color-border-soft);
-  border-radius: 20px;
+  border-radius: 8px;
   box-shadow: 0 4px 20px -2px rgba(14, 110, 107, 0.08), 0 2px 6px -1px rgba(14, 110, 107, 0.04);
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }

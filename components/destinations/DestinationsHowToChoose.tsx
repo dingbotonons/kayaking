@@ -8,7 +8,7 @@ export function DestinationsHowToChoose() {
   return (
     <Section bg="white" id="how-to-choose">
       <Container>
-        <div className="bg-gradient-to-r from-teal to-[#164e63] text-white rounded-[20px] p-8 lg:p-12 shadow-sm">
+        <div className="bg-gradient-to-r from-teal to-[#164e63] text-white rounded-lg p-8 lg:p-12 shadow-sm">
           <div className="max-w-3xl mb-10">
             <span className="text-gold text-xs font-bold uppercase tracking-widest block mb-3">
               Planning Advice
@@ -28,7 +28,7 @@ export function DestinationsHowToChoose() {
               return (
                 <article
                   key={card.id}
-                  className="bg-white/10 backdrop-blur-sm border border-white/15 rounded-[20px] p-6"
+                  className="bg-white/10 backdrop-blur-sm border border-white/15 rounded-lg p-6"
                 >
                   <div className="w-10 h-10 rounded-full bg-white/15 text-gold flex items-center justify-center mb-4">
                     <Icon className="w-5 h-5" />
@@ -47,7 +47,7 @@ export function DestinationsHowToChoose() {
           <div className="flex flex-wrap items-center gap-4">
             <Link
               href="/best-bioluminescent-kayaking-tours"
-              className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors"
+              className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-md font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors"
             >
               <span>Compare the best tours</span>
               <ArrowRight className="w-4 h-4" />

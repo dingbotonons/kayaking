@@ -64,7 +64,7 @@ export function LagunaGrandeSeasonsAndFaqSections() {
               {months.map((m) => (
                 <div
                   key={m.name}
-                  className={`p-2.5 rounded-[12px] border text-center transition-colors ${m.brightest
+                  className={`p-2.5 rounded-md border text-center transition-colors ${m.brightest
                     ? "bg-white border-teal/40 shadow-xs"
                     : "bg-white/80 border-teal/10"
                     }`}
@@ -86,12 +86,12 @@ export function LagunaGrandeSeasonsAndFaqSections() {
       {/* Section 6: Laguna Grande vs Mosquito Bay */}
       <Section bg="white">
         <Container size="readable">
-          <div className="bg-seafoam border border-teal/15 rounded-[20px] p-6 lg:p-10 shadow-sm">
+          <div className="bg-seafoam border border-teal/15 rounded-lg p-6 lg:p-10 shadow-sm">
             <h2 className="font-serif text-3xl font-bold text-teal mb-3 leading-snug">
               Laguna Grande vs Mosquito Bay: which to pick?
             </h2>
             <p className="text-ink/85 text-base leading-7 mb-6 font-sans">
-              Mosquito Bay in Vieques is brighter — it is the Guinness World Record holder. But it requires a ferry or flight and an overnight stay on Vieques. Laguna Grande is about an hour from San Juan, easily visited as an evening trip, and features the atmospheric paddle through the mangrove canal. If you have only an evening, choose Laguna Grande; if you have a full night to spare, make the trip to Vieques.
+              Mosquito Bay in Vieques is historically brighter, but it is under a blackout warning right now (zero counts late September 2026, no recovery reported through December 2026). Laguna Grande, about an hour from San Juan, is the reliable pick until Vieques recovers.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link
@@ -116,7 +116,7 @@ export function LagunaGrandeSeasonsAndFaqSections() {
           />
 
           <div className="space-y-4">
-            <details className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs">
+            <details className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs">
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                 <span>Can you swim in Laguna Grande?</span>
                 <span className="text-teal font-bold ml-2">+</span>
@@ -126,7 +126,7 @@ export function LagunaGrandeSeasonsAndFaqSections() {
               </p>
             </details>
 
-            <details className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs">
+            <details className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs">
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                 <span>Do I need a rental car from San Juan?</span>
                 <span className="text-teal font-bold ml-2">+</span>
@@ -136,7 +136,7 @@ export function LagunaGrandeSeasonsAndFaqSections() {
               </p>
             </details>
 
-            <details className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs">
+            <details className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs">
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                 <span>Is kayaking in the mangrove canal difficult?</span>
                 <span className="text-teal font-bold ml-2">+</span>
@@ -146,7 +146,7 @@ export function LagunaGrandeSeasonsAndFaqSections() {
               </p>
             </details>
 
-            <details className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-xs">
+            <details className="bg-white rounded-lg p-6 border border-teal/10 shadow-xs">
               <summary className="font-serif text-xl font-bold text-teal cursor-pointer list-none flex items-center justify-between">
                 <span>What should I bring?</span>
                 <span className="text-teal font-bold ml-2">+</span>
@@ -162,7 +162,7 @@ export function LagunaGrandeSeasonsAndFaqSections() {
       {/* Final CTA Band */}
       <Section bg="white" variant="cta">
         <Container size="narrow">
-          <div className="bg-seafoam border border-teal/15 rounded-[20px] p-8 lg:p-12 text-center shadow-sm space-y-6">
+          <div className="bg-seafoam border border-teal/15 rounded-lg p-8 lg:p-12 text-center shadow-sm space-y-6">
             <h2 className="font-serif text-3xl lg:text-4xl font-bold text-teal leading-snug">
               Ready to paddle Laguna Grande?
             </h2>
@@ -172,7 +172,7 @@ export function LagunaGrandeSeasonsAndFaqSections() {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Browse Tours from $65.78
               </a>

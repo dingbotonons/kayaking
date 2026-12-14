@@ -31,7 +31,7 @@ export function CocoaBeachTwoGlowsSection() {
         {/* 2 Glows Comparison */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-10 lg:mb-12">
           {/* Summer Sparkle */}
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border-2 border-teal/20 shadow-sm relative overflow-hidden flex flex-col justify-between">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border-2 border-teal/20 shadow-sm relative overflow-hidden flex flex-col justify-between">
             <div className="w-2 h-full absolute left-0 top-0 bg-teal" />
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-seafoam text-teal text-xs font-bold uppercase tracking-wider mb-4 h-7">
@@ -47,7 +47,7 @@ export function CocoaBeachTwoGlowsSection() {
           </div>
 
           {/* Winter Comb Jellies */}
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border-2 border-gold/30 shadow-sm relative overflow-hidden flex flex-col justify-between">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border-2 border-gold/30 shadow-sm relative overflow-hidden flex flex-col justify-between">
             <div className="w-2 h-full absolute left-0 top-0 bg-gold" />
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cream text-teal text-xs font-bold uppercase tracking-wider mb-4 border border-teal/10 h-7">
@@ -64,7 +64,7 @@ export function CocoaBeachTwoGlowsSection() {
         </div>
 
         {/* Month Pills Strip */}
-        <div className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-sm">
+        <div className="bg-white rounded-lg p-6 border border-teal/10 shadow-sm">
           <span className="text-xs font-bold uppercase tracking-wider text-teal block mb-4 text-center font-sans">
             Seasonal Calendar
           </span>
@@ -74,7 +74,7 @@ export function CocoaBeachTwoGlowsSection() {
               return (
                 <div
                   key={idx}
-                  className={`p-2.5 rounded-[12px] flex flex-col items-center justify-center ${
+                  className={`p-2.5 rounded-md flex flex-col items-center justify-center ${
                     isSummer
                       ? "bg-teal text-white shadow-xs"
                       : "bg-seafoam text-teal border border-teal/10"

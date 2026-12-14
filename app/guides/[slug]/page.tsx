@@ -232,7 +232,6 @@ export default async function GuideArticlePage({
               variant="hub"
               bg="white"
               sectionVariant="compact"
-              showDisclosure={true}
               className="py-10 lg:py-14"
             />
           )}
@@ -240,7 +239,7 @@ export default async function GuideArticlePage({
           {/* Planning CTA Band */}
           <Section variant="compact" bg="white" className="pt-0 lg:pt-0 pb-12 lg:pb-16">
             <Container size="readable">
-              <div className="bg-gradient-to-r from-teal to-[#164e63] text-white rounded-[20px] p-6 sm:p-8 lg:p-10 text-center shadow-md">
+              <div className="bg-gradient-to-r from-teal to-[#164e63] text-white rounded-lg p-6 sm:p-8 lg:p-10 text-center shadow-md">
                 <h2 className="font-serif text-2xl lg:text-3xl font-bold mb-3">
                   Planning a trip now?
                 </h2>
@@ -251,7 +250,7 @@ export default async function GuideArticlePage({
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                   <Link
                     href="/glow-forecast"
-                    className="w-full sm:w-auto inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-[#ff7b52] text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                    className="w-full sm:w-auto inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-[#ff7b52] text-white font-bold text-sm shadow-sm transition-colors duration-200"
                   >
                     See tonight&apos;s glow forecast
                   </Link>

@@ -17,7 +17,7 @@ export function HowToUseSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-10 lg:mb-12">
           {/* Step 1 */}
-          <div className="custom-card bg-white p-6 md:p-8 border border-border-soft rounded-[20px] shadow-sm relative h-full flex flex-col justify-between">
+          <div className="custom-card bg-white p-6 md:p-8 border border-border-soft rounded-lg shadow-sm relative h-full flex flex-col justify-between">
             <div>
               <div className="w-10 h-10 rounded-full bg-teal text-white font-serif text-lg font-bold flex items-center justify-center mb-5">
                 1
@@ -32,7 +32,7 @@ export function HowToUseSection() {
           </div>
 
           {/* Step 2 */}
-          <div className="custom-card bg-white p-6 md:p-8 border-2 border-gold rounded-[20px] shadow-sm relative h-full flex flex-col justify-between">
+          <div className="custom-card bg-white p-6 md:p-8 border-2 border-gold rounded-lg shadow-sm relative h-full flex flex-col justify-between">
             <div>
               <div className="w-10 h-10 rounded-full bg-gold text-ink font-serif text-lg font-bold flex items-center justify-center mb-5">
                 2
@@ -47,7 +47,7 @@ export function HowToUseSection() {
           </div>
 
           {/* Step 3 */}
-          <div className="custom-card bg-white p-6 md:p-8 border border-border-soft rounded-[20px] shadow-sm relative h-full flex flex-col justify-between">
+          <div className="custom-card bg-white p-6 md:p-8 border border-border-soft rounded-lg shadow-sm relative h-full flex flex-col justify-between">
             <div>
               <div className="w-10 h-10 rounded-full bg-teal text-white font-serif text-lg font-bold flex items-center justify-center mb-5">
                 3
@@ -63,7 +63,7 @@ export function HowToUseSection() {
         </div>
 
         {/* Explore Destinations Banner */}
-        <div className="custom-card bg-white border border-teal/10 rounded-[20px] p-6 md:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-sm">
+        <div className="custom-card bg-white border border-teal/10 rounded-lg p-6 md:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-sm">
           <div className="flex items-start gap-4">
             <div className="w-10 h-10 rounded-full bg-seafoam text-teal flex items-center justify-center shrink-0">
               <CompassExploreIcon className="w-5 h-5 text-teal" />
@@ -79,7 +79,7 @@ export function HowToUseSection() {
           </div>
           <Link
             href="/florida"
-            className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white text-sm font-bold shadow-sm transition-all active:scale-95 shrink-0"
+            className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] text-sm font-bold shadow-sm transition-all active:scale-95 shrink-0"
           >
             Explore Florida tours
           </Link>

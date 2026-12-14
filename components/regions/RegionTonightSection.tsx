@@ -63,7 +63,7 @@ export async function RegionTonightSection({
           {cards.map((c) => (
             <div
               key={c.id}
-              className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between"
+              className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-start justify-between gap-4 mb-4">

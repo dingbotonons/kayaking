@@ -45,7 +45,7 @@ export function OrlandoFaqSection() {
               <details
                 key={faq.question}
                 open={index === 0}
-                className="group bg-white rounded-[20px] p-6 border border-teal/10 open:border-teal/20 shadow-sm transition-colors"
+                className="group bg-white rounded-lg p-6 border border-teal/10 open:border-teal/20 shadow-sm transition-colors"
               >
                 <summary className="font-serif text-xl font-bold text-teal cursor-pointer flex items-center justify-between list-none">
                   <span>{faq.question}</span>
@@ -65,7 +65,7 @@ export function OrlandoFaqSection() {
       {/* Final CTA Band */}
       <Section bg="white" variant="cta">
         <Container size="narrow">
-          <div className="bg-white rounded-[20px] p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
+          <div className="bg-white rounded-lg p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
             <h2 className="font-serif text-3xl lg:text-4xl font-extrabold text-teal leading-snug">
               Add a glow paddle to your Orlando holiday
             </h2>
@@ -75,7 +75,7 @@ export function OrlandoFaqSection() {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Browse Evening Tours
               </a>

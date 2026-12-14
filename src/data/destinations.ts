@@ -230,7 +230,7 @@ export const HOW_TO_CHOOSE_CARDS = [
   {
     id: "brightest-glow",
     title: "Brightest glow",
-    body: "Mosquito Bay, if you can stay the night.",
+    body: "Laguna Grande right now — Mosquito Bay is under a blackout warning.",
   },
   {
     id: "easiest-trip",

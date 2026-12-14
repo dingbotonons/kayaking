@@ -42,7 +42,7 @@ export function LaPargueraSwimAndLogisticsSections() {
             {steps.map((step) => (
               <div
                 key={step.num}
-                className="bg-white rounded-[20px] border border-teal/15 p-6 space-y-3 shadow-sm hover:shadow-md transition-shadow h-full flex flex-col justify-between"
+                className="bg-white rounded-lg border border-teal/15 p-6 space-y-3 shadow-sm hover:shadow-md transition-shadow h-full flex flex-col justify-between"
               >
                 <div>
                   <span className="font-serif text-3xl font-bold text-teal/40 block mb-2">
@@ -64,7 +64,7 @@ export function LaPargueraSwimAndLogisticsSections() {
       {/* Section 4: The trade-off: gentler glow, whole-body immersion */}
       <Section bg="white">
         <Container size="readable">
-          <div className="bg-seafoam border border-teal/15 rounded-[20px] p-6 lg:p-10 shadow-sm">
+          <div className="bg-seafoam border border-teal/15 rounded-lg p-6 lg:p-10 shadow-sm">
             <h2 className="font-serif text-3xl font-bold text-teal mb-4 leading-snug">
               The trade-off: gentler glow, whole-body immersion
             </h2>
@@ -88,7 +88,7 @@ export function LaPargueraSwimAndLogisticsSections() {
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-4xl mx-auto">
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm space-y-3 h-full">
               <div className="w-10 h-10 rounded-[16px] bg-seafoam flex items-center justify-center text-teal mb-2">
                 <Car className="w-5 h-5 text-teal" />
               </div>
@@ -100,7 +100,7 @@ export function LaPargueraSwimAndLogisticsSections() {
               </p>
             </div>
 
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm space-y-3 h-full">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm space-y-3 h-full">
               <div className="w-10 h-10 rounded-[16px] bg-seafoam flex items-center justify-center text-teal mb-2">
                 <Umbrella className="w-5 h-5 text-teal" />
               </div>

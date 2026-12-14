@@ -13,10 +13,6 @@ export function PuertoRicoToursSection() {
   return (
     <Section bg="white" id="tours">
       <Container>
-        {/* Disclosure Line strictly placed above the cards */}
-        <div className="mb-6 text-xs text-ink/70 flex items-center justify-center text-center font-sans">
-          <span>Prices and availability come from GetYourGuide. We may earn a commission — it never changes the price you pay.</span>
-        </div>
 
         <SectionHeader
           eyebrow={`Prices checked ${PRICE_CHECKED_DATE}`}
@@ -30,7 +26,7 @@ export function PuertoRicoToursSection() {
             return (
               <div
                 key={t.id}
-                className="bg-white rounded-[20px] overflow-hidden border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
+                className="bg-white rounded-lg overflow-hidden border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
               >
                 <div>
                   <div className="relative aspect-[16/10] w-full">
@@ -81,7 +77,7 @@ export function PuertoRicoToursSection() {
                     href={t.affiliateUrl}
                     target="_blank"
                     rel={AFFILIATE_REL}
-                    className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150"
+                    className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150"
                   >
                     Check Dates
                   </a>

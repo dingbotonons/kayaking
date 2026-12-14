@@ -58,7 +58,7 @@ export function TitusvilleSeasonsAndFaqSections() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-10 lg:mb-12">
             {/* Summer Sparkle */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border-2 border-teal/20 shadow-sm relative overflow-hidden flex flex-col justify-between">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border-2 border-teal/20 shadow-sm relative overflow-hidden flex flex-col justify-between">
               <div className="w-2 h-full absolute left-0 top-0 bg-teal" />
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-seafoam text-teal text-xs font-bold uppercase tracking-wider mb-4 h-7">
@@ -74,7 +74,7 @@ export function TitusvilleSeasonsAndFaqSections() {
             </div>
 
             {/* Winter Jellies */}
-            <div className="bg-white rounded-[20px] p-6 lg:p-8 border-2 border-gold/30 shadow-sm relative overflow-hidden flex flex-col justify-between">
+            <div className="bg-white rounded-lg p-6 lg:p-8 border-2 border-gold/30 shadow-sm relative overflow-hidden flex flex-col justify-between">
               <div className="w-2 h-full absolute left-0 top-0 bg-gold" />
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cream text-teal text-xs font-bold uppercase tracking-wider mb-4 border border-teal/10 h-7">
@@ -91,7 +91,7 @@ export function TitusvilleSeasonsAndFaqSections() {
           </div>
 
           {/* Month Pills Strip */}
-          <div className="bg-white rounded-[20px] p-6 border border-teal/10 shadow-sm">
+          <div className="bg-white rounded-lg p-6 border border-teal/10 shadow-sm">
             <span className="text-xs font-bold uppercase tracking-wider text-teal block mb-4 text-center font-sans">
               Mosquito Lagoon Seasonal Calendar
             </span>
@@ -101,7 +101,7 @@ export function TitusvilleSeasonsAndFaqSections() {
                 return (
                   <div
                     key={idx}
-                    className={`p-2.5 rounded-[12px] flex flex-col items-center justify-center ${isSummer
+                    className={`p-2.5 rounded-md flex flex-col items-center justify-center ${isSummer
                       ? "bg-teal text-white shadow-xs"
                       : "bg-seafoam text-teal border border-teal/10"
                       }`}
@@ -138,7 +138,7 @@ export function TitusvilleSeasonsAndFaqSections() {
               <details
                 key={faq.question}
                 open={index === 0}
-                className="group bg-white rounded-[20px] p-6 border border-teal/10 open:border-teal/20 shadow-sm transition-colors"
+                className="group bg-white rounded-lg p-6 border border-teal/10 open:border-teal/20 shadow-sm transition-colors"
               >
                 <summary className="font-serif text-xl font-bold text-teal cursor-pointer flex items-center justify-between list-none">
                   <span>{faq.question}</span>
@@ -158,7 +158,7 @@ export function TitusvilleSeasonsAndFaqSections() {
       {/* Section 7: Final CTA Band */}
       <Section bg="seafoam" variant="cta">
         <Container size="narrow">
-          <div className="bg-white rounded-[20px] p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
+          <div className="bg-white rounded-lg p-8 lg:p-12 border border-teal/10 shadow-sm text-center space-y-6">
             <h2 className="font-serif text-3xl lg:text-4xl font-extrabold text-teal leading-snug">
               Experience the darkest water on Florida&apos;s Space Coast
             </h2>
@@ -168,7 +168,7 @@ export function TitusvilleSeasonsAndFaqSections() {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a
                 href="#tours"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Browse Titusville Tours
               </a>

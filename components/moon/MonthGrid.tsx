@@ -14,7 +14,7 @@ export function MonthGrid({ calendar, bg = "white" }: MonthGridProps) {
   return (
     <Section bg={bg} variant="compact" aria-labelledby={headingId}>
       <Container>
-        <div className="custom-card bg-white border border-border-soft p-3 sm:p-6 md:p-8 rounded-[20px] shadow-sm">
+        <div className="custom-card bg-white border border-border-soft p-3 sm:p-6 md:p-8 rounded-lg shadow-sm">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-border-soft">
             <div>
               <h2

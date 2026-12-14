@@ -23,7 +23,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
         <SectionHeader
           titleId="best-tours-heading"
           title="Best bioluminescent kayaking tours"
-          intro="Our current bookable picks on GetYourGuide — launch points, ratings and checked prices. We may earn a commission; it never changes the price you pay."
+          intro="Our current bookable picks on GetYourGuide — launch points, ratings and checked prices."
           align="center"
         />
 
@@ -91,7 +91,7 @@ export function BestToursSection({ tours }: BestToursSectionProps) {
                       href={affiliateHref}
                       target="_blank"
                       rel={AFFILIATE_REL}
-                      className="inline-flex items-center justify-center text-sm bg-coral hover:bg-coral-hover text-white h-12 px-6 rounded-full font-bold shadow-sm transition-all duration-150 active:scale-95"
+                      className="inline-flex items-center justify-center text-sm bg-coral hover:bg-coral-hover text-[#16262B] h-12 px-6 rounded-md font-bold shadow-sm transition-all duration-150 active:scale-95"
                     >
                       Check dates on GetYourGuide →
                     </a>

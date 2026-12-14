@@ -10,7 +10,7 @@ export function CompareFaqAndCtaSections() {
   const faqs = [
     {
       q: "What is the best bioluminescent kayak tour in the USA?",
-      a: "For pure brightness, Mosquito Bay in Vieques. But the best tour for most people is a good one near where they're already staying, booked on a dark night — a good bay at new moon beats the best bay under a full moon.",
+      a: "Right now, Laguna Grande in Fajardo — Mosquito Bay is under a blackout warning (zero counts late September 2026, no recovery reported through December 2026). Historically Mosquito Bay is brightest; the best tour for most people is still a good one near where they are staying, on a dark night.",
     },
     {
       q: "Where do I actually book?",
@@ -42,7 +42,7 @@ export function CompareFaqAndCtaSections() {
             {faqs.map((faq, index) => (
               <details
                 key={faq.q}
-                className="group custom-card bg-white border border-border-soft p-6 rounded-[20px] shadow-sm transition-all"
+                className="group custom-card bg-white border border-border-soft p-6 rounded-lg shadow-sm transition-all"
                 {...(index === 0 ? { open: true } : {})}
               >
                 <summary className="flex items-center justify-between cursor-pointer list-none font-serif text-xl font-bold text-teal">
@@ -59,7 +59,7 @@ export function CompareFaqAndCtaSections() {
           </div>
 
           {/* CTA Banner */}
-          <div className="bg-gradient-to-r from-teal to-[#164e63] rounded-[20px] p-8 lg:p-12 text-center text-white shadow-md">
+          <div className="bg-gradient-to-r from-teal to-[#164e63] rounded-lg p-8 lg:p-12 text-center text-white shadow-md">
             <h2 className="font-serif text-3xl font-bold mb-2">
               Chosen your bay?
             </h2>
@@ -69,7 +69,7 @@ export function CompareFaqAndCtaSections() {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
                 href="/moon-phase-calendar"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-full font-bold text-sm transition-colors shadow-sm"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md font-bold text-sm transition-colors shadow-sm"
               >
                 <Calendar className="w-4 h-4" />
                 <span>Open the moon calendar</span>

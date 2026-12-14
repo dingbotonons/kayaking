@@ -16,7 +16,7 @@ export function DecisionHelperSection() {
           align="left"
         />
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-          <div className="bg-seafoam/60 border border-teal/15 rounded-[20px] p-6 lg:p-8 h-full">
+          <div className="bg-seafoam/60 border border-teal/15 rounded-lg p-6 lg:p-8 h-full">
             <h3 className="font-serif text-xl font-bold text-teal mb-4">You probably don&apos;t need a tour if…</h3>
             <ul className="space-y-3 text-base leading-7 text-ink/80 font-sans list-disc pl-6">
               <li>You just want to <em>see</em> glow from shore on a dark night — check the <Link className="font-bold text-teal underline" href="/glow-forecast">glow forecast</Link> and go to a dark beach or dock.</li>
@@ -24,7 +24,7 @@ export function DecisionHelperSection() {
               <li>The moon is near full — no tour fixes a bright sky. Wait for the <Link className="font-bold text-teal underline" href="/moon-phase-calendar">dark window</Link>.</li>
             </ul>
           </div>
-          <div className="bg-cream border border-gold/30 rounded-[20px] p-6 lg:p-8 h-full">
+          <div className="bg-cream border border-gold/30 rounded-lg p-6 lg:p-8 h-full">
             <h3 className="font-serif text-xl font-bold text-teal mb-4">A guided tour makes sense if…</h3>
             <ul className="space-y-3 text-base leading-7 text-ink/80 font-sans list-disc pl-6">
               <li>You want to paddle <em>in</em> the glow — mangrove tunnels and lagoon launches are hard to find unguided at night.</li>

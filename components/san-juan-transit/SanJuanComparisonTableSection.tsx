@@ -41,7 +41,7 @@ export function SanJuanComparisonTableSection() {
         />
 
         {/* Comparison Table Container */}
-        <div className="bg-white rounded-[20px] border border-teal/15 shadow-sm overflow-hidden max-w-5xl mx-auto">
+        <div className="bg-white rounded-lg border border-teal/15 shadow-sm overflow-hidden max-w-5xl mx-auto">
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse font-sans">
               <thead>

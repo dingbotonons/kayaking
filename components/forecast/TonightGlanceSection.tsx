@@ -59,7 +59,7 @@ export function TonightGlanceSection({ cards }: TonightGlanceSectionProps) {
             return (
               <div
                 key={loc.id}
-                className="bg-white rounded-[20px] p-6 custom-card flex flex-col justify-between h-full border border-teal/10"
+                className="bg-white rounded-lg p-6 custom-card flex flex-col justify-between h-full border border-teal/10"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
@@ -146,7 +146,7 @@ export function TonightGlanceSection({ cards }: TonightGlanceSectionProps) {
                 <div className="pt-4 border-t border-border-soft flex items-center justify-end">
                   <Link
                     href={loc.pageSlug}
-                    className="inline-flex items-center justify-center h-10 px-4 rounded-full text-xs font-bold bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors"
+                    className="inline-flex items-center justify-center h-10 px-4 rounded-md text-xs font-bold bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors"
                   >
                     View bay →
                   </Link>

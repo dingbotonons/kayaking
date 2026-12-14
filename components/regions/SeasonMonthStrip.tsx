@@ -40,7 +40,7 @@ export function SeasonMonthStrip({ locationId }: { locationId: string }) {
         return (
           <div
             key={idx}
-            className={`p-2.5 rounded-[12px] flex flex-col items-center justify-center ${tier}`}
+            className={`p-2.5 rounded-md flex flex-col items-center justify-center ${tier}`}
           >
             <span className="text-xs font-bold uppercase block">
               {MONTH_NAMES[idx]}

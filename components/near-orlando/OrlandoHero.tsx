@@ -46,7 +46,7 @@ export function OrlandoHero() {
             </h1>
 
             {/* Verdict Callout Card */}
-            <div className="bg-seafoam/60 border border-teal/20 rounded-[20px] p-6 shadow-sm">
+            <div className="bg-seafoam/60 border border-teal/20 rounded-lg p-6 shadow-sm">
               <p className="text-base leading-7 text-ink/80 font-sans">
                 <strong className="font-bold text-teal">Verdict:</strong> Orlando itself is landlocked — but one of the world&apos;s great glow lagoons starts less than an hour east. Parks by day, paddling a glowing lagoon by night is the best double-header in Florida.
               </p>
@@ -59,7 +59,7 @@ export function OrlandoHero() {
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <a
                 href="#two-options"
-                className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-200"
+                className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-200"
               >
                 Choose Cocoa vs Titusville
               </a>
@@ -74,7 +74,7 @@ export function OrlandoHero() {
 
           {/* Right Column: Hero Cinematic Image */}
           <div className="lg:col-span-5">
-            <div className="relative aspect-[16/9] w-full rounded-[20px] overflow-hidden shadow-sm border border-teal/10">
+            <div className="relative aspect-[16/9] w-full rounded-lg overflow-hidden shadow-sm border border-teal/10">
               <Image
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgWnf2EFYBKMiFWxNJT52sHHuY9erD53CwNfF0wAIjXfPb2xJCajEZwjhD-aD60Q4j1lybJcmjnGed__G0wxnP06mujn0YMPTametpcBPZV8I5yn91YGraCfn1I_axctulfpSy2dK4pp3L48e_I8o2WqIFGhNhohr7WSNY-I5IGM98a02xIJgh5I8xYuSKaOQT1xUvUMhBmt2cac2EW3UbPQO_NrTnXeH0BuPF5AgWSdHOP8QvrtBUxc_6KpZi6Uz4swOgDD5MaHU-"
                 alt="Family driving east from Orlando toward bioluminescent waters at twilight"

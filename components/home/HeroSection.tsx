@@ -26,7 +26,7 @@ export function HeroSection() {
 
       <Container className="relative z-10">
         {/* Left Rounded Overlay Box: pure solid white with soft border and elevated shadow */}
-        <div className="max-w-xl bg-white p-6 sm:p-8 lg:p-10 rounded-[20px] border border-border-soft shadow-sm hero-enter">
+        <div className="max-w-xl bg-white p-6 sm:p-8 lg:p-10 rounded-lg border border-border-soft shadow-sm hero-enter">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/20 border border-gold/40 mb-4 h-7">
             <CompassIcon className="w-4 h-4 text-amber-800" />
             <span className="text-[11px] uppercase tracking-wider font-bold text-amber-900">
@@ -36,11 +36,16 @@ export function HeroSection() {
 
           <h1
             id="hero-heading"
-            className="font-serif text-4xl lg:text-5xl font-bold text-ink tracking-tight leading-tight mb-4"
+            className="font-serif text-5xl lg:text-6xl font-semibold uppercase text-ink tracking-tight leading-tight mb-4"
           >
             Bioluminescent Kayaking in America
           </h1>
 
+          <div className="flex flex-wrap gap-2 mb-5" aria-label="Key facts">
+            {["4 glowing regions", "Dark-moon nights win", "Checked tour prices"].map((chip) => (
+              <span key={chip} className="inline-flex items-center h-7 px-3 rounded-md bg-[#0B2E35] text-white text-[11px] font-extrabold uppercase tracking-wider">{chip}</span>
+            ))}
+          </div>
           <p className="text-base leading-7 text-ink-muted mb-8 font-sans">
             Verdict first: Laguna Grande and Florida&apos;s Space Coast are the reliable bookable picks right now. Compare tours with checked prices, then pick a dark-moon night when it will actually glow.
           </p>
@@ -48,7 +53,7 @@ export function HeroSection() {
           <div className="flex flex-wrap items-center gap-4 mb-8">
             <Link
               href="/best-bioluminescent-kayaking-tours"
-              className="inline-flex items-center justify-center h-12 px-6 bg-coral hover:bg-coral-hover text-white rounded-full transition-all duration-150 shadow-sm active:scale-95 font-bold text-sm"
+              className="inline-flex items-center justify-center h-12 px-6 bg-coral hover:bg-coral-hover text-[#16262B] rounded-md transition-all duration-150 shadow-sm active:scale-95 font-bold text-sm"
             >
               Compare tours & check dates
             </Link>

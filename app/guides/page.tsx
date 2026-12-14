@@ -134,7 +134,7 @@ export default function GuidesHubPage() {
                   {publishedGuides.map((guide) => (
                     <article
                       key={guide.slug}
-                      className="bg-white rounded-[20px] overflow-hidden border border-teal/15 shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between h-full group"
+                      className="bg-white rounded-lg overflow-hidden border border-teal/15 shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between h-full group"
                     >
                       <Link
                         href={guideHref(guide)}
@@ -185,7 +185,7 @@ export default function GuidesHubPage() {
                   ))}
                 </div>
               ) : (
-                <div className="text-center py-16 bg-white rounded-[20px] border border-teal/15 p-8 max-w-lg mx-auto">
+                <div className="text-center py-16 bg-white rounded-lg border border-teal/15 p-8 max-w-lg mx-auto">
                   <p className="text-base text-ink/80 font-sans">
                     Articles are currently being prepared for publishing. Check back soon!
                   </p>

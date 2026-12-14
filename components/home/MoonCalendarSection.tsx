@@ -18,7 +18,7 @@ export function MoonCalendarSection({ nights }: MoonCalendarSectionProps) {
     >
       <Container>
         {/* Moon strip card: cream accent container (per spec: cream accents only, never full section background) */}
-        <div className="p-6 sm:p-8 lg:p-12 relative overflow-hidden bg-cream border border-cream-border rounded-[20px] shadow-sm">
+        <div className="p-6 sm:p-8 lg:p-12 relative overflow-hidden bg-cream border border-cream-border rounded-lg shadow-sm">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/20 border border-gold/40 mb-3 h-7">

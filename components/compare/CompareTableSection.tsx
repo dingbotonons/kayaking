@@ -73,7 +73,7 @@ export function CompareTableSection() {
           description={`All ${totalRows} kayak tours in the catalogue, grouped by launch area — lengths, ratings and starting rates side by side. Prices checked on GetYourGuide, ${PRICE_CHECKED_DATE}.`}
         />
 
-        <div className="bg-white rounded-[20px] border border-teal/15 shadow-sm overflow-hidden">
+        <div className="bg-white rounded-lg border border-teal/15 shadow-sm overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
@@ -135,7 +135,7 @@ export function CompareTableSection() {
                             href={row.tour.affiliateUrl}
                             target="_blank"
                             rel={AFFILIATE_REL}
-                            className="inline-flex items-center justify-center gap-1.5 bg-coral hover:bg-coral-hover text-white h-9 px-4 rounded-full text-xs font-bold transition-all active:scale-95 shadow-xs"
+                            className="inline-flex items-center justify-center gap-1.5 bg-coral hover:bg-coral-hover text-[#16262B] h-9 px-4 rounded-md text-xs font-bold transition-all active:scale-95 shadow-xs"
                           >
                             <span>Check dates</span>
                             <ExternalLink className="w-3.5 h-3.5" />

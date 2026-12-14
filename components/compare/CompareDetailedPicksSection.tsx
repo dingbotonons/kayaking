@@ -26,7 +26,7 @@ export function CompareDetailedPicksSection() {
           {/* Detail 1: Mosquito Bay */}
           <article
             id="tour-detail-1"
-            className="bg-white rounded-[20px] overflow-hidden border border-teal/15 shadow-sm grid grid-cols-1 lg:grid-cols-12"
+            className="bg-white rounded-lg overflow-hidden border border-teal/15 shadow-sm grid grid-cols-1 lg:grid-cols-12"
           >
             <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full aspect-[4/3] lg:aspect-auto">
               <Image
@@ -47,7 +47,7 @@ export function CompareDetailedPicksSection() {
               <div>
                 <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
                   <h3 className="font-serif text-2xl font-bold text-ink">
-                    Mosquito Bay, Vieques — the brightest
+                    Mosquito Bay, Vieques — blackout warning
                   </h3>
                   <div className="text-xs font-bold text-teal bg-seafoam px-3 h-7 inline-flex items-center rounded-full">
                     from $112 on GetYourGuide
@@ -61,7 +61,7 @@ export function CompareDetailedPicksSection() {
                       <span>Why we picked it</span>
                     </h4>
                     <p className="text-sm text-ink/80 leading-relaxed pl-6">
-                      Mosquito Bay holds the Guinness World Record for the brightest bioluminescence. On a dark night the water doesn&apos;t just sparkle — it glows.
+                      Mosquito Bay holds the Guinness record historically, but glow counts hit zero in late September 2026 and no recovery had been reported through December 2026 checks. Book Laguna Grande instead until operators report the glow back, or choose a cancellable Vieques tour.
                     </p>
                   </div>
 
@@ -86,7 +86,7 @@ export function CompareDetailedPicksSection() {
                   href={gygViequesUrl}
                   target="_blank"
                   rel={AFFILIATE_REL}
-                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-full text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
+                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
                 >
                   <span>Check dates</span>
                   <ExternalLink className="w-4 h-4" />
@@ -98,7 +98,7 @@ export function CompareDetailedPicksSection() {
           {/* Detail 2: Cocoa Beach */}
           <article
             id="tour-detail-2"
-            className="bg-white rounded-[20px] overflow-hidden border border-teal/15 shadow-sm grid grid-cols-1 lg:grid-cols-12"
+            className="bg-white rounded-lg overflow-hidden border border-teal/15 shadow-sm grid grid-cols-1 lg:grid-cols-12"
           >
             <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full aspect-[4/3] lg:aspect-auto">
               <Image
@@ -158,7 +158,7 @@ export function CompareDetailedPicksSection() {
                   href={gygCocoaUrl}
                   target="_blank"
                   rel={AFFILIATE_REL}
-                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-full text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
+                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
                 >
                   <span>Check dates</span>
                   <ExternalLink className="w-4 h-4" />
@@ -170,7 +170,7 @@ export function CompareDetailedPicksSection() {
           {/* Detail 3: Laguna Grande */}
           <article
             id="tour-detail-3"
-            className="bg-white rounded-[20px] overflow-hidden border border-teal/15 shadow-sm grid grid-cols-1 lg:grid-cols-12"
+            className="bg-white rounded-lg overflow-hidden border border-teal/15 shadow-sm grid grid-cols-1 lg:grid-cols-12"
           >
             <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full aspect-[4/3] lg:aspect-auto">
               <Image
@@ -230,7 +230,7 @@ export function CompareDetailedPicksSection() {
                   href={gygFajardoUrl}
                   target="_blank"
                   rel={AFFILIATE_REL}
-                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-full text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
+                  className="bg-coral hover:bg-[#ff7b52] text-white h-12 px-6 rounded-md text-sm font-bold transition-all shadow-sm hover:shadow active:scale-95 inline-flex items-center justify-center gap-2"
                 >
                   <span>Check dates</span>
                   <ExternalLink className="w-4 h-4" />

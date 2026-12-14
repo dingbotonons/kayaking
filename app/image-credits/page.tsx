@@ -108,7 +108,7 @@ export default function ImageCreditsPage() {
                 {IMAGE_CREDITS.map((credit) => (
                   <article
                     key={credit.src}
-                    className="bg-white rounded-[20px] overflow-hidden border border-teal/15 shadow-sm h-full flex flex-col"
+                    className="bg-white rounded-lg overflow-hidden border border-teal/15 shadow-sm h-full flex flex-col"
                   >
                     <div className="relative aspect-[4/3] w-full">
                       <Image

@@ -20,7 +20,7 @@ function LocationCard({
   tonight?: TonightConditions;
 }) {
   return (
-    <article className="bg-white rounded-[20px] border border-teal/15 overflow-hidden shadow-sm hover:shadow-md transition-shadow h-full flex flex-col justify-between group">
+    <article className="bg-white rounded-lg border border-teal/15 overflow-hidden shadow-sm hover:shadow-md transition-shadow h-full flex flex-col justify-between group">
       <div>
         <div className="relative aspect-[4/3] w-full overflow-hidden">
           <Image
@@ -167,7 +167,7 @@ export async function DestinationsRegionSections() {
                 {region.isHubPublished ? (
                   <Link
                     href={region.hubHref}
-                    className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors group"
+                    className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-md font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors group"
                   >
                     <span>Explore {region.name} tours</span>
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />

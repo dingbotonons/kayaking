@@ -50,7 +50,7 @@ export function KeyTakeaways({
   children: React.ReactNode;
 }) {
   return (
-    <div className="my-8 rounded-[20px] bg-white border border-teal/20 p-6 sm:p-8 shadow-sm">
+    <div className="my-8 rounded-lg bg-white border border-teal/20 p-6 sm:p-8 shadow-sm">
       <div className="flex items-center gap-2 mb-2">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-seafoam text-teal text-xs font-bold uppercase tracking-wider border border-teal/15">
           <Sparkles className="w-3.5 h-3.5 text-teal" />

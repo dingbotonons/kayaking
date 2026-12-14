@@ -22,7 +22,6 @@ export function TourCardsSection({
   bg = "seafoam",
   sectionVariant = "standard",
   className = "",
-  showDisclosure = true,
 }: {
   tourIds: string[];
   title: string;
@@ -32,7 +31,6 @@ export function TourCardsSection({
   bg?: "white" | "seafoam";
   sectionVariant?: "standard" | "hero" | "cta" | "compact";
   className?: string;
-  showDisclosure?: boolean;
 }) {
   const picks: Tour[] = tourIds
     .map((id) => getTourById(id))
@@ -43,25 +41,16 @@ export function TourCardsSection({
   return (
     <Section bg={bg} variant={sectionVariant} className={className} id="tours">
       <Container>
-        {/* Disclosure line strictly placed above the cards */}
-        {showDisclosure && (
-          <div className="mb-6 text-xs text-ink/70 flex items-center justify-center text-center font-sans">
-            <span>
-              Prices and availability come from GetYourGuide. We may earn a
-              commission — it never changes the price you pay.
-            </span>
-          </div>
-        )}
 
         <SectionHeader
-          eyebrow={showDisclosure ? `Prices checked ${PRICE_CHECKED_DATE}` : undefined}
+          eyebrow={`Prices checked ${PRICE_CHECKED_DATE}`}
           title={title}
           intro={intro}
           align="center"
         />
 
         {seasonNote && (
-          <div className="mb-10 lg:mb-12 -mt-4 bg-cream border border-gold/30 rounded-[20px] p-4 text-center">
+          <div className="mb-10 lg:mb-12 -mt-4 bg-cream border border-gold/30 rounded-lg p-4 text-center">
             <p className="text-sm font-semibold text-ink/80 font-sans">
               {seasonNote}
             </p>
@@ -81,7 +70,7 @@ export function TourCardsSection({
             variant === "hub" ? (
               <div
                 key={t.id}
-                className="bg-white rounded-[20px] overflow-hidden border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
+                className="bg-white rounded-lg overflow-hidden border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
               >
                 <div>
                   <div className="relative aspect-[16/10] w-full">
@@ -140,7 +129,7 @@ export function TourCardsSection({
                     href={t.affiliateUrl}
                     target="_blank"
                     rel={AFFILIATE_REL}
-                    className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150"
+                    className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150"
                   >
                     Check dates on {t.provider} →
                   </a>
@@ -149,7 +138,7 @@ export function TourCardsSection({
             ) : (
               <div
                 key={t.id}
-                className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
+                className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-200 h-full"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
@@ -200,7 +189,7 @@ export function TourCardsSection({
                     href={t.affiliateUrl}
                     target="_blank"
                     rel={AFFILIATE_REL}
-                    className="inline-flex items-center justify-center h-12 px-6 rounded-full bg-coral hover:bg-coral-hover text-white font-bold text-sm shadow-sm transition-colors duration-150"
+                    className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm transition-colors duration-150"
                   >
                     Check dates on {t.provider} →
                   </a>

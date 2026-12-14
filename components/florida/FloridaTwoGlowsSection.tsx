@@ -36,7 +36,7 @@ export function FloridaTwoGlowsSection() {
         {/* Comparison Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-10 lg:mb-12">
           {/* Summer Sparkle */}
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border-2 border-teal/20 shadow-sm relative overflow-hidden flex flex-col justify-between">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border-2 border-teal/20 shadow-sm relative overflow-hidden flex flex-col justify-between">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-seafoam text-teal text-xs font-bold uppercase tracking-wider mb-4 h-7">
                 Summer Glow · Jun – Oct
@@ -61,7 +61,7 @@ export function FloridaTwoGlowsSection() {
           </div>
 
           {/* Winter Comb Jellies */}
-          <div className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm relative overflow-hidden flex flex-col justify-between">
+          <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm relative overflow-hidden flex flex-col justify-between">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cream text-teal text-xs font-bold uppercase tracking-wider mb-4 border border-teal/10 h-7">
                 Winter Glow · Nov – May
@@ -87,7 +87,7 @@ export function FloridaTwoGlowsSection() {
         </div>
 
         {/* Month by month pill strip */}
-        <div className="bg-seafoam/60 rounded-[20px] p-6 border border-teal/10">
+        <div className="bg-seafoam/60 rounded-lg p-6 border border-teal/10">
           <h4 className="font-serif text-lg font-bold text-teal mb-4 text-center">
             Month-by-month calendar
           </h4>
@@ -97,7 +97,7 @@ export function FloridaTwoGlowsSection() {
               return (
                 <div
                   key={m.month}
-                  className={`p-2.5 rounded-[12px] flex flex-col items-center justify-center ${
+                  className={`p-2.5 rounded-md flex flex-col items-center justify-center ${
                     isSparkle
                       ? "bg-teal text-white shadow-xs"
                       : "bg-white text-ink border border-teal/10"

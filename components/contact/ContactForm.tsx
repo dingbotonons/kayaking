@@ -36,7 +36,7 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/15 shadow-sm space-y-6"
+      className="bg-white rounded-lg p-6 lg:p-8 border border-teal/15 shadow-sm space-y-6"
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div>
@@ -54,7 +54,7 @@ export function ContactForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Your name"
-            className="w-full h-12 px-4 rounded-[12px] border border-teal/20 bg-white text-ink text-sm focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal"
+            className="w-full h-12 px-4 rounded-md border border-teal/20 bg-white text-ink text-sm focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal"
           />
         </div>
 
@@ -73,7 +73,7 @@ export function ContactForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@example.com"
-            className="w-full h-12 px-4 rounded-[12px] border border-teal/20 bg-white text-ink text-sm focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal"
+            className="w-full h-12 px-4 rounded-md border border-teal/20 bg-white text-ink text-sm focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal"
           />
         </div>
       </div>
@@ -90,7 +90,7 @@ export function ContactForm() {
           name="topic"
           value={topic}
           onChange={(e) => setTopic(e.target.value)}
-          className="w-full h-12 px-4 rounded-[12px] border border-teal/20 bg-white text-ink text-sm focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal"
+          className="w-full h-12 px-4 rounded-md border border-teal/20 bg-white text-ink text-sm focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal"
         >
           {CONTACT_TOPICS.map((option) => (
             <option key={option} value={option}>
@@ -115,14 +115,14 @@ export function ContactForm() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Write your message here..."
-          className="w-full p-4 rounded-[12px] border border-teal/20 bg-white text-ink text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal resize-y"
+          className="w-full p-4 rounded-md border border-teal/20 bg-white text-ink text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal resize-y"
         />
       </div>
 
       <div className="flex flex-col sm:flex-row sm:items-center gap-4">
         <button
           type="submit"
-          className="inline-flex items-center justify-center h-12 px-6 rounded-full font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors cursor-pointer"
+          className="inline-flex items-center justify-center h-12 px-6 rounded-md font-bold text-sm bg-coral hover:bg-[#ff7b52] text-white shadow-sm transition-colors cursor-pointer"
         >
           Open in email app
         </button>

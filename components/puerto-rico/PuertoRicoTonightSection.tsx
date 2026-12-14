@@ -51,7 +51,7 @@ export async function PuertoRicoTonightSection() {
           {cards.map((c) => (
             <div
               key={c.name}
-              className="bg-white rounded-[20px] p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between h-full"
+              className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm flex flex-col justify-between h-full"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
