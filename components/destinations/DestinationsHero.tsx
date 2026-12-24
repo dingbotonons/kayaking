@@ -65,9 +65,10 @@ export function DestinationsHero() {
           </h1>
 
           <p className="text-base leading-7 text-ink/80 font-sans mb-8">
-            Four regions, twelve glowing places. Every bioluminescent
-            kayaking destination in the USA on one page — with
-            tonight&apos;s glow score for each, so you can see where the
+            Wondering where to see bioluminescence in the USA? Four
+            regions, twelve bioluminescent bay locations — every glowing
+            place worth planning a trip around, on one page, with
+            tonight&apos;s glow score for each so you can see where the
             water is brightest before you plan.
           </p>
 

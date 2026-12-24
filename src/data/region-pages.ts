@@ -74,7 +74,7 @@ export const CALIFORNIA_REGION: RegionPageContent = {
   eyebrow: "Pacific Coast Region",
   h1: "Bioluminescent Kayaking in California",
   intro:
-    "California's glow is the hardest in America to plan around. Tomales Bay, up by Point Reyes, runs sheltered night paddles on dark-moon windows in late summer and autumn. San Diego's glow comes from red-tide blooms that arrive without warning and can't be scheduled at all. This page treats the two honestly — one you can book, one you can only watch for.",
+    "California's glow is the hardest in America to plan around. If you are looking for a bioluminescence tour in Point Reyes, it is Tomales Bay: sheltered night paddles on dark-moon windows in late summer and autumn, booked direct with local outfitters. San Diego's glow comes from red-tide blooms that arrive without warning and can't be scheduled at all. This page treats the two honestly — one you can book, one you can only watch for.",
   heroImage: regionImage("california").image,
   heroImageAlt: regionImage("california").imageAlt,
   heroCaptionTitle: "Tomales Bay & Point Reyes",
@@ -160,6 +160,11 @@ export const CALIFORNIA_REGION: RegionPageContent = {
     },
   ],
   faqs: [
+    {
+      question: "Is there a bioluminescence tour in Point Reyes?",
+      answer:
+        "Yes — Tomales Bay, on the eastern shore of Point Reyes National Seashore, is where the Point Reyes bioluminescence tours run. Local outfitters lead guided night paddles on dark-moon windows in late summer and autumn, booked direct rather than through a booking platform. Our Tomales Bay guide covers the season, the moon windows and how booking works.",
+    },
     {
       question: "Where can you go bioluminescent kayaking in California?",
       answer:
@@ -311,7 +316,12 @@ export const WASHINGTON_REGION: RegionPageContent = {
     {
       question: "Can you go bioluminescent kayaking near Seattle?",
       answer:
-        "Not in Seattle itself — there is no glow tour in the city. The nearest established paddles are Hood Canal, a drive west, and the San Juan Islands by ferry from Anacortes. Those are the trips this page covers.",
+        "Not in Seattle itself — there is no glow tour in the city. The nearest established paddles are Port Gamble Bay and Hood Canal on the Kitsap and Olympic Peninsula side, and the San Juan Islands by ferry from Anacortes.",
+    },
+    {
+      question: "Is there bioluminescence in Port Gamble?",
+      answer:
+        "Yes — Port Gamble Bay, where Hood Canal meets Puget Sound, is a genuine summer glow spot. Olympic Outdoor Center runs guided bioluminescence kayak tours there on select nights from about June through September, booked direct with the outfitter rather than through a booking platform, so it is not in our tour catalogue. Our Hood Canal guide covers the same water further south, near Brinnon.",
     },
     {
       question: "When is bioluminescence season in Washington?",

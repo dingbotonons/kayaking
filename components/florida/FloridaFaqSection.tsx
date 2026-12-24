@@ -21,6 +21,16 @@ export function FloridaFaqSection() {
         "Not reliably. Occasional sparkles get reported, but there's no established glow-tour scene there. Florida's real glow is the Space Coast lagoon, about three hours north.",
     },
     {
+      question: "Is there bioluminescence in Key West?",
+      answer:
+        "Occasionally, but never on a schedule. Natural glow shows up in the Florida Keys on warm, dark nights when dinoflagellates are present, and no Key West tour can promise it. The nightly 'luminous lagoon' clear-kayak tours there are LED-lit — the kayak lights the flats so you can watch rays and fish underneath, which is a good night out but not bioluminescence. For a bookable natural glow in Florida, the Space Coast lagoon around Cocoa Beach and Titusville is the reliable trip.",
+    },
+    {
+      question: "Titusville or Cocoa Beach for bioluminescence — which is better?",
+      answer:
+        "Same lagoon system, different launch. Titusville and Merritt Island put you inside the wildlife refuge with darker skies, which is why the glow often reads stronger there. Cocoa Beach has more clear-kayak choice and beach-town hotels on the doorstep. Pick Titusville for darkness, Cocoa Beach for convenience — our Titusville and Cocoa Beach guides compare the actual tours.",
+    },
+    {
       question: "Can you swim in bioluminescent water in Florida?",
       answer:
         "The tours here are kayak-based and swimming isn't part of them — the lagoon is a working estuary, and the glow is best seen from the boat anyway.",

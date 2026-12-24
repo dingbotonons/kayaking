@@ -6,6 +6,7 @@ import { DestinationsHero } from "@/components/destinations/DestinationsHero";
 import { DestinationsTonightStrip } from "@/components/destinations/DestinationsTonightStrip";
 import { DestinationsRegionSections } from "@/components/destinations/DestinationsRegionSections";
 import { DestinationsHowToChoose } from "@/components/destinations/DestinationsHowToChoose";
+import { DestinationsFaqSection } from "@/components/destinations/DestinationsFaqSection";
 import {
   DESTINATION_REGIONS,
   DESTINATIONS_HERO_IMAGE,
@@ -102,6 +103,7 @@ export default function DestinationsHubPage() {
           <DestinationsTonightStrip />
           <TourCardsSection tourIds={["t140169", "t697907", "t437542"]} title="Most-booked glowing bays" intro="Start with the reliable picks: Laguna Grande near San Juan, Cocoa Beach on the Space Coast, and La Parguera for swimming. Prices checked on GetYourGuide." variant="hub" bg="white" />
           <DestinationsRegionSections />
+          <DestinationsFaqSection />
           <DestinationsHowToChoose />
         </main>
         <SeoInternalLinks />

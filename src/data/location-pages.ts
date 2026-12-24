@@ -161,14 +161,19 @@ export const SAN_DIEGO_PAGE: LocationPageContent = {
   ],
   faqs: [
     {
-      question: "Is San Diego glowing right now?",
+      question: "Is there bioluminescence in San Diego right now?",
       answer:
-        "The tracker at the top of this page is the honest answer: unless a bloom has been reported by lifeguards or researchers, the state is 'no bloom reported right now'. We never fill that box with a guess.",
+        "The tracker at the top of this page is the honest answer for today: unless a bloom has been reported by lifeguards or researchers, the state is 'no bloom reported right now'. We never fill that box with a guess, and there is no score for San Diego because a red tide cannot be forecast like a bookable bay.",
     },
     {
-      question: "When is bioluminescence season in San Diego?",
+      question: "When is bioluminescence in San Diego?",
       answer:
-        "There isn't one you can plan around. Red tides have appeared in different months in different years; researchers at Scripps Institution of Oceanography track them, but the blooms remain unpredictable.",
+        "There is no season you can plan around. Red tides of Lingulodinium polyedra appear a few times a year, in different months in different years, and a bloom can build, peak and fade over days to a few weeks. Researchers at Scripps Institution of Oceanography track them, but the blooms remain unpredictable — if reports say the surf is glowing, go that night rather than next weekend.",
+    },
+    {
+      question: "Is there bioluminescence in California right now?",
+      answer:
+        "California has two very different answers. San Diego's glow only happens during an unpredictable red tide, so the tracker above is the state of play. Tomales Bay, inside Point Reyes National Seashore, is the bookable one: local outfitters run night paddles on dark-moon windows in late summer and autumn. If you want a date you can plan, Tomales Bay is the California pick; if you are already in San Diego, watch for bloom reports.",
     },
     {
       question: "Are the 'glow kayak' tours in San Diego bioluminescent?",

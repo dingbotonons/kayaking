@@ -7,6 +7,11 @@ import { FaqJsonLd } from "@/components/ui/FaqJsonLd";
 export function CocoaBeachFaqSection() {
   const faqs = [
     {
+      question: "Is there bioluminescence in Cape Canaveral?",
+      answer:
+        "Yes — it is the same Indian River Lagoon and Banana River system that Cocoa Beach tours paddle. Cape Canaveral and Port Canaveral have no bioluminescence launch site of their own, so book a Cocoa Beach or Merritt Island departure; both are a short drive south of the port and run the same summer dinoflagellate and winter comb jelly seasons.",
+    },
+    {
       question: "When is the best time of year to see bioluminescence in Cocoa Beach?",
       answer:
         "Cocoa Beach offers bioluminescence year-round, but the organism changes. Peak dinoflagellate season runs from June through early October, creating the famous neon blue sparkles that react to paddle strokes. From November through May, comb jellies populate the lagoon, flashing rainbow pulses when disturbed.",

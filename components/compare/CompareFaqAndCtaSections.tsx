@@ -22,7 +22,11 @@ export function CompareFaqAndCtaSections() {
     },
     {
       q: "How much does a bioluminescent kayak tour cost?",
-      a: "Kayak tours in Florida and Puerto Rico run from $55 to $119 per person. Day trips with transport from San Juan cost more — up to $295 for the full Vieques trip — and Washington's summer night paddles run $119–$226. Prices move with the season and the day of the week.",
+      a: "Kayak tours in Florida and Puerto Rico run from $50 to $119 per person. Day trips with transport from San Juan cost more — up to $295 for the full Vieques trip — and Washington's summer night paddles run $119–$226. Prices move with the season and the day of the week.",
+    },
+    {
+      q: "What is the most affordable bioluminescent kayak tour?",
+      a: "The cheapest tour we track is the Titusville sunset paddle into the Merritt Island refuge, from $50 per person at our last price check. Florida and Puerto Rico are where the affordable tours live — regular kayaks on weeknights, booked direct at the launch rather than as a day trip with transport. The expensive end is transport and short seasons: San Juan day trips and Washington's summer-only paddles. Affordable does not mean dimmer, either — the $50 Titusville launch has some of the darkest skies in Florida.",
     },
   ];
 

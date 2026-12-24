@@ -6,9 +6,19 @@ import { FaqJsonLd } from "@/components/ui/FaqJsonLd";
 
 const FORECAST_FAQS = [
   {
+    question: "Can you see the bioluminescence tonight?",
+    answer:
+      "It depends where you are — there is no single answer for the whole country. Start with Tonight at a glance at the top of this page: a Good or Excellent score on a dark-moon night in that bay's peak season is your best chance of seeing bioluminescence today. A Poor score usually means a bright moon, cloud, wind or the wrong season, and waiting for a darker night beats hoping. Every score is a labelled estimate from moon, cloud, wind and season, not a live measurement of the water.",
+  },
+  {
+    question: "Is Cocoa Beach bioluminescence right now?",
+    answer:
+      "Check the Cocoa Beach score in Tonight at a glance and the 7-night outlook further down — both update daily. Cocoa Beach glows in two different ways across the year: dinoflagellate sparkle in the warm months, roughly June to October, and comb jellies from November to May. Either way, a dark moon makes the difference between a faint shimmer and a proper show, so pick the darkest night of your trip rather than the first one.",
+  },
+  {
     question: "Is there bioluminescence right now in Florida?",
     answer:
-      "Check the Florida rows above — the forecast updates every day. In summer the glow is the dinoflagellate sparkle; in winter it's comb jellies.",
+      "Check the Florida rows above — the forecast updates every day. Cocoa Beach and Titusville & Merritt Island are scored separately because conditions can differ across the lagoon. In summer the glow is the dinoflagellate sparkle; in winter it's comb jellies.",
   },
   {
     question: "Can you see bioluminescence in the rain?",

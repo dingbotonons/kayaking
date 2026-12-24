@@ -16,7 +16,7 @@ export function CocoaBeachLaunchAndOrlandoSections() {
             align="center"
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
             <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm space-y-3 h-full">
               <div className="flex items-center gap-2 text-teal font-bold">
                 <span className="w-2.5 h-2.5 rounded-full bg-teal" />
@@ -38,6 +38,18 @@ export function CocoaBeachLaunchAndOrlandoSections() {
               </div>
               <p className="text-base leading-7 text-ink/80 font-sans">
                 Launches around Merritt Island paddle the Indian River Lagoon itself. A short drive over the causeway from Cocoa Beach.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-lg p-6 lg:p-8 border border-teal/10 shadow-sm space-y-3 h-full">
+              <div className="flex items-center gap-2 text-teal font-bold">
+                <span className="w-2.5 h-2.5 rounded-full bg-coral" />
+                <h3 className="font-serif text-xl font-bold">
+                  Cape Canaveral &amp; Port Canaveral
+                </h3>
+              </div>
+              <p className="text-base leading-7 text-ink/80 font-sans">
+                Cape Canaveral bioluminescence is the same lagoon system, not a separate bay. There is no launch site in the port itself — tours leave from Cocoa Beach and Merritt Island, a short drive south, which makes an evening paddle easy to pair with a Port Canaveral stay before or after a cruise.
               </p>
             </div>
           </div>

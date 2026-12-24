@@ -12,9 +12,19 @@ export function PuertoRicoFaqSection() {
         "Three famous ones: Mosquito Bay in Vieques, Laguna Grande in Fajardo and La Parguera in Lajas. Year-round glowing bays are rare worldwide — Puerto Rico having three is why it's the bio bay capital of the US.",
     },
     {
-      question: "Which Puerto Rico bio bay is the best?",
+      question: "What is a bio bay in Puerto Rico?",
       answer:
-        "Brightest right now: Laguna Grande — Mosquito Bay is under a blackout warning (zero counts late September 2026, no recovery reported through December 2026). Easiest from San Juan: Laguna Grande. Only one you can swim in: La Parguera.",
+        "A bio bay is a sheltered bay where bioluminescent plankton build up to densities the open sea never reaches, so the water flashes blue when a paddle or hull disturbs it. Puerto Rico has three famous ones — Mosquito Bay in Vieques, Laguna Grande in Fajardo and La Parguera in Lajas — which is why searches for a bioluminescent bay in Puerto Rico almost always land on one of those three.",
+    },
+    {
+      question: "Which is the best bioluminescent bay in Puerto Rico?",
+      answer:
+        "Brightest right now: Laguna Grande — Mosquito Bay is under a blackout warning (zero counts late September 2026, no recovery reported through December 2026). Easiest from San Juan: Laguna Grande. Only one you can swim in: La Parguera. Our best-bay comparison works through the full verdict bay by bay.",
+    },
+    {
+      question: "Bio bay boat tour or kayak tour — which should I book?",
+      answer:
+        "Kayak tours put you low on the water with the glow streaming off your own paddle, and they are the standard product at Laguna Grande and Mosquito Bay. Boat tours suit anyone who does not want to paddle, and at La Parguera the boat is the point: it is the one bay where tours generally include a swim stop. If swimming matters, book the La Parguera boat; if the paddle trail matters, book a kayak.",
     },
     {
       question: "Can I do a bio bay tour from San Juan without a car?",

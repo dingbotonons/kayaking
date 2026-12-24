@@ -121,7 +121,10 @@ export default function PuertoRicoRegionPage() {
                   <h2 className="font-serif text-2xl font-semibold uppercase tracking-wide text-ink">Which bay should you book?</h2>
                   <p className="text-sm leading-6 text-ink/80 mt-1">Laguna Grande now, La Parguera to swim, Mosquito Bay only cancellable while the blackout warning stands.</p>
                 </div>
-                <Link href="/puerto-rico/best-bioluminescent-bay" className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm whitespace-nowrap shrink-0 transition-colors">Compare the three bays →</Link>
+                <div className="flex flex-col gap-2 shrink-0">
+                  <Link href="/puerto-rico/best-bioluminescent-bay" className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-coral hover:bg-coral-hover text-[#16262B] font-bold text-sm shadow-sm whitespace-nowrap transition-colors">Compare the three bays →</Link>
+                  <Link href="/puerto-rico/bio-bay-tours-from-san-juan" className="inline-flex items-center justify-center h-12 px-6 rounded-md bg-white border border-teal/25 text-teal font-bold text-sm shadow-sm whitespace-nowrap transition-colors">Bio bay tours from San Juan →</Link>
+                </div>
               </div>
             </Container>
           </section>
