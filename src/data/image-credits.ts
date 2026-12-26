@@ -216,4 +216,11 @@ export const IMAGE_CREDITS: ImageCredit[] = [
     appearsOn: ["Guide: What is bioluminescence? (featured image)"],
     note: "Illustration created for BioluminescentKayaking.us",
   },
+  {
+    src: "/images/guides/best-time-for-bioluminescent-kayaking-by-location.webp",
+    appearsOn: [
+      "Guide: Best Time for Bioluminescent Kayaking by Location (featured image)",
+    ],
+    note: "Illustration created for BioluminescentKayaking.us",
+  },
 ];

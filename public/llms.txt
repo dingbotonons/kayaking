@@ -55,6 +55,7 @@ Glow Forecast data sources: The nightly score out of 100 is an estimate, labelle
   - [What is bioluminescence?](https://bioluminescentkayaking.us/guides/what-is-bioluminescence/): Luciferin-luciferase reaction, marine dinoflagellates, and why sheltered bays glow brightest.
   - [Dinoflagellates vs comb jellies](https://bioluminescentkayaking.us/guides/dinoflagellates-vs-comb-jellies/): Florida's summer blue sparkle vs winter rainbow comb jellies compared.
   - [Moon phase & bioluminescence](https://bioluminescentkayaking.us/guides/moon-phase-and-bioluminescence/): New-moon dark windows, how moonset saves a trip, and cloud cover impact.
+  - [Best time for bioluminescent kayaking by location](https://bioluminescentkayaking.us/guides/best-time-for-bioluminescent-kayaking-by-location/): Month-by-month season matrix for all 11 locations, scored out of 40 from named season guides, with a dated Mosquito Bay blackout status note.
 - [Contact](https://bioluminescentkayaking.us/contact/): Email the site at hello@bioluminescentkayaking.us.
 - [Privacy policy](https://bioluminescentkayaking.us/privacy-policy/): What data the site collects and why.
 - [Terms](https://bioluminescentkayaking.us/terms/): Terms of use in plain English.

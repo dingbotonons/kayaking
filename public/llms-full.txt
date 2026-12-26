@@ -138,6 +138,10 @@ Organism: Lingulodinium polyedra red tides (unpredictable). No glow score is pub
 Page: https://bioluminescentkayaking.us/washington/hood-canal/
 Organism: Noctiluca scintillans and other dinoflagellates; summer season (baseline source: Sea Quest Kayak Tours, San Juan Island, checked 2026-11-13). Hood Canal has no GetYourGuide listings. The site covers one direct operator, Hood Canal Adventures, at $125 per person as listed by the operator, and tells readers to confirm before travelling.
 
+## Guides
+
+- Best time for bioluminescent kayaking by location (https://bioluminescentkayaking.us/guides/best-time-for-bioluminescent-kayaking-by-location/): month-by-month season matrix for all 11 locations. Each cell is the site's season baseline out of 40, from the named season guides listed per location above (checked 2026-11-13) — a planning model, not a brightness measurement. Florida switches organisms (dinoflagellates May–Sep, peak Jul–Aug at 40; comb jellies Oct–Apr, floor 22). Puerto Rico is year-round (Mosquito Bay baseline 38 Dec–Apr, Laguna Grande 36, La Parguera 34; Sep–Oct dip), but Mosquito Bay is blacked out: Pyrodinium counts hit zero in late Sep 2026 with no recovery reported through Dec 2026 checks, so Laguna Grande is the current pick. Tomales Bay peaks Sep (38), Aug and Oct 36. Washington peaks Jul–Aug (38), Jun and Sep 32, low Nov–Apr. San Diego has no baseline because its red tides are unpredictable.
+
 ## Frequently asked questions (from the site's pages)
 
 ### What is bioluminescence?

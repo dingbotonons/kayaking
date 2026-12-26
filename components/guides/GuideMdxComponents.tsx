@@ -105,6 +105,20 @@ export function TableNote({ children }: { children: React.ReactNode }) {
 }
 
 /**
+ * Wide reference-table wrapper (e.g. the 14-column season matrix).
+ * Forces a readable minimum table width with tighter, centred cells so
+ * the table scrolls horizontally inside the article column instead of
+ * crushing its columns on narrow viewports.
+ */
+export function WideTable({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="[&_table]:min-w-[920px] [&_th]:px-2 [&_td]:px-2 [&_th]:py-3 [&_td]:py-3 [&_th]:text-center [&_td]:text-center [&_th:first-child]:text-left [&_td:first-child]:text-left [&_th:nth-child(2)]:text-left [&_td:nth-child(2)]:text-left">
+      {children}
+    </div>
+  );
+}
+
+/**
  * Shadcn-powered FAQ Accordion container
  */
 export function FaqAccordion({
