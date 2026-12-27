@@ -10,14 +10,14 @@ import { MosquitoBaySeasonsAndFaqSections } from "@/components/mosquito-bay/Mosq
 export const metadata: Metadata = {
   title: "Mosquito Bay Vieques Bioluminescent Kayaking: World's Brightest",
   description:
-    "Paddle the Guinness-record brightest bio bay on Earth! Verified clear kayak tours from $55, tonight's glow score, ferry logistics, and why you must stay overnight.",
+    "Paddle the Guinness-record brightest bio bay on Earth! Verified clear kayak tours from $57, tonight's glow score, ferry logistics, and why you must stay overnight.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/puerto-rico/mosquito-bay-vieques",
   },
   openGraph: {
     title: "Mosquito Bay Vieques Bioluminescent Kayaking: World's Brightest",
     description:
-      "Paddle the Guinness-record brightest bio bay on Earth! Verified clear kayak tours from $55, tonight's glow score, ferry logistics, and why you must stay overnight.",
+      "Paddle the Guinness-record brightest bio bay on Earth! Verified clear kayak tours from $57, tonight's glow score, ferry logistics, and why you must stay overnight.",
     url: "https://bioluminescentkayaking.us/puerto-rico/mosquito-bay-vieques",
     siteName: "BioluminescentKayaking.us",
     images: [
@@ -84,7 +84,7 @@ export default function MosquitoBayLocationPage() {
             "@type": "ListItem",
             "position": 2,
             "name": "Vieques: Bioluminescent Bay Kayak Night Tour with Guide",
-            "description": "1 hour guided clear kayak tour in Mosquito Bay, Vieques from $55 via GetYourGuide.",
+            "description": "1 hour transparent canoe tour in Mosquito Bay, Vieques from $57 via GetYourGuide.",
             "url": "https://bioluminescentkayaking.us/puerto-rico/mosquito-bay-vieques/#tours",
           },
           {

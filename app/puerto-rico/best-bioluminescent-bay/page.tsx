@@ -70,9 +70,9 @@ const FAQS = [
 ];
 
 export default function BestBioluminescentBayPage() {
-  const lagunaFrom = getFromPriceFormatted("puerto-rico/laguna-grande-fajardo") ?? "from $65.78";
+  const lagunaFrom = getFromPriceFormatted("puerto-rico/laguna-grande-fajardo") ?? "from $67";
   const pargueraFrom = getFromPriceFormatted("puerto-rico/la-parguera") ?? "from $54.99";
-  const mosquitoFrom = getFromPriceFormatted("puerto-rico/mosquito-bay-vieques") ?? "from $55";
+  const mosquitoFrom = getFromPriceFormatted("puerto-rico/mosquito-bay-vieques") ?? "from $57";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -235,7 +235,7 @@ export default function BestBioluminescentBayPage() {
           </Section>
 
           <TourCardsSection
-            tourIds={["t999419", "t1202092", "t922494"]}
+            tourIds={["t1083143", "t1202092", "t922494"]}
             title="Mosquito Bay Tours — Book Cancellable Only"
             intro="Vieques departures for travellers already staying on the island. Confirm current glow with the operator before booking while the blackout warning stands."
             variant="hub"

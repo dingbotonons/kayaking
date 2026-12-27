@@ -161,7 +161,7 @@ export default function SanJuanBioBayToursPage() {
                 rows={[
                   [
                     "Laguna Grande, Fajardo",
-                    "35–40 miles, about 50–70 min each way via PR-26, PR-66 and PR-3. Launch-side tours from $65.78 in our checked prices, plus fuel and tolls.",
+                    "35–40 miles, about 50–70 min each way via PR-26, PR-66 and PR-3. Launch-side tours from $67 in our checked prices, plus fuel and tolls.",
                     "About 5 hours door to door from San Juan hotels, from $110 in our checked prices. Someone else drives home in the dark.",
                     "Pickup for most visitors. Drive only with a car already rented.",
                   ],
@@ -220,7 +220,7 @@ export default function SanJuanBioBayToursPage() {
 
           <ProseSection eyebrow="Costs" title="What the Transport Really Costs" bg="seafoam">
             <p>
-              Compare totals, not ticket prices. A launch-side Laguna Grande tour starts from $65.78 in our checked prices; the same evening with San Juan pickup starts from $110. That gap is the transport — for one or two people without a car, it is usually cheaper than renting one for the day once fuel, tolls and parking are counted, and it removes the night drive. For a group of four who already have a rental, driving wins on price and flexibility.
+              Compare totals, not ticket prices. A launch-side Laguna Grande tour starts from $67 in our checked prices; the same evening with San Juan pickup starts from $110. That gap is the transport — for one or two people without a car, it is usually cheaper than renting one for the day once fuel, tolls and parking are counted, and it removes the night drive. For a group of four who already have a rental, driving wins on price and flexibility.
             </p>
             <p>
               La Parguera flips the maths: dockside boat trips start from $54.99 checked, while San Juan departures run far higher because you are buying five hours of road. Nobody should pay that premium accidentally — pay it only if swimming in the glow is the point of the trip, since La Parguera is the one Puerto Rico bio bay where swimming is generally permitted on most nights. Otherwise Laguna Grande gives San Juan visitors the stronger, shorter, cheaper night.

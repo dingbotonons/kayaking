@@ -4,7 +4,7 @@ import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 
-const PICKS: Tour[] = ["t922494", "t999419", "t1202092"]
+const PICKS: Tour[] = ["t922494", "t1083143", "t1202092"]
   .map((id) => getTourById(id))
   .filter((t): t is Tour => Boolean(t));
 

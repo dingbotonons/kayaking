@@ -27,7 +27,7 @@ export function SanJuanComparisonTableSection() {
       evening: "Set your own times, back when you like",
       drive: "Yes — about 1 hour each way",
       driveBadgeClass: "bg-gray-100 text-ink/80 font-medium",
-      price: "$65.78",
+      price: "$67",
     },
   ];
 
@@ -36,7 +36,7 @@ export function SanJuanComparisonTableSection() {
       <Container>
         <SectionHeader
           title="The three ways, compared"
-          intro="A side-by-side breakdown of timing, driving logistics, and starting rates from San Juan. Prices checked on GetYourGuide, 12 Nov 2026."
+          intro="A side-by-side breakdown of timing, driving logistics, and starting rates from San Juan. Prices checked 26 Dec 2026."
           align="center"
         />
 

@@ -194,7 +194,7 @@ unoptimized                 src={fajardoTour.image}
                     Laguna Grande, Fajardo — the convenient one
                   </h3>
                   <div className="text-xs font-bold text-teal bg-seafoam px-3 h-7 inline-flex items-center rounded-full">
-                    from $72.48
+                    from $82.25
                   </div>
                 </div>
 

@@ -5,8 +5,11 @@ import { buildAffiliateUrl, buildViatorUrl } from "@/lib/affiliates";
  *
  * Source: manual GetYourGuide catalogue grab, 12 Nov 2026 (the partner
  * CSV export was blocked, so every row was verified on its live
- * GetYourGuide activity page). Prices are that snapshot, stamped with
- * PRICE_CHECKED_DATE wherever they render — never presented as live.
+ * GetYourGuide activity page). Prices re-grabbed 26-27 Dec 2026: every
+ * rendered listing verified on its live provider page (52 listings),
+ * 3 delisted/out-of-stock rows moved to HELD_TOURS, 1 row still
+ * unpriced. Prices are that snapshot, stamped with PRICE_CHECKED_DATE
+ * wherever they render — never presented as live.
  *
  * TOURS holds only status "current" rows and is the only list components
  * may render. HELD_TOURS holds "legacy-recheck" rows (verified from
@@ -49,7 +52,7 @@ export interface Tour {
   viatorCheckedDate?: string;
 }
 
-export const PRICE_CHECKED_DATE = "12 Nov 2026";
+export const PRICE_CHECKED_DATE = "26 Dec 2026";
 
 const COCOA_IMG =
   "https://lh3.googleusercontent.com/aida-public/AB6AXuBqkA18hVmCaxWldXtFGHmzrFpf1dE9jBL75iP3trbIzOgKIT1KOH80ruoUj6AZgSePZNVBN-UlrHeG1G9nE8c9WGJPtkSRaZpW2sdP3E4UFQgS85Ywdv6XRtaJSi3waOpbBOLPOT9Uak1BKi0FSpa1fWjE_oeZW6oj8uB3MpULIlxUOTCMMljxvPfP2U4_RaCjbeOhy2slNu_y7pjZ9YaPzOIOH4qLayZTz5av0YXn3sI27DPY9fJ5J9WfXB_I-3Lizlfx3N8ZQZ-G";
@@ -167,8 +170,8 @@ export const TOURS: Tour[] = [
     launchPoint: "Laguna Grande, Fajardo",
     providerProductId: "t140169",
     duration: "2 hours",
-    startingPrice: 72.48,
-    priceFormatted: "from $72.48",
+    startingPrice: 82.25,
+    priceFormatted: "from $82.25",
     verdict: "The most-reviewed Laguna Grande paddle",
     rating: 4.4,
     reviewCount: 311,
@@ -179,7 +182,7 @@ export const TOURS: Tour[] = [
     viatorPrice: 104.25,
     viatorRating: 4.4,
     viatorReviews: 311,
-    viatorCheckedDate: "15 Dec 2026",
+    viatorCheckedDate: "26 Dec 2026",
     imageAlt: "Fajardo: Bio Bay Kayak Tour — tour photo",
   }),
 
@@ -202,7 +205,7 @@ export const TOURS: Tour[] = [
     viatorProductCode: "d25319-86301P8",
     viatorSlugPath: "/tours/Cocoa-Beach/Florida-Bioluminescence-Clear-Kayak-Tour-Cocoa-Beach-Kiwanis-Island/d25319-86301P8",
     viatorPrice: 80,
-    viatorCheckedDate: "15 Dec 2026",
+    viatorCheckedDate: "26 Dec 2026",
     imageAlt: "Florida: Clear Bottom Bioluminescent Kayak Tour — tour photo",
   }),
   currentTour({
@@ -243,7 +246,7 @@ export const TOURS: Tour[] = [
     viatorProductCode: "d25319-86301P1",
     viatorSlugPath: "/tours/Cocoa-Beach/Bioluminescence-Kayaking-tour/d25319-86301P1",
     viatorPrice: 60,
-    viatorCheckedDate: "15 Dec 2026",
+    viatorCheckedDate: "26 Dec 2026",
     imageAlt: "Titusville: Bioluminescent Clear Kayak Tour — tour photo",
   }),
 
@@ -268,45 +271,11 @@ export const TOURS: Tour[] = [
     viatorPrice: 85,
     viatorRating: 4.9,
     viatorReviews: 46,
-    viatorCheckedDate: "15 Dec 2026",
+    viatorCheckedDate: "26 Dec 2026",
     imageAlt: "Orlando: Magic After Dark Bioluminescence Kayak Tour — tour photo",
-  }),
-  currentTour({
-    id: "t478208",
-    name: "Orlando: Bioluminescence Clear Kayaking or Paddleboarding",
-    region: "Florida",
-    locationSlug: "florida/bioluminescent-kayaking-near-orlando",
-    launchPoint: "Space Coast lagoon launch sites",
-    providerProductId: "t478208",
-    duration: "",
-    startingPrice: 75,
-    priceFormatted: "from $75",
-    verdict: "Clear kayak or paddleboard across lagoon launch sites on the Space Coast",
-    rating: 4.3,
-    reviewCount: 79,
-    tourType: "clear kayak",
-    image: "/images/tours/t478208.jpeg",
-    imageAlt: "Orlando: Bioluminescence Clear Kayaking or Paddleboarding — tour photo",
   }),
 
   // ── Puerto Rico: Mosquito Bay, Vieques ─────────────────────────────────
-  currentTour({
-    id: "t999419",
-    name: "Vieques: Bioluminescent Bay Kayak Night Tour with Guide",
-    region: "Puerto Rico",
-    locationSlug: "puerto-rico/mosquito-bay-vieques",
-    launchPoint: "Mosquito Bay, Vieques",
-    providerProductId: "t999419",
-    duration: "1 hour",
-    startingPrice: 55,
-    priceFormatted: "from $55",
-    verdict: "The budget way into Mosquito Bay — a 1-hour guided clear-kayak tour",
-    rating: 4.4,
-    reviewCount: 53,
-    tourType: "clear kayak",
-    image: "/images/tours/t999419.jpg",
-    imageAlt: "Vieques: Bioluminescent Bay Kayak Night Tour with Guide — tour photo",
-  }),
   currentTour({
     id: "t1202092",
     name: "Vieques Island: Clear Kayaking Biobay Tour",
@@ -349,8 +318,8 @@ export const TOURS: Tour[] = [
     launchPoint: "Mosquito Bay, Vieques",
     providerProductId: "t1314316",
     duration: "1.5 hours",
-    startingPrice: 64.88,
-    priceFormatted: "from $64.88",
+    startingPrice: 69.35,
+    priceFormatted: "from $69.35",
     verdict: "A 1.5-hour clear-kayak night tour with a solid run of reviews behind it",
     rating: 4.1,
     reviewCount: 69,
@@ -383,8 +352,8 @@ export const TOURS: Tour[] = [
     launchPoint: "Mosquito Bay, Vieques",
     providerProductId: "t1363631",
     duration: "1.5 hours",
-    startingPrice: null,
-    priceFormatted: "Prices vary by date",
+    startingPrice: 80,
+    priceFormatted: "from $80",
     verdict: "A newer clear-kayak listing — book it for the format, not a long track record",
     rating: 5.0,
     reviewCount: 1,
@@ -436,9 +405,9 @@ export const TOURS: Tour[] = [
     launchPoint: "Laguna Grande, Fajardo",
     providerProductId: "t1057360",
     duration: "2 hours",
-    startingPrice: 65.78,
-    priceFormatted: "from $65.78",
-    verdict: "The lowest-priced Laguna Grande kayak tour we found",
+    startingPrice: 75.82,
+    priceFormatted: "from $75.82",
+    verdict: "A Laguna Grande kayak tour through the mangrove channel",
     rating: 4.0,
     reviewCount: 57,
     tourType: "regular kayak",
@@ -472,8 +441,8 @@ export const TOURS: Tour[] = [
     launchPoint: "La Parguera waterfront, Lajas",
     providerProductId: "t885721",
     duration: "1 hour",
-    startingPrice: 60,
-    priceFormatted: "from $60",
+    startingPrice: 75,
+    priceFormatted: "from $75",
     verdict: "The classic 1-hour boat tour with swimming in the glowing water",
     rating: 4.6,
     reviewCount: 296,
@@ -501,7 +470,7 @@ export const TOURS: Tour[] = [
     viatorPrice: 79,
     viatorRating: 4.8,
     viatorReviews: 106,
-    viatorCheckedDate: "15 Dec 2026",
+    viatorCheckedDate: "27 Dec 2026",
     imageAlt: "La Parguera: Bioluminescent Bay Water Bike Tour — tour photo",
   }),
   currentTour({
@@ -522,7 +491,7 @@ export const TOURS: Tour[] = [
     viatorProductCode: "d36-161836P15",
     viatorSlugPath: "/tours/Puerto-Rico/La-Parguera-Bioluminescent-Bay-Boat-Tour/d36-161836P15",
     viatorPrice: 79,
-    viatorCheckedDate: "15 Dec 2026",
+    viatorCheckedDate: "26 Dec 2026",
     imageAlt: "La Parguera: Bioluminescent Bay Boat Tour — Small Group — tour photo",
   }),
   currentTour({
@@ -569,9 +538,9 @@ export const TOURS: Tour[] = [
     launchPoint: "San Juan",
     providerProductId: "t230407",
     duration: "5 hours",
-    startingPrice: null,
-    priceFormatted: "Prices vary by date",
-    verdict: "A 5-hour San Juan departure for Laguna Grande, priced by date",
+    startingPrice: 125,
+    priceFormatted: "from $125",
+    verdict: "A 5-hour San Juan departure for Laguna Grande with transport included",
     rating: 4.4,
     reviewCount: 96,
     tourType: "regular kayak",
@@ -603,8 +572,8 @@ export const TOURS: Tour[] = [
     launchPoint: "San Juan (transport included)",
     providerProductId: "t279767",
     duration: "12 hours",
-    startingPrice: 184,
-    priceFormatted: "from $184",
+    startingPrice: 183.98,
+    priceFormatted: "from $183.98",
     verdict: "El Yunque plus bio bay with the transport handled for you",
     rating: 4.7,
     reviewCount: 248,
@@ -683,7 +652,7 @@ export const TOURS: Tour[] = [
     viatorProductCode: "d30630-169809P2",
     viatorSlugPath: "/tours/San-Juan-Islands/Bioluminescence-and-Sunset-Kayak-Tour-in-the-San-Juan-Islands/d30630-169809P2",
     viatorPrice: 175,
-    viatorCheckedDate: "15 Dec 2026",
+    viatorCheckedDate: "26 Dec 2026",
     imageAlt: "Friday Harbor: Sunset Bioluminescence Kayak Tour — tour photo",
   }),
   currentTour({
@@ -722,7 +691,7 @@ export const TOURS: Tour[] = [
     imageAlt: "Laguna Grande, Fajardo, Puerto Rico shoreline at dusk",
     viatorProductCode: "d23854-9266P3",
     viatorSlugPath: "/tours/Fajardo/Bio-Bay-Kayak-Tour/d23854-9266P3",
-    viatorPrice: 89, viatorRating: 4.8, viatorReviews: 2232, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 89, viatorRating: 4.8, viatorReviews: 2232, viatorCheckedDate: "27 Dec 2026",
   }),
   viatorTour({
     id: "v203015P1",
@@ -742,7 +711,7 @@ export const TOURS: Tour[] = [
     imageAlt: "Bioluminescent bay water glowing at night in Puerto Rico",
     viatorProductCode: "d23854-203015P1",
     viatorSlugPath: "/tours/Fajardo/Bio-Bay-Kayak-Tour/d23854-203015P1",
-    viatorPrice: 67, viatorRating: 4.6, viatorReviews: 1845, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 67, viatorRating: 4.6, viatorReviews: 1845, viatorCheckedDate: "27 Dec 2026",
   }),
   viatorTour({
     id: "v24791P4",
@@ -752,8 +721,8 @@ export const TOURS: Tour[] = [
     launchPoint: "Kayak Village, Fajardo",
     providerProductId: "24791P4",
     duration: "2 hours",
-    startingPrice: null,
-    priceFormatted: "See price",
+    startingPrice: 75.82,
+    priceFormatted: "from $75.82",
     verdict: "Marine-biologist-led Laguna Grande group paddle from Kayak Village",
     rating: 4.6,
     reviewCount: 1652,
@@ -762,7 +731,7 @@ export const TOURS: Tour[] = [
     imageAlt: "Laguna Grande, Fajardo, Puerto Rico shoreline at dusk",
     viatorProductCode: "d23854-24791P4",
     viatorSlugPath: "/tours/Fajardo/Bio-Bay-Kayak-Tour-in-Fajardo/d23854-24791P4",
-    viatorPrice: null, viatorRating: 4.6, viatorReviews: 1652, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 75.82, viatorRating: 4.6, viatorReviews: 1652, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v65756P5",
@@ -781,7 +750,8 @@ export const TOURS: Tour[] = [
     image: "/images/cocoa_beach.webp",
     imageAlt: "Cocoa Beach, Florida lagoon shoreline",
     viatorProductCode: "d25319-65756P5",
-    viatorPrice: 75, viatorRating: 4.8, viatorReviews: 936, viatorCheckedDate: "15 Dec 2026",
+    viatorSlugPath: "/tours/Cocoa-Beach/Dinoflagellate-Bioluminescence-Kayak-Tour/d25319-65756P5",
+    viatorPrice: 75, viatorRating: 4.8, viatorReviews: 936, viatorCheckedDate: "27 Dec 2026",
   }),
   viatorTour({
     id: "v115023P4",
@@ -800,7 +770,8 @@ export const TOURS: Tour[] = [
     image: "/images/bio_bay.webp",
     imageAlt: "Bioluminescent bay water glowing at night in Puerto Rico",
     viatorProductCode: "d903-115023P4",
-    viatorPrice: 137.5, viatorRating: 4.3, viatorReviews: 140, viatorCheckedDate: "15 Dec 2026",
+    viatorSlugPath: "/tours/San-Juan/Bio-Bay-Night-Kayaking-6-00pm-with-Transportation-from-San-Juan-area/d903-115023P4",
+    viatorPrice: 137.5, viatorRating: 4.3, viatorReviews: 140, viatorCheckedDate: "27 Dec 2026",
   }),
   viatorTour({
     id: "v5535976P5",
@@ -810,8 +781,8 @@ export const TOURS: Tour[] = [
     launchPoint: "La Parguera waterfront, Lajas",
     providerProductId: "5535976P5",
     duration: "2 hours",
-    startingPrice: null,
-    priceFormatted: "See price",
+    startingPrice: 80,
+    priceFormatted: "from $80",
     verdict: "La Parguera boat trip with a swim stop — the bay where swimming is generally permitted",
     rating: 4.7,
     reviewCount: 64,
@@ -819,7 +790,8 @@ export const TOURS: Tour[] = [
     image: "/images/la_parguera.webp",
     imageAlt: "La Parguera, Puerto Rico waterfront",
     viatorProductCode: "d36-5535976P5",
-    viatorPrice: null, viatorRating: 4.7, viatorReviews: 64, viatorCheckedDate: "15 Dec 2026",
+    viatorSlugPath: "/tours/Puerto-Rico/Bioluminescent-Bay-Night-Boat-Tour-in-La-Parguera-with-Captain/d36-5535976P5",
+    viatorPrice: 80, viatorRating: 4.7, viatorReviews: 64, viatorCheckedDate: "27 Dec 2026",
   }),
   // ── Viator rows added 2026-12-15 (Florida/Puerto Rico expansion) ──────
   viatorTour({
@@ -832,19 +804,19 @@ export const TOURS: Tour[] = [
     image: "/images/titusville_img.webp", imageAlt: "Haulover Canal, Merritt Island National Wildlife Refuge, Florida",
     viatorProductCode: "d25319-86301P7",
     viatorSlugPath: "/tours/Cocoa-Beach/Florida-Sunset-kayaking-tour/d25319-86301P7",
-    viatorPrice: 50, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 50, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v123164P2", name: "Bioluminescent Clear Kayak Tours in Titusville",
     region: "Florida", locationSlug: "florida/titusville",
     launchPoint: "Haulover Canal Kayak Launch, Mims", providerProductId: "123164P2",
-    duration: "1.5 hours", startingPrice: 120, priceFormatted: "from $120",
+    duration: "1.5 hours", startingPrice: 119, priceFormatted: "from $119",
     verdict: "Small-group clear kayaks in the refuge — unobstructed view of the glow under the hull",
     rating: null, reviewCount: null, tourType: "clear kayak",
     image: "/images/titusville_img.webp", imageAlt: "Haulover Canal, Merritt Island National Wildlife Refuge, Florida",
     viatorProductCode: "d25319-123164P2",
     viatorSlugPath: "/tours/Cocoa-Beach/Bioluminescent-Clear-Kayak-Tours-in-Titusville/d25319-123164P2",
-    viatorPrice: 120, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 119, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v105290P8", name: "Sunset and Bioluminescence Paddle — Near Orlando",
@@ -856,19 +828,7 @@ export const TOURS: Tour[] = [
     image: "/images/cocoa_beach.webp", imageAlt: "Cocoa Beach, Florida lagoon shoreline",
     viatorProductCode: "d25319-105290P8",
     viatorSlugPath: "/tours/Cocoa-Beach/Sunset-and-BioLuminescence-Paddle-Tour/d25319-105290P8",
-    viatorPrice: 75, viatorCheckedDate: "15 Dec 2026",
-  }),
-  viatorTour({
-    id: "v26315P9", name: "Bioluminescence Night Kayaking — Merritt Island Wildlife Refuge",
-    region: "Florida", locationSlug: "florida/cocoa-beach",
-    launchPoint: "Haulover Canal Kayak Launch, Mims", providerProductId: "26315P9",
-    duration: "1.5 hours", startingPrice: 75, priceFormatted: "from $75",
-    verdict: "Small-group night paddle through protected refuge wetlands, away from light pollution",
-    rating: null, reviewCount: null, tourType: "regular kayak",
-    image: "/images/cocoa_beach.webp", imageAlt: "Cocoa Beach, Florida lagoon shoreline",
-    viatorProductCode: "d25319-26315P9",
-    viatorSlugPath: "/tours/Cocoa-Beach/Bioluminescence-Comb-Jelly-Kayaking-Tour/d25319-26315P9",
-    viatorPrice: 75, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 75, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v176157P1", name: "Clear-Bottom Kayak Bioluminescent Tour — Cocoa Kayaking",
@@ -880,19 +840,19 @@ export const TOURS: Tour[] = [
     image: "/images/cocoa_beach.webp", imageAlt: "Cocoa Beach, Florida lagoon shoreline",
     viatorProductCode: "d25319-176157P1",
     viatorSlugPath: "/tours/Cocoa-Beach/Bioluminescent-Kayak-Tours/d25319-176157P1",
-    viatorPrice: 141, viatorRating: 4.9, viatorReviews: 129, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 141, viatorRating: 4.9, viatorReviews: 129, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v68072P3", name: "Bioluminescent Kayak Tour — Fin Expeditions, Cocoa Beach",
     region: "Florida", locationSlug: "florida/cocoa-beach",
     launchPoint: "Cocoa Beach Country Club, Cocoa Beach", providerProductId: "68072P3",
-    duration: "1.5 hours", startingPrice: null, priceFormatted: "See price",
+    duration: "1.5 hours", startingPrice: 89.82, priceFormatted: "from $89.82",
     verdict: "Banana River Lagoon night paddle with a top-rated Cocoa Beach operator",
     rating: 4.9, reviewCount: 201, tourType: "regular kayak",
     image: "/images/cocoa_beach.webp", imageAlt: "Cocoa Beach, Florida lagoon shoreline",
     viatorProductCode: "d25319-68072P3",
     viatorSlugPath: "/tours/Cocoa-Beach/Bioluminescent-Kayak-Tour-Fin-Expeditions-is-Cocoa-Beaches-Top-Rated-Kayak-Tour/d25319-68072P3",
-    viatorPrice: null, viatorRating: 4.9, viatorReviews: 201, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 89.82, viatorRating: 4.9, viatorReviews: 201, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v114689P1", name: "Bio Bay Night Kayaking, Laguna Grande — 6pm",
@@ -904,7 +864,7 @@ export const TOURS: Tour[] = [
     image: "/images/puerto_rico.webp", imageAlt: "Laguna Grande, Fajardo, Puerto Rico shoreline at dusk",
     viatorProductCode: "d23854-114689P1",
     viatorSlugPath: "/tours/Fajardo/Bio-Bay-Night-Kayaking/d23854-114689P1",
-    viatorPrice: 79, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 79, viatorCheckedDate: "27 Dec 2026",
   }),
   viatorTour({
     id: "v180426P1", name: "Bioluminescent Bay Night Kayaking Adventure — Fajardo",
@@ -916,7 +876,7 @@ export const TOURS: Tour[] = [
     image: "/images/bio_bay.webp", imageAlt: "Bioluminescent bay water glowing at night in Puerto Rico",
     viatorProductCode: "d23854-180426P1",
     viatorSlugPath: "/tours/Fajardo/Glowing-Bay-Adventure/d23854-180426P1",
-    viatorPrice: 89, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 89, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v393101P24", name: "Fajardo Bioluminescent Bay Kayak Tour",
@@ -928,7 +888,7 @@ export const TOURS: Tour[] = [
     image: "/images/puerto_rico.webp", imageAlt: "Laguna Grande, Fajardo, Puerto Rico shoreline at dusk",
     viatorProductCode: "d36-393101P24",
     viatorSlugPath: "/tours/Puerto-Rico/Bio-Bay-Kayak-Tour-in-Fajardo-Puerto-Rico/d36-393101P24",
-    viatorPrice: 119, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 119, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v195978P2", name: "La Parguera Bio Bay Boat Ride and Swimming — San Juan Transport",
@@ -940,7 +900,7 @@ export const TOURS: Tour[] = [
     image: "/images/la_parguera.webp", imageAlt: "La Parguera, Puerto Rico waterfront",
     viatorProductCode: "d903-195978P2",
     viatorSlugPath: "/tours/San-Juan/Bioluminescent-Bay-Excursion/d903-195978P2",
-    viatorPrice: 54.99, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 54.99, viatorCheckedDate: "26 Dec 2026",
   }),
   viatorTour({
     id: "v9406P29", name: "La Parguera Glowing Bay Boat Tour from San Juan",
@@ -958,13 +918,13 @@ export const TOURS: Tour[] = [
     id: "v7069P3", name: "La Parguera Bio Bay Swim and Rum Tasting from San Juan",
     region: "Puerto Rico", locationSlug: "puerto-rico/bio-bay-tours-from-san-juan",
     launchPoint: "San Juan pickup (transport included)", providerProductId: "7069P3",
-    duration: "9 hours", startingPrice: null, priceFormatted: "See price",
+    duration: "9 hours", startingPrice: 250, priceFormatted: "from $250",
     verdict: "Rum tasting and dinner en route, ending with a swim in La Parguera's glowing water",
     rating: null, reviewCount: null, tourType: "boat + swim",
     image: "/images/la_parguera.webp", imageAlt: "La Parguera, Puerto Rico waterfront",
     viatorProductCode: "d903-7069P3",
     viatorSlugPath: "/tours/San-Juan/La-Parguera-Bio-Bay-Boat-Tour-from-San-Juan/d903-7069P3",
-    viatorPrice: null, viatorCheckedDate: "15 Dec 2026",
+    viatorPrice: 250, viatorCheckedDate: "27 Dec 2026",
   }),
 
 ];
@@ -976,6 +936,64 @@ export const TOURS: Tour[] = [
  * or pricing is per-group, not per-person.
  */
 export const HELD_TOURS: Tour[] = [
+  // Delisted by GetYourGuide — activity URL redirects to the Vieques destination listing (confirmed 2026-12-27).
+  heldTour(
+    {
+      id: "t999419",
+      name: "Vieques: Bioluminescent Bay Kayak Night Tour with Guide",
+      region: "Puerto Rico",
+      locationSlug: "puerto-rico/mosquito-bay-vieques",
+      launchPoint: "Mosquito Bay, Vieques",
+      providerProductId: "t999419",
+      duration: "1 hour",
+      startingPrice: 55,
+      priceFormatted: "from $55",
+      verdict: "The budget way into Mosquito Bay — a 1-hour guided clear-kayak tour",
+      rating: 4.4,
+      reviewCount: 53,
+      tourType: "clear kayak",
+      image: "/images/tours/t999419.jpg",
+      imageAlt: "Vieques: Bioluminescent Bay Kayak Night Tour with Guide — tour photo",
+    },
+    "hold"
+  ),
+  // Delisted by GetYourGuide — activity URL redirects to the Titusville destination listing (confirmed 2026-12-27).
+  heldTour(
+    {
+      id: "t478208",
+      name: "Orlando: Bioluminescence Clear Kayaking or Paddleboarding",
+      region: "Florida",
+      locationSlug: "florida/bioluminescent-kayaking-near-orlando",
+      launchPoint: "Space Coast lagoon launch sites",
+      providerProductId: "t478208",
+      duration: "",
+      startingPrice: 75,
+      priceFormatted: "from $75",
+      verdict: "Clear kayak or paddleboard across lagoon launch sites on the Space Coast",
+      rating: 4.3,
+      reviewCount: 79,
+      tourType: "clear kayak",
+      image: "/images/tours/t478208.jpeg",
+      imageAlt: "Orlando: Bioluminescence Clear Kayaking or Paddleboarding — tour photo",
+    },
+    "hold"
+  ),
+  // Viator listing live but OutOfStock with no bookable price (confirmed 2026-12-27) — re-check before rendering again.
+  heldTour(
+    {
+      id: "v26315P9", name: "Bioluminescence Night Kayaking — Merritt Island Wildlife Refuge",
+      region: "Florida", locationSlug: "florida/cocoa-beach",
+      launchPoint: "Haulover Canal Kayak Launch, Mims", providerProductId: "26315P9",
+      duration: "1.5 hours", startingPrice: 75, priceFormatted: "from $75",
+      verdict: "Small-group night paddle through protected refuge wetlands, away from light pollution",
+      rating: null, reviewCount: null, tourType: "regular kayak",
+      image: "/images/cocoa_beach.webp", imageAlt: "Cocoa Beach, Florida lagoon shoreline",
+      viatorProductCode: "d25319-26315P9",
+      viatorSlugPath: "/tours/Cocoa-Beach/Bioluminescence-Comb-Jelly-Kayaking-Tour/d25319-26315P9",
+      viatorPrice: 75, viatorCheckedDate: "15 Dec 2026",
+    },
+    "legacy-recheck"
+  ),
   // Delisted by GetYourGuide — activity page returns HTTP 410 (verified 2026-11-13).
   heldTour(
     {

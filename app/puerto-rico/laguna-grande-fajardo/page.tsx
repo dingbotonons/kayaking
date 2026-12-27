@@ -11,14 +11,14 @@ import { getToursByLocation } from "@/src/data/tours";
 export const metadata: Metadata = {
   title: "Laguna Grande Fajardo Bioluminescent Kayaking: Mangrove Tours",
   description:
-    "Kayak through the magical mangrove channel into Laguna Grande from $65.78. Just 1 hour from San Juan! Check tonight's glow score and how it compares to Vieques.",
+    "Kayak through the magical mangrove channel into Laguna Grande from $67. Just 1 hour from San Juan! Check tonight's glow score and how it compares to Vieques.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/puerto-rico/laguna-grande-fajardo",
   },
   openGraph: {
     title: "Laguna Grande Fajardo Bioluminescent Kayaking: Mangrove Tours",
     description:
-      "Kayak through the magical mangrove channel into Laguna Grande from $65.78. Just 1 hour from San Juan! Check tonight's glow score and how it compares to Vieques.",
+      "Kayak through the magical mangrove channel into Laguna Grande from $67. Just 1 hour from San Juan! Check tonight's glow score and how it compares to Vieques.",
     url: "https://bioluminescentkayaking.us/puerto-rico/laguna-grande-fajardo",
     siteName: "BioluminescentKayaking.us",
     type: "website",

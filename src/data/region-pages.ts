@@ -331,7 +331,7 @@ export const WASHINGTON_REGION: RegionPageContent = {
     {
       question: "Why are Washington tours more expensive than Florida's?",
       answer:
-        "A short season, small groups and island logistics. The Friday Harbor paddle was $179 per person when we last checked prices on 12 Nov 2026; Florida's year-round lagoon tours start far lower. Short season, premium price — that's the trade.",
+        "A short season, small groups and island logistics. The Friday Harbor paddle was $179 per person when we last checked prices on 26 Dec 2026; Florida's year-round lagoon tours start far lower. Short season, premium price — that's the trade.",
     },
     {
       question: "What about Olympic National Park, Anacortes or Whidbey Island?",

@@ -245,7 +245,7 @@ export const SAN_JUAN_ISLAND_PAGE: LocationPageContent = {
     {
       question: "How much does the Friday Harbor bioluminescent kayak tour cost?",
       answer:
-        "The Friday Harbor night paddle was $179 per person when we checked prices on 12 Nov 2026; a longer sunset version was $226. The tour cards above carry the checked prices.",
+        "The Friday Harbor night paddle was $179 per person when we checked prices on 26 Dec 2026; a longer sunset version was $226. The tour cards above carry the checked prices.",
     },
     {
       question: "Can I take the ferry back after the tour?",
@@ -311,7 +311,7 @@ export const ORCAS_ISLAND_PAGE: LocationPageContent = {
     {
       question: "How much is the Orcas Island bioluminescent kayak tour?",
       answer:
-        "It was $119 per person when we checked prices on 12 Nov 2026, for a 2-hour paddle launching from Rosario Resort, Eastsound. The tour card above carries the checked price.",
+        "It was $119 per person when we checked prices on 26 Dec 2026, for a 2-hour paddle launching from Rosario Resort, Eastsound. The tour card above carries the checked price.",
     },
     {
       question: "When does the Orcas Island glow tour run?",

@@ -8,16 +8,16 @@ import { LaPargueraSwimAndLogisticsSections } from "@/components/la-parguera/LaP
 import { LaPargueraSeasonsAndFaqSections } from "@/components/la-parguera/LaPargueraSeasonsAndFaqSections";
 
 export const metadata: Metadata = {
-  title: "La Parguera Bio Bay: Swim in Glowing Water (Tours from $60)",
+  title: "La Parguera Bio Bay: Swim in Glowing Water (Tours from $54.99)",
   description:
-    "The ONLY bioluminescent bay in Puerto Rico where you can legally swim! Compare boat & water-bike tours from $60, swimming tips, and tonight's live glow score.",
+    "The ONLY bioluminescent bay in Puerto Rico where you can legally swim! Compare boat & water-bike tours from $54.99, swimming tips, and tonight's live glow score.",
   alternates: {
     canonical: "https://bioluminescentkayaking.us/puerto-rico/la-parguera",
   },
   openGraph: {
-    title: "La Parguera Bio Bay: Swim in Glowing Water (Tours from $60)",
+    title: "La Parguera Bio Bay: Swim in Glowing Water (Tours from $54.99)",
     description:
-      "The ONLY bioluminescent bay in Puerto Rico where you can legally swim! Compare boat & water-bike tours from $60, swimming tips, and tonight's live glow score.",
+      "The ONLY bioluminescent bay in Puerto Rico where you can legally swim! Compare boat & water-bike tours from $54.99, swimming tips, and tonight's live glow score.",
     url: "https://bioluminescentkayaking.us/puerto-rico/la-parguera",
     siteName: "BioluminescentKayaking.us",
     type: "website",
