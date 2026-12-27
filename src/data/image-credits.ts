@@ -223,4 +223,11 @@ export const IMAGE_CREDITS: ImageCredit[] = [
     ],
     note: "Illustration created for BioluminescentKayaking.us",
   },
+  {
+    src: "/images/guides/how-much-does-bioluminescent-kayaking-cost.webp",
+    appearsOn: [
+      "Guide: How Much Does Bioluminescent Kayaking Cost? (featured image)",
+    ],
+    note: "Illustration created for BioluminescentKayaking.us",
+  },
 ];

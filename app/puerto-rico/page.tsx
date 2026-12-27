@@ -107,6 +107,13 @@ export default function PuertoRicoRegionPage() {
         <main className="flex-grow">
           <PuertoRicoHero />
           <PuertoRicoToursSection />
+          <section className="bg-white">
+            <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl pb-10">
+              <p className="text-sm text-ink/70 max-w-3xl">
+                Launch-side tickets look cheap until transport joins the bill. Our cost guide breaks down <a href="/guides/how-much-does-bioluminescent-kayaking-cost" className="text-teal font-semibold underline">Puerto Rico bio bay tour costs</a>, including San Juan pickup gaps and the Vieques overnight.
+              </p>
+            </div>
+          </section>
           <ThinGlowStrip
             items={[
               { id: "laguna-grande", name: "Laguna Grande" },

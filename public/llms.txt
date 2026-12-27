@@ -24,9 +24,9 @@ Glow Forecast data sources: The nightly score out of 100 is an estimate, labelle
 ## Puerto Rico
 
 - [Puerto Rico region page](https://bioluminescentkayaking.us/puerto-rico/): The island's three bio bays compared — brightness, swimming rules, and getting there.
-- [Mosquito Bay, Vieques](https://bioluminescentkayaking.us/puerto-rico/mosquito-bay-vieques/): The brightest bay, Pyrodinium bahamense at Guinness-record density; no swimming; tours from $55.
-- [Laguna Grande, Fajardo](https://bioluminescentkayaking.us/puerto-rico/laguna-grande-fajardo/): The easiest bay to reach, through a mangrove canal; tours from $65.78.
-- [La Parguera](https://bioluminescentkayaking.us/puerto-rico/la-parguera/): The gentlest of the three bays and the only one where swimming in the glow is allowed; tours from $60.
+- [Mosquito Bay, Vieques](https://bioluminescentkayaking.us/puerto-rico/mosquito-bay-vieques/): The brightest bay, Pyrodinium bahamense at Guinness-record density; no swimming; tours from $57 (bay currently blacked out, status checked 14 Dec 2026).
+- [Laguna Grande, Fajardo](https://bioluminescentkayaking.us/puerto-rico/laguna-grande-fajardo/): The easiest bay to reach, through a mangrove canal; tours from $67.
+- [La Parguera](https://bioluminescentkayaking.us/puerto-rico/la-parguera/): The gentlest of the three bays and the only one where swimming in the glow is allowed; tours from $54.99.
 - [Bio bay tours from San Juan](https://bioluminescentkayaking.us/puerto-rico/bio-bay-tours-from-san-juan/): Which bays are realistic as a trip from San Juan, with transfer-inclusive tours.
 
 ## California
@@ -56,6 +56,7 @@ Glow Forecast data sources: The nightly score out of 100 is an estimate, labelle
   - [Dinoflagellates vs comb jellies](https://bioluminescentkayaking.us/guides/dinoflagellates-vs-comb-jellies/): Florida's summer blue sparkle vs winter rainbow comb jellies compared.
   - [Moon phase & bioluminescence](https://bioluminescentkayaking.us/guides/moon-phase-and-bioluminescence/): New-moon dark windows, how moonset saves a trip, and cloud cover impact.
   - [Best time for bioluminescent kayaking by location](https://bioluminescentkayaking.us/guides/best-time-for-bioluminescent-kayaking-by-location/): Month-by-month season matrix for all 11 locations, scored out of 40 from named season guides, with a dated Mosquito Bay blackout status note.
+  - [How much does bioluminescent kayaking cost?](https://bioluminescentkayaking.us/guides/how-much-does-bioluminescent-kayaking-cost/): Checked prices by location from the site's 46-tour database (re-verified 26–27 Dec 2026): median $85 overall, $80 launch-side, cheapest $50 Titusville, clear-kayak premium and transport costs quantified.
 - [Contact](https://bioluminescentkayaking.us/contact/): Email the site at hello@bioluminescentkayaking.us.
 - [Privacy policy](https://bioluminescentkayaking.us/privacy-policy/): What data the site collects and why.
 - [Terms](https://bioluminescentkayaking.us/terms/): Terms of use in plain English.

@@ -172,7 +172,15 @@ export function CompareTableSection() {
         <p className="text-sm text-ink/70 mt-6 max-w-3xl">
           Only kayak tours are in this table. The boat, swim and water-bike
           trips — including every tour at La Parguera, which has no kayak
-          tours — are compared on each bay&apos;s own page.
+          tours — are compared on each bay&apos;s own page. For ranges,
+          medians and what drives the price, see{" "}
+          <a
+            href="/guides/how-much-does-bioluminescent-kayaking-cost"
+            className="text-teal font-semibold underline"
+          >
+            how much bioluminescent kayaking costs by location
+          </a>
+          .
         </p>
       </Container>
     </Section>

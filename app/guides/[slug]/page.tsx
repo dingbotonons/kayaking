@@ -82,6 +82,21 @@ export default async function GuideArticlePage({
   }
 
   const mdxContent = await renderGuideMdx(guide.content);
+
+  // FAQPage schema built from the exact FaqItem Q&As the guide renders.
+  const faqItems = [
+    ...guide.content.matchAll(
+      /<FaqItem question="([^"]+)">([\s\S]*?)<\/FaqItem>/g
+    ),
+  ].map(([, question, answer]) => ({
+    question,
+    answer: answer
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+      .replace(/<[^>]+>/g, "")
+      .replace(/[*_`]/g, "")
+      .replace(/\s+/g, " ")
+      .trim(),
+  }));
   const guideUrl = `https://bioluminescentkayaking.us${guideHref(guide)}`;
   const guideImage = guide.featuredImage
     ? `https://bioluminescentkayaking.us${guide.featuredImage}`
@@ -139,6 +154,21 @@ export default async function GuideArticlePage({
           "@id": guideUrl,
         },
       },
+      ...(faqItems.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: faqItems.map((item) => ({
+                "@type": "Question",
+                name: item.question,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: item.answer,
+                },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 

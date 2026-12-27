@@ -85,6 +85,13 @@ export default function CaliforniaRegionPage() {
         <main className="flex-grow">
           <RegionHero region={region} />
           <CaliforniaToursSection />
+          <section className="bg-white">
+            <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl pb-10">
+              <p className="text-sm text-ink/70 max-w-3xl">
+                California tours sell direct and price by date, so we publish no invented figure here. For the bookable states, see <a href="/guides/how-much-does-bioluminescent-kayaking-cost" className="text-teal font-semibold underline">bioluminescent kayaking costs by location</a> with checked ranges and medians.
+              </p>
+            </div>
+          </section>
           <ThinGlowStrip
             items={[
               { id: "tomales-bay", name: "Tomales Bay" },

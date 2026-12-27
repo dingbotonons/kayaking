@@ -93,6 +93,16 @@ export default function WashingtonRegionPage() {
             variant="hub"
             bg="seafoam"
           />
+          <section className="bg-white">
+            <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl pb-10">
+              <p className="text-sm text-ink/70 max-w-3xl">
+                Washington seats run $119 to $179 in our checked prices, well
+                above Florida and Puerto Rico. Our cost guide explains{" "}
+                <a href="/guides/how-much-does-bioluminescent-kayaking-cost" className="text-teal font-semibold underline">why Washington tours cost more</a>
+                {" "}and what the ferry does to the total.
+              </p>
+            </div>
+          </section>
           <RegionSeasonSection region={region} />
           <RegionInfoSection
             eyebrow={region.infoEyebrow}

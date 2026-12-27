@@ -98,6 +98,13 @@ export default function FloridaRegionPage() {
         <main className="flex-grow">
           <FloridaHero />
           <FloridaToursSection />
+          <section className="bg-white">
+            <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl pb-10">
+              <p className="text-sm text-ink/70 max-w-3xl">
+                Florida holds the cheapest checked seats in the country, from $50 at Titusville. See <a href="/guides/how-much-does-bioluminescent-kayaking-cost" className="text-teal font-semibold underline">how Florida prices compare with other locations</a> before you pick a launch site or a clear kayak.
+              </p>
+            </div>
+          </section>
           <ThinGlowStrip
             items={[
               { id: "cocoa-beach", name: "Cocoa Beach" },
