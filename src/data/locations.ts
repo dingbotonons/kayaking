@@ -210,6 +210,16 @@ export const REGIONS: RegionSummary[] = [
       "Illustration of two kayakers paddling through blue glowing water in a mangrove lagoon at night under a crescent moon in St. Croix",
     slug: "/us-virgin-islands",
   },
+  {
+    id: "outer-banks",
+    name: "Outer Banks",
+    season: "Best chances late Jul-early Oct · episodic",
+    organisms: "Dinoflagellates, sound-side Nags Head & Kitty Hawk",
+    image: "/images/outer-banks/outer-banks-night-kayak.webp",
+    imageAlt:
+      "Illustration of two kayakers paddling calm sound-side water at night in the Outer Banks, faint blue sparks trailing their paddle strokes beside a maritime forest shoreline and distant dunes under a crescent moon",
+    slug: "/outer-banks",
+  },
 ];
 
 /**

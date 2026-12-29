@@ -30,6 +30,7 @@ const COLUMNS: { heading: string; links: [string, string][] }[] = [
       ["/washington", "Washington"],
       ["/us-virgin-islands", "U.S. Virgin Islands"],
       ["/us-virgin-islands/st-croix", "St. Croix"],
+      ["/outer-banks", "Outer Banks"],
     ],
   },
   {

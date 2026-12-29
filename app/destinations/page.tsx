@@ -64,7 +64,7 @@ export default function DestinationsHubPage() {
         "@type": "ItemList",
         name: "Bioluminescent Kayaking Destinations in the USA",
         description:
-          "All bioluminescent kayaking regions and launch locations across Florida, Puerto Rico, California, and Washington.",
+          "All bioluminescent kayaking regions and launch locations across Florida, Puerto Rico, California, Washington, the U.S. Virgin Islands, and the Outer Banks.",
         numberOfItems: DESTINATION_REGIONS.length,
         itemListElement: DESTINATION_REGIONS.map((region, regionIdx) => ({
           "@type": "ListItem",

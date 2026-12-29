@@ -24,7 +24,8 @@ export interface DestinationRegionGroup {
     | "puerto-rico"
     | "california"
     | "washington"
-    | "us-virgin-islands";
+    | "us-virgin-islands"
+    | "outer-banks";
   name: string;
   countLabel: string;
   intro: string;
@@ -246,6 +247,30 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         image: "/images/us-virgin-islands/st-croix-salt-river-bay.webp",
         imageAlt:
           "Illustration of two kayakers paddling through blue glowing water in a mangrove lagoon at night under a crescent moon in St. Croix",
+      },
+    ],
+  },
+  {
+    id: "outer-banks",
+    name: "Outer Banks",
+    countLabel: "1 Destination",
+    intro:
+      "Nags Head, Kitty Hawk and Kill Devil Hills — occasional sound-side glow, booked direct with local operators and never guaranteed.",
+    hubHref: "/outer-banks",
+    isHubPublished: true,
+    locations: [
+      {
+        id: "outer-banks",
+        name: "Outer Banks night kayaking",
+        badgeTag: "North Carolina",
+        waterAndSeason:
+          "Episodic dinoflagellate glow, best chances late Jul to early Oct — direct-book only",
+        href: "/outer-banks",
+        isPublished: true,
+        priceFormatted: "from $40",
+        image: "/images/outer-banks/outer-banks-night-kayak.webp",
+        imageAlt:
+          "Illustration of two kayakers paddling calm sound-side water at night in the Outer Banks, faint blue sparks trailing their paddle strokes beside a maritime forest shoreline and distant dunes under a crescent moon",
       },
     ],
   },

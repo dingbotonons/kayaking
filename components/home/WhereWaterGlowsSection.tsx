@@ -17,11 +17,11 @@ export function WhereWaterGlowsSection() {
         <SectionHeader
           titleId="where-water-glows-heading"
           title="Where the water glows"
-          intro="Five US regions where bays and lagoons light up at night."
+          intro="Six US regions where bays and lagoons light up at night."
           align="center"
         />
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-6 lg:gap-8">
           {REGIONS.map((region) => (
             <Link
               key={region.id}
@@ -68,12 +68,13 @@ export function WhereWaterGlowsSection() {
         <p className="text-sm text-ink/70 mt-6">
           Newest addition:{" "}
           <Link
-            href="/us-virgin-islands/st-croix"
+            href="/outer-banks"
             className="font-bold text-teal underline decoration-teal/40 underline-offset-2 hover:decoration-teal"
           >
-            St. Croix, U.S. Virgin Islands
+            Outer Banks, North Carolina
           </Link>{" "}
-          — Salt River Bay night tours, booked direct with local operators.
+          — occasional sound-side glow around Nags Head and Kitty Hawk, booked
+          direct with local operators.
         </p>
       </Container>
     </Section>

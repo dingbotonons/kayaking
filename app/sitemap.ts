@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/washington/hood-canal",
     "/us-virgin-islands",
     "/us-virgin-islands/st-croix",
+    "/outer-banks",
     "/glow-forecast",
     "/moon-phase-calendar",
     "/best-bioluminescent-kayaking-tours",

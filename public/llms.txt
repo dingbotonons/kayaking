@@ -1,8 +1,8 @@
 # BioluminescentKayaking.us
 
-> Independent guide to bioluminescent kayaking in the USA. It compares tours in Florida, Puerto Rico, California, Washington State and the U.S. Virgin Islands, and publishes a nightly Glow Forecast for 12 bays and lagoons (St. Croix is covered without a score; no published monthly season baseline exists for it). The site does not run tours. Bookings are made through GetYourGuide; the site may earn a commission, which never changes the price the reader pays.
+> Independent guide to bioluminescent kayaking in the USA. It compares tours in Florida, Puerto Rico, California, Washington State, the U.S. Virgin Islands and the Outer Banks, and publishes a nightly Glow Forecast for 12 bays and lagoons (St. Croix and the Outer Banks are covered without a score; no published monthly season baseline exists for either). The site does not run tours. Bookings are made through GetYourGuide; the site may earn a commission, which never changes the price the reader pays.
 
-Site facts: Prices shown are GetYourGuide prices checked on 12 Nov 2026 and are restated with that check date wherever they appear. Tour ratings and review counts are GetYourGuide's own figures, labelled as such, and are never presented as the site's own ratings. The site covers five regions: Florida (Indian River Lagoon), Puerto Rico (three bioluminescent bays), California (Tomales Bay and San Diego), Washington (San Juan Islands and Hood Canal) and the U.S. Virgin Islands (Salt River Bay, St. Croix, direct-book only).
+Site facts: Prices shown are GetYourGuide prices checked on 12 Nov 2026 and are restated with that check date wherever they appear. Tour ratings and review counts are GetYourGuide's own figures, labelled as such, and are never presented as the site's own ratings. The site covers six regions: Florida (Indian River Lagoon), Puerto Rico (three bioluminescent bays), California (Tomales Bay and San Diego), Washington (San Juan Islands and Hood Canal), the U.S. Virgin Islands (Salt River Bay, St. Croix, direct-book only) and the Outer Banks, North Carolina (occasional sound-side glow, direct-book only).
 
 Glow Forecast data sources: The nightly score out of 100 is an estimate, labelled "Glow estimate" wherever it appears. No live bioluminescence measurement exists for any bay, so the score combines four sourced inputs: season baseline (up to 40 points, from published operator and researcher season guides for each bay, named in the site's data), moon darkness during tour hours 19:00–24:00 local (up to 30 points, calculated with the SunCalc astronomy library; moonlight counts only while the moon is above the horizon), cloud cover (up to 15 points, Open-Meteo forecast), and wind (up to 15 points, Open-Meteo forecast). Heavy rain (more than 25mm in the previous 48 hours) caps the score at 60 for Florida and Puerto Rico locations only. Water temperatures, where shown, are live observations from NOAA Tides and Currents stations; stations near the Florida and Puerto Rico bays do not report water temperature, so none is shown there. San Diego never receives a score because its glow comes from unpredictable red tides. Full method: https://bioluminescentkayaking.us/glow-forecast-method/
 
@@ -10,7 +10,7 @@ Glow Forecast data sources: The nightly score out of 100 is an estimate, labelle
 
 - [Best Bioluminescent Kayaking Tours](https://bioluminescentkayaking.us/best-bioluminescent-kayaking-tours/): The site's comparison page — quick picks, detailed picks for the three highest-rated tours, and picks by trip type. Prices checked 12 Nov 2026.
 - [Glow Forecast](https://bioluminescentkayaking.us/glow-forecast/): Tonight's glow estimate for all 12 locations, with the moon, cloud, wind and season inputs shown for each.
-- [Destinations](https://bioluminescentkayaking.us/destinations/): All five regions and 13 locations in one place, with tonight's glow estimate where a published season baseline supports one.
+- [Destinations](https://bioluminescentkayaking.us/destinations/): All six regions and 14 locations in one place, with tonight's glow estimate where a published season baseline supports one.
 - [Moon Phase Calendar](https://bioluminescentkayaking.us/moon-phase-calendar/): A 12-month calendar of dark-sky windows for planning a trip around the new moon.
 - [Pricing Data](https://bioluminescentkayaking.us/pricing.md): Machine-readable pricing directory for tours across Florida, Puerto Rico and Washington. Checked November 2026.
 
@@ -46,6 +46,10 @@ Glow Forecast data sources: The nightly score out of 100 is an estimate, labelle
 
 - [U.S. Virgin Islands region page](https://bioluminescentkayaking.us/us-virgin-islands/): St. Croix is currently the only USVI location covered; how Salt River Bay compares with Puerto Rico's bays.
 - [St. Croix, Salt River Bay](https://bioluminescentkayaking.us/us-virgin-islands/st-croix/): Year-round Pyrodinium bahamense glow in a protected mangrove lagoon, strongest measured season mid-August to end November. Three night-tour operators book direct only (checked 27 Dec 2026: Virgin Kayak Tours $65/$55 seasonal, BushTribe $60, Sea Thru Kayaks VI price unpublished); no GetYourGuide or Viator bioluminescent tour exists there, and the site earns nothing from the operator links. Featured bookable tours on the page are Puerto Rico tours, labelled as such. No glow score.
+
+## Outer Banks
+
+- [Outer Banks, North Carolina](https://bioluminescentkayaking.us/outer-banks/): Occasional dinoflagellate glow in sound-side waters around Nags Head, Kitty Hawk and Kill Devil Hills; best chances late July to early October on warm, calm, moonless nights (Visit OBX), never guaranteed. Two operators book direct only (checked 29 Dec 2026: Kitty Hawk Kites Maritime Forest from $40 plus 6% online fee, Nags Head from $49 plus 6% online fee; Outer Banks Kayak Adventures from $75, mid-May to mid-September); no GetYourGuide or Viator bioluminescent tour exists there, and the site earns nothing from the operator links. Featured bookable tours on the page are Florida tours, labelled as such. No glow score.
 
 ## How the site works
 

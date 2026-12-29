@@ -239,4 +239,12 @@ export const IMAGE_CREDITS: ImageCredit[] = [
     ],
     note: "Illustration created for BioluminescentKayaking.us",
   },
+  {
+    src: "/images/outer-banks/outer-banks-night-kayak.webp",
+    appearsOn: [
+      "Outer Banks page hero",
+      "Homepage and destinations region cards",
+    ],
+    note: "Illustration created for BioluminescentKayaking.us",
+  },
 ];

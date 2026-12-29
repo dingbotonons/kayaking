@@ -42,7 +42,7 @@ export function HeroSection() {
           </h1>
 
           <div className="flex flex-wrap gap-2 mb-5" aria-label="Key facts">
-            {["5 glowing regions", "Dark-moon nights win", "Checked tour prices"].map((chip) => (
+            {["6 glowing regions", "Dark-moon nights win", "Checked tour prices"].map((chip) => (
               <span key={chip} className="inline-flex items-center h-7 px-3 rounded-md bg-[#0B2E35] text-white text-[11px] font-extrabold uppercase tracking-wider">{chip}</span>
             ))}
           </div>

@@ -188,7 +188,15 @@ export function CompareTableSection() {
             direct-book tours in St. Croix
           </a>{" "}
           sell only through their own operators, so there is no platform
-          price to compare.
+          price to compare. The same applies to the{" "}
+          <a
+            href="/outer-banks"
+            className="text-teal font-semibold underline"
+          >
+            direct-book tours in the Outer Banks
+          </a>
+          , where the glow is occasional and local operators take bookings
+          direct.
         </p>
       </Container>
     </Section>

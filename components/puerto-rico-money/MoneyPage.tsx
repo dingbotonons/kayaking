@@ -27,8 +27,8 @@ export function MoneyHero({
   chips: string[];
   image: string;
   imageAlt: string;
-  parentLabel?: string;
-  parentHref?: string;
+  parentLabel?: string | null;
+  parentHref?: string | null;
 }) {
   return (
     <section className="relative w-full overflow-hidden bg-[#0B2E35] text-white">
@@ -38,8 +38,12 @@ export function MoneyHero({
         <nav aria-label="Breadcrumb" className="mb-3">
           <ol className="flex flex-wrap items-center space-x-2 text-xs text-white/80">
             <li><Link href="/" className="hover:text-white transition-colors">Home</Link></li>
-            <ChevronRight className="w-3.5 h-3.5 text-white/50" />
-            <li><Link href={parentHref} className="hover:text-white transition-colors">{parentLabel}</Link></li>
+            {parentLabel && parentHref && (
+              <>
+                <ChevronRight className="w-3.5 h-3.5 text-white/50" />
+                <li><Link href={parentHref} className="hover:text-white transition-colors">{parentLabel}</Link></li>
+              </>
+            )}
             <ChevronRight className="w-3.5 h-3.5 text-white/50" />
             <li className="font-semibold text-amber-300" aria-current="page">{crumb}</li>
           </ol>
