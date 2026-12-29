@@ -180,7 +180,15 @@ export function CompareTableSection() {
           >
             how much bioluminescent kayaking costs by location
           </a>
-          .
+          . One glowing bay is not in this table at all: the{" "}
+          <a
+            href="/us-virgin-islands/st-croix"
+            className="text-teal font-semibold underline"
+          >
+            direct-book tours in St. Croix
+          </a>{" "}
+          sell only through their own operators, so there is no platform
+          price to compare.
         </p>
       </Container>
     </Section>

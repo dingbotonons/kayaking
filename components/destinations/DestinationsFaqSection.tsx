@@ -13,12 +13,12 @@ const DESTINATIONS_FAQS = [
   {
     question: "Where are the bioluminescent bays in the USA?",
     answer:
-      "The bookable ones cluster in four regions: Florida's Space Coast around Cocoa Beach, Titusville and Merritt Island; Puerto Rico's Mosquito Bay, Laguna Grande and La Parguera; Tomales Bay inside Point Reyes National Seashore in California; and the San Juan Islands and Hood Canal in Washington. This page maps all twelve locations with tonight's glow score and best months for each.",
+      "The ones we cover cluster in five regions: Florida's Space Coast around Cocoa Beach, Titusville and Merritt Island; Puerto Rico's Mosquito Bay, Laguna Grande and La Parguera; Tomales Bay inside Point Reyes National Seashore in California; the San Juan Islands and Hood Canal in Washington; and Salt River Bay on St. Croix in the U.S. Virgin Islands, booked direct with local operators. This page maps all thirteen locations, with tonight's glow score where a published season baseline supports one.",
   },
   {
     question: "How many bioluminescent bays are there in the world?",
     answer:
-      "There is no single official count, because the glow depends on plankton density, season and darkness rather than a fixed list of places. Famous bays exist in Puerto Rico, Jamaica and elsewhere, and glowing spots are reported in new places whenever conditions line up. This site covers the twelve USA locations you can actually plan a trip around, and says plainly which ones are bookable, seasonal or unpredictable.",
+      "There is no single official count, because the glow depends on plankton density, season and darkness rather than a fixed list of places. Famous bays exist in Puerto Rico, Jamaica and elsewhere, and glowing spots are reported in new places whenever conditions line up. This site covers the thirteen USA locations you can actually plan a trip around, and says plainly which ones are bookable, seasonal or unpredictable.",
   },
 ];
 

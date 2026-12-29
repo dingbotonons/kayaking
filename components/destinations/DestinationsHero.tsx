@@ -65,11 +65,12 @@ export function DestinationsHero() {
           </h1>
 
           <p className="text-base leading-7 text-ink/80 font-sans mb-8">
-            Wondering where to see bioluminescence in the USA? Four
-            regions, twelve bioluminescent bay locations — every glowing
+            Wondering where to see bioluminescence in the USA? Five
+            regions, thirteen bioluminescent bay locations — every glowing
             place worth planning a trip around, on one page, with
-            tonight&apos;s glow score for each so you can see where the
-            water is brightest before you plan.
+            tonight&apos;s glow score where a published season baseline
+            supports one, so you can see where the water is brightest
+            before you plan.
           </p>
 
           {/* Quick Region Jump Anchors */}
@@ -101,6 +102,12 @@ export function DestinationsHero() {
                 className="inline-flex items-center justify-center h-10 px-4 rounded-full bg-seafoam text-teal hover:bg-teal hover:text-white transition-colors text-xs font-bold border border-teal/15"
               >
                 Washington
+              </Link>
+              <Link
+                href="#us-virgin-islands"
+                className="inline-flex items-center justify-center h-10 px-4 rounded-full bg-seafoam text-teal hover:bg-teal hover:text-white transition-colors text-xs font-bold border border-teal/15"
+              >
+                U.S. Virgin Islands
               </Link>
             </div>
           </div>

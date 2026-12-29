@@ -112,6 +112,9 @@ export default function PuertoRicoRegionPage() {
               <p className="text-sm text-ink/70 max-w-3xl">
                 Launch-side tickets look cheap until transport joins the bill. Our cost guide breaks down <a href="/guides/how-much-does-bioluminescent-kayaking-cost" className="text-teal font-semibold underline">Puerto Rico bio bay tour costs</a>, including San Juan pickup gaps and the Vieques overnight.
               </p>
+              <p className="text-sm text-ink/70 max-w-3xl mt-3">
+                Island-hopping in the Caribbean? The other year-round glow nearby is <a href="/us-virgin-islands/st-croix" className="text-teal font-semibold underline">Salt River Bay in St. Croix</a>, where night tours book direct with local operators.
+              </p>
             </div>
           </section>
           <ThinGlowStrip

@@ -200,6 +200,16 @@ export const REGIONS: RegionSummary[] = [
     imageAlt: "Aerial view of a Washington coastal town beside a long sandy beach",
     slug: "/washington",
   },
+  {
+    id: "us-virgin-islands",
+    name: "U.S. Virgin Islands",
+    season: "Glows year-round · strongest mid-Aug-Nov",
+    organisms: "Pyrodinium bahamense, Salt River Bay, St. Croix",
+    image: "/images/us-virgin-islands/st-croix-salt-river-bay.webp",
+    imageAlt:
+      "Illustration of two kayakers paddling through blue glowing water in a mangrove lagoon at night under a crescent moon in St. Croix",
+    slug: "/us-virgin-islands",
+  },
 ];
 
 /**

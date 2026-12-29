@@ -19,7 +19,12 @@ export interface DestinationLocationCard {
 }
 
 export interface DestinationRegionGroup {
-  id: "florida" | "puerto-rico" | "california" | "washington";
+  id:
+    | "florida"
+    | "puerto-rico"
+    | "california"
+    | "washington"
+    | "us-virgin-islands";
   name: string;
   countLabel: string;
   intro: string;
@@ -217,6 +222,30 @@ export const DESTINATION_REGIONS: DestinationRegionGroup[] = [
         forecastId: "hood-canal",
         image: getLocationStatic("hood-canal")!.image,
         imageAlt: getLocationStatic("hood-canal")!.imageAlt,
+      },
+    ],
+  },
+  {
+    id: "us-virgin-islands",
+    name: "U.S. Virgin Islands",
+    countLabel: "1 Destination",
+    intro:
+      "Salt River Bay, St. Croix — year-round glow in a protected mangrove lagoon, booked direct with local operators.",
+    hubHref: "/us-virgin-islands",
+    isHubPublished: true,
+    locations: [
+      {
+        id: "st-croix",
+        name: "St. Croix, U.S. Virgin Islands",
+        badgeTag: "Salt River Bay",
+        waterAndSeason:
+          "Mangrove lagoon glow year-round, strongest mid-Aug to end Nov — direct-book only",
+        href: "/us-virgin-islands/st-croix",
+        isPublished: true,
+        priceFormatted: "from $55",
+        image: "/images/us-virgin-islands/st-croix-salt-river-bay.webp",
+        imageAlt:
+          "Illustration of two kayakers paddling through blue glowing water in a mangrove lagoon at night under a crescent moon in St. Croix",
       },
     ],
   },

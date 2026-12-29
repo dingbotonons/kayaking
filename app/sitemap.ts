@@ -24,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/washington/san-juan-island",
     "/washington/orcas-island",
     "/washington/hood-canal",
+    "/us-virgin-islands",
+    "/us-virgin-islands/st-croix",
     "/glow-forecast",
     "/moon-phase-calendar",
     "/best-bioluminescent-kayaking-tours",

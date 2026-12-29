@@ -272,6 +272,7 @@ export default function BestBioluminescentBayPage() {
               { label: "La Parguera, Lajas", href: "/puerto-rico/la-parguera", note: "The swim bay on the southwest coast." },
               { label: "Mosquito Bay, Vieques", href: "/puerto-rico/mosquito-bay-vieques", note: "Blackout status and Vieques logistics." },
               { label: "All bioluminescent tours compared", href: "/best-bioluminescent-kayaking-tours", note: "Every tour we track, with checked prices." },
+              { label: "the other Caribbean bio bay, in St. Croix", href: "/us-virgin-islands/st-croix", note: "Salt River Bay glows year-round; night tours book direct with local operators." },
             ]}
           />
         </main>

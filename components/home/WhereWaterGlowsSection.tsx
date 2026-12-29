@@ -17,11 +17,11 @@ export function WhereWaterGlowsSection() {
         <SectionHeader
           titleId="where-water-glows-heading"
           title="Where the water glows"
-          intro="Four US regions where bays and lagoons light up at night."
+          intro="Five US regions where bays and lagoons light up at night."
           align="center"
         />
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 lg:gap-8">
           {REGIONS.map((region) => (
             <Link
               key={region.id}
@@ -65,6 +65,16 @@ export function WhereWaterGlowsSection() {
             </Link>
           ))}
         </div>
+        <p className="text-sm text-ink/70 mt-6">
+          Newest addition:{" "}
+          <Link
+            href="/us-virgin-islands/st-croix"
+            className="font-bold text-teal underline decoration-teal/40 underline-offset-2 hover:decoration-teal"
+          >
+            St. Croix, U.S. Virgin Islands
+          </Link>{" "}
+          — Salt River Bay night tours, booked direct with local operators.
+        </p>
       </Container>
     </Section>
   );

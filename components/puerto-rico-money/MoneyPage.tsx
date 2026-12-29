@@ -18,6 +18,8 @@ export function MoneyHero({
   chips,
   image,
   imageAlt,
+  parentLabel = "Puerto Rico",
+  parentHref = "/puerto-rico",
 }: {
   crumb: string;
   h1: string;
@@ -25,6 +27,8 @@ export function MoneyHero({
   chips: string[];
   image: string;
   imageAlt: string;
+  parentLabel?: string;
+  parentHref?: string;
 }) {
   return (
     <section className="relative w-full overflow-hidden bg-[#0B2E35] text-white">
@@ -35,7 +39,7 @@ export function MoneyHero({
           <ol className="flex flex-wrap items-center space-x-2 text-xs text-white/80">
             <li><Link href="/" className="hover:text-white transition-colors">Home</Link></li>
             <ChevronRight className="w-3.5 h-3.5 text-white/50" />
-            <li><Link href="/puerto-rico" className="hover:text-white transition-colors">Puerto Rico</Link></li>
+            <li><Link href={parentHref} className="hover:text-white transition-colors">{parentLabel}</Link></li>
             <ChevronRight className="w-3.5 h-3.5 text-white/50" />
             <li className="font-semibold text-amber-300" aria-current="page">{crumb}</li>
           </ol>
@@ -172,9 +176,11 @@ export function FaqSection({
 export function SourcesAndLinks({
   sources,
   links,
+  note = "Drive times are traffic-free estimates — evening traffic out of San Juan runs longer. Tour prices on cards are checked snapshots, not live quotes; the booking page shows the price for your date.",
 }: {
   sources: { label: string; href: string }[];
   links: { label: string; href: string; note: string }[];
+  note?: string;
 }) {
   return (
     <Section bg="white" variant="compact">
@@ -191,9 +197,7 @@ export function SourcesAndLinks({
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-xs leading-5 text-ink/60">
-              Drive times are traffic-free estimates — evening traffic out of San Juan runs longer. Tour prices on cards are checked snapshots, not live quotes; the booking page shows the price for your date.
-            </p>
+            <p className="mt-3 text-xs leading-5 text-ink/60">{note}</p>
           </div>
           <div className="rounded-lg border border-teal/15 bg-white p-5 lg:p-6">
             <h2 className="font-serif text-xl font-semibold uppercase tracking-wide text-ink mb-3">Keep planning</h2>

@@ -28,6 +28,8 @@ const COLUMNS: { heading: string; links: [string, string][] }[] = [
       ["/california", "California"],
       ["/california/san-diego", "San Diego"],
       ["/washington", "Washington"],
+      ["/us-virgin-islands", "U.S. Virgin Islands"],
+      ["/us-virgin-islands/st-croix", "St. Croix"],
     ],
   },
   {

@@ -230,4 +230,13 @@ export const IMAGE_CREDITS: ImageCredit[] = [
     ],
     note: "Illustration created for BioluminescentKayaking.us",
   },
+  {
+    src: "/images/us-virgin-islands/st-croix-salt-river-bay.webp",
+    appearsOn: [
+      "St. Croix page hero",
+      "U.S. Virgin Islands hub",
+      "Homepage and destinations region cards",
+    ],
+    note: "Illustration created for BioluminescentKayaking.us",
+  },
 ];
